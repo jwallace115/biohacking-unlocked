@@ -13,13 +13,14 @@ const publishedArticles = [
     href: "/sleep/why-sleep-matters-for-biohacking",
     desc: "Sleep is not a wellness habit. It is the substrate every biohacking protocol runs on. Here is what the research actually shows.",
   },
+  {
+    title: "What Sleep Trackers Actually Measure",
+    href: "/sleep/what-sleep-trackers-actually-measure",
+    desc: "Your sleep tracker is not reading your brain. It is reading your wrist. Here is what that means for the data you are looking at every morning.",
+  },
 ];
 
 const comingSoon = [
-  {
-    title: "What Sleep Trackers Actually Measure",
-    desc: "Oura, Apple Watch, Whoop, and EEG bands — what the sensors detect vs. what they claim.",
-  },
   {
     title: "Is Apple Watch Good Enough for Sleep Tracking?",
     desc: "Where Apple Watch sleep data is useful, where it falls short, and when you need more.",
