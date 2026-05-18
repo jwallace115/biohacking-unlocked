@@ -109,6 +109,12 @@ export default function Navbar() {
           </div>
 
           <Link
+            href="/sleep"
+            className="text-sm font-medium text-white/80 hover:text-white transition-colors"
+          >
+            Sleep
+          </Link>
+          <Link
             href="/best-peptide-sources"
             className="text-sm font-medium text-white/80 hover:text-white transition-colors"
           >
@@ -180,6 +186,16 @@ export default function Navbar() {
                 {link.label}
               </Link>
             ))}
+          </div>
+
+          <div className="mt-3 border-t border-white/10 pt-3">
+            <Link
+              href="/sleep"
+              className="block py-2 text-sm text-white/80 hover:text-white transition-colors"
+              onClick={() => setMobileOpen(false)}
+            >
+              Sleep
+            </Link>
           </div>
 
           <div className="mt-3 border-t border-white/10 pt-3">

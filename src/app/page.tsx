@@ -17,7 +17,8 @@ const categories = [
   {
     title: "Sleep",
     body: "Sleep is where recovery, hormones, HRV, and every other biohacking variable either works or doesn\u2019t. We start with the research \u2014 then get to the tools.",
-    active: false,
+    href: "/sleep",
+    active: true,
   },
   {
     title: "Cold & Heat Therapy",
