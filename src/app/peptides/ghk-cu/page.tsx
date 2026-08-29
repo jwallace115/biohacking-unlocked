@@ -452,11 +452,19 @@ export default function GHKCuPage() {
       {/* Regulatory situation */}
       <section className="mt-12">
         <h2 className="text-2xl font-bold text-navy">
-          The regulatory situation (April 2026)
+          The regulatory situation (August 2026)
         </h2>
         <p className="mt-2 text-sm text-navy/50">
           Regulatory status is the part of any peptide page that goes stale
-          fastest, so this section is current as of April 2026.
+          fastest, so this section is current as of August 2026. I track the full
+          picture on the{" "}
+          <Link
+            href="/fda-peptide-status"
+            className="text-accent-dark underline underline-offset-2 hover:text-accent"
+          >
+            FDA peptide status tracker
+          </Link>
+          .
         </p>
         <p className="mt-4 leading-relaxed text-navy/70">
           Topical GHK-Cu and injectable GHK-Cu are not in the same regulatory
@@ -480,8 +488,26 @@ export default function GHKCuPage() {
           Injectable GHK-Cu is not FDA approved for any indication. The April
           2026 FDA update removed injectable GHK-Cu from Category 2 after the
           relevant nominations were withdrawn, but that does not mean FDA
-          approved it. FDA&apos;s next stated step is PCAC consultation before
+          approved it. FDA&apos;s next stated step is a PCAC consultation before
           the end of February 2027.
+        </p>
+        <p className="mt-4 leading-relaxed text-navy/70">
+          Here is the part almost nobody noticed. Of the twelve peptides that
+          came off the Category 2 list this year,{" "}
+          <strong className="text-navy">
+            GHK-Cu is the only one that has been recategorized to Category 1
+          </strong>
+          . Category 1 is the more favorable posture — it is where substances
+          under active FDA review sit. BPC-157 and TB-500 got all of the
+          headlines in July 2026 when an advisory committee recommended them for
+          the 503A bulks list, but neither of them holds Category 1 status, and
+          since January 2025 a favorable advisory vote does not confer it
+          automatically.
+        </p>
+        <p className="mt-4 leading-relaxed text-navy/70">
+          My read: GHK-Cu is quietly further along the regulatory track than the
+          peptides getting the attention, and its February 2027 consultation is
+          the one I would actually circle.
         </p>
         <p className="mt-4 leading-relaxed text-navy/70">
           That matters because FDA is treating route of administration as

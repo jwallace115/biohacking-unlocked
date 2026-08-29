@@ -39,6 +39,11 @@ const categories = [
 
 const curatedGuides = [
   {
+    title: "FDA Peptide Status: What the July 2026 Vote Actually Changed",
+    desc: "An FDA advisory committee recommended six peptides for compounding \u2014 over its own scientists' objections. What that does, and what it does not.",
+    href: "/fda-peptide-status",
+  },
+  {
     title: "BPC-157: What the Research Actually Shows",
     desc: "The peptide that sent a lot of people down the research rabbit hole \u2014 and why the human data still matters.",
     href: "/peptides/bpc-157",

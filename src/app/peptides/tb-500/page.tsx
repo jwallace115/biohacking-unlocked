@@ -7,7 +7,7 @@ import AuthorByline from "@/components/AuthorByline";
 export const metadata: Metadata = {
   title: "TB-500: What the Research Actually Shows (2026)",
   description:
-    "Deep-dive into TB-500 and thymosin beta-4 research: the identity problem, animal and human data, the Wolverine stack, regulatory updates as of April 2026, and purity risks.",
+    "Deep-dive into TB-500 and thymosin beta-4 research: the identity problem, animal and human data, the Wolverine stack, regulatory updates as of August 2026 including the July PCAC vote, and purity risks.",
 };
 
 export default function TB500Page() {
@@ -29,7 +29,7 @@ export default function TB500Page() {
       <h1 className="mt-4 text-3xl font-bold text-navy md:text-4xl">
         TB-500: What the Research Actually Shows
       </h1>
-      <p className="mt-2 text-sm text-navy/50">Last updated: April 2026</p>
+      <p className="mt-2 text-sm text-navy/50">Last updated: August 2026</p>
       <AuthorByline />
 
       <p className="mt-6 text-lg leading-relaxed text-navy/80">
@@ -75,7 +75,7 @@ export default function TB500Page() {
         This page is not a recommendation and not medical advice. It is my
         working summary of what TB-500 is, what thymosin beta-4 research
         actually shows, what the community is doing with it, what regulators are
-        saying as of April 2026, and where the picture is still being painted.
+        saying as of August 2026, and where the picture is still being painted.
       </p>
 
       <AffiliateBox
@@ -464,45 +464,77 @@ export default function TB500Page() {
       {/* Regulatory situation */}
       <section className="mt-12">
         <h2 className="text-2xl font-bold text-navy">
-          The regulatory situation (April 2026)
+          The regulatory situation (August 2026)
         </h2>
         <p className="mt-2 text-sm text-navy/50">
           Regulatory status is the part of any peptide page that goes stale
-          fastest, so this section is current as of April 2026.
+          fastest, so this section is current as of August 2026. I track the full
+          picture on the{" "}
+          <Link
+            href="/fda-peptide-status"
+            className="text-accent-dark underline underline-offset-2 hover:text-accent"
+          >
+            FDA peptide status tracker
+          </Link>
+          .
         </p>
         <p className="mt-4 leading-relaxed text-navy/70">
-          The headline:{" "}
-          <strong className="text-navy">
-            TB-500, specifically Thymosin Beta-4 Fragment 17-23, was removed from
-            the FDA Category 2 list effective April 22, 2026.
-          </strong>{" "}
-          The relevant docket is{" "}
-          <strong className="text-navy">FDA-2025-N-6895</strong>.
+          The headline: on{" "}
+          <strong className="text-navy">July 23, 2026</strong>, FDA&apos;s
+          Pharmacy Compounding Advisory Committee voted{" "}
+          <strong className="text-navy">8–6, with one abstention</strong>, to
+          recommend TB-500 for inclusion on the 503A bulks list with a
+          wound-healing indication. That was the date I had circled, and it went
+          in the direction the community was hoping for.
+        </p>
+        <p className="mt-4 leading-relaxed text-navy/70">
+          It also went against FDA&apos;s own scientists, who recommended against
+          TB-500 and every other peptide on the two-day agenda.
         </p>
         <div className="mt-4 rounded-lg border border-amber-200 bg-amber-50 p-5">
           <p className="text-sm leading-relaxed text-amber-900/80">
-            <strong>That sounds bigger than it is.</strong> Removal from Category
-            2 does <strong>not</strong> mean FDA approval. It does not mean FDA
-            found TB-500 safe or effective. It does not mean broad consumer use
-            is authorized. The removal happened because nominators withdrew the
-            nominations.
+            <strong>
+              A recommendation is not an authorization, and TB-500 still cannot
+              be lawfully compounded as of August 2026.
+            </strong>{" "}
+            PCAC votes are advisory and non-binding. FDA now has to decide
+            whether to accept the recommendation, publish a proposed rule, run a
+            public comment period, and issue a final rule — a process with no
+            statutory deadline that legal analysts are estimating at twelve to
+            twenty-four months or longer. The last comparable 503A rulemaking
+            took over two years.
           </p>
         </div>
         <p className="mt-4 leading-relaxed text-navy/70">
-          The next important checkpoint is{" "}
-          <strong className="text-navy">July 23, 2026</strong>, when the
-          Pharmacy Compounding Advisory Committee consultation is scheduled for
-          TB-500 acetate and TB-500 free base. The review includes consideration
-          of a wound-healing indication.
+          One detail that matters for TB-500 specifically: part of FDA&apos;s
+          objection was that it found{" "}
+          <strong className="text-navy">
+            no human clinical studies evaluating TB-500 for the proposed
+            wound-healing indication
+          </strong>
+          . Not thin studies — none. That is a real gap, and it is the same
+          identity-and-evidence problem this page has been describing from the
+          start. The committee voted yes anyway. Adults reading this can weigh
+          what that means.
         </p>
         <p className="mt-4 leading-relaxed text-navy/70">
-          That is the date I would circle.
+          For context on how TB-500 got here: it came off the FDA Category 2 list
+          effective April 22, 2026 under docket FDA-2025-N-6895, after the
+          original nominators withdrew. That removal was never a finding of
+          safety or efficacy, and the July vote does not convert it into one.
+          Note also that since January 7, 2025, a favorable PCAC vote does not
+          automatically place a substance in Category 1, so TB-500 is not
+          currently holding interim enforcement protection either.
         </p>
         <p className="mt-4 leading-relaxed text-navy/70">
-          If the wound-healing pathway clears the PCAC process, TB-500 could
-          stop being purely a research-chemical orphan and move toward a more
-          defined compounded-use pathway. That would be a meaningful shift. But
-          as of April 2026, that has not happened.
+          And the pathway itself is worth being precise about. If this completes,
+          it authorizes{" "}
+          <strong className="text-navy">
+            licensed pharmacies to compound TB-500 against a prescription
+          </strong>
+          . It does not touch the research-chemical market. The vial you can buy
+          online is not more legal, more regulated, or better characterized than
+          it was in June.
         </p>
         <p className="mt-4 font-semibold text-navy">
           TB-500 is not FDA approved for any indication.
@@ -739,11 +771,12 @@ export default function TB500Page() {
           says it does.
         </p>
         <p className="mt-4 leading-relaxed text-navy/70">
-          The regulatory side is also worth tracking. The April 22, 2026
-          Category 2 removal is not FDA approval, but the July 23, 2026 PCAC
-          consultation is a real checkpoint. If TB-500 moves toward a defined
-          wound-healing compounding pathway, that would be a meaningful
-          development.
+          The regulatory side moved in July 2026, and it moved in TB-500&apos;s
+          favor — an 8–6 PCAC recommendation for the 503A bulks list with a
+          wound-healing indication. But recommended is not authorized, the vote
+          went against FDA&apos;s own scientific staff, and the rulemaking that
+          would actually change anything is likely a year or two out. It is a
+          real signal, not a green light.
         </p>
         <p className="mt-4 leading-relaxed text-navy/70">
           Until then, the most practical concern is purity and identity.

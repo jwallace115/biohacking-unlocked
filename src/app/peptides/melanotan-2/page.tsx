@@ -525,8 +525,8 @@ export default function MelanotanIIPage() {
               a: "My read is yes, conceptually. The more switches a peptide hits, the harder it is to isolate the effect you want from the effects you do not.",
             },
             {
-              q: "What will the PCAC consultation conclude?",
-              a: "The February 2027 FDA process is worth watching, especially given the safety history around MT-II.",
+              q: "What will the February 2027 PCAC consultation conclude?",
+              a: "It has not happened yet — FDA has said it will hold the meeting before the end of February 2027, and the specific date has not been announced. Melanotan II is on that agenda alongside GHK-Cu, LL-37, dihexa and PEG-MGF. Worth watching, especially given the safety history around MT-II.",
             },
           ].map((item) => (
             <li

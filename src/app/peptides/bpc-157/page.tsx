@@ -8,7 +8,7 @@ import AuthorByline from "@/components/AuthorByline";
 export const metadata: Metadata = {
   title: "BPC-157: What the Research Actually Shows (2026)",
   description:
-    "Deep-dive into BPC-157 research: 30+ years of animal data, early human trials, the VEGFR2 mechanism, regulatory updates as of April 2026, purity risks, and practical guidance.",
+    "Deep-dive into BPC-157 research: 30+ years of animal data, early human trials, the VEGFR2 mechanism, regulatory updates as of August 2026 including the July PCAC vote, purity risks, and practical guidance.",
 };
 
 export default function BPC157Page() {
@@ -30,7 +30,7 @@ export default function BPC157Page() {
       <h1 className="mt-4 text-3xl font-bold text-navy md:text-4xl">
         BPC-157: What the Research Actually Shows
       </h1>
-      <p className="mt-2 text-sm text-navy/50">Last updated: April 2026</p>
+      <p className="mt-2 text-sm text-navy/50">Last updated: August 2026</p>
       <AuthorByline />
 
       <p className="mt-6 text-lg leading-relaxed text-navy/80">
@@ -61,7 +61,7 @@ export default function BPC157Page() {
       <p className="mt-4 leading-relaxed text-navy/70">
         This page is not a recommendation and not medical advice. It is my
         working summary of what the research actually shows, what people are
-        using it for, what regulators are saying as of April 2026, and where the
+        using it for, what regulators are saying as of August 2026, and where the
         picture is still being painted. Where I am stating a fact, I am citing
         it. Where I am sharing my read on the research, I am saying that out
         loud.
@@ -330,45 +330,71 @@ export default function BPC157Page() {
       {/* Regulatory situation */}
       <section className="mt-12">
         <h2 className="text-2xl font-bold text-navy">
-          The regulatory situation (April 2026)
+          The regulatory situation (August 2026)
         </h2>
         <p className="mt-2 text-sm text-navy/50">
           Regulatory status is the part of any peptide page that goes stale
-          fastest, so this section is current as of April 2026.
+          fastest, so this section is current as of August 2026. I track the full
+          picture on the{" "}
+          <Link
+            href="/fda-peptide-status"
+            className="text-accent-dark underline underline-offset-2 hover:text-accent"
+          >
+            FDA peptide status tracker
+          </Link>
+          .
         </p>
         <p className="mt-4 leading-relaxed text-navy/70">
-          The big update:{" "}
-          <strong className="text-navy">
-            BPC-157 was removed from the FDA Category 2 list effective April 22,
-            2026
-          </strong>
-          , under FDA docket FDA-2025-N-6895. Marketing has predictably gone wild
-          with this. Some sites are framing it as if FDA approved BPC-157 or gave
-          it a green light.
+          BPC-157 just had the biggest two days in its regulatory history. On{" "}
+          <strong className="text-navy">July 23, 2026</strong>, FDA&apos;s
+          Pharmacy Compounding Advisory Committee voted{" "}
+          <strong className="text-navy">8–6, with one abstention</strong>, to
+          recommend BPC-157 for inclusion on the 503A bulks list, with an
+          ulcerative colitis indication. That vote came after FDA&apos;s own
+          scientific staff recommended <em>against</em> it — and against all six
+          other peptides on the agenda. Reporters in the room described an
+          audible gasp when the tally was read.
+        </p>
+        <p className="mt-4 leading-relaxed text-navy/70">
+          Predictably, a lot of the internet turned that into &ldquo;FDA
+          approves BPC-157.&rdquo;
         </p>
         <div className="mt-4 rounded-lg border border-amber-200 bg-amber-50 p-5">
           <p className="text-sm leading-relaxed text-amber-900/80">
-            <strong>It did not.</strong> The removal happened because the
-            original nominators withdrew their nominations. Removal from Category
-            2 is not approval. It does not turn research-use products into
-            FDA-approved medicine. What it does is move BPC-157 toward the next
-            decision point — a Pharmacy Compounding Advisory Committee
-            consultation scheduled for{" "}
-            <strong>July 23, 2026</strong>, which is expected to evaluate BPC-157
-            acetate and BPC-157 free base for possible inclusion on the 503A
-            bulks list, including consideration of an ulcerative colitis
-            indication.
+            <strong>It is not approval, and it is not even authorization.</strong>{" "}
+            PCAC votes are advisory and non-binding. As of August 2026, BPC-157
+            still cannot be lawfully compounded. For that to change, FDA has to
+            accept the recommendation, publish a proposed rule, run a public
+            comment period, and issue a final rule. There is no statutory
+            deadline. The last time FDA ran this process for 503A bulk
+            substances, it took more than two years — proposed rule December
+            2016, final rule February 2019. Legal analysts covering the July vote
+            are putting the realistic range at twelve to twenty-four months or
+            longer.
           </p>
         </div>
         <p className="mt-4 leading-relaxed text-navy/70">
-          That July 2026 consultation is the inflection point I would watch most
-          closely. Inclusion on the 503A bulks list would mean BPC-157 could be
-          legally compounded by licensed pharmacies for specific indications. That
-          would be a meaningful regulatory shift — not the same as FDA-approved
-          drug status, but a formal pathway that does not currently exist. If
-          that consultation opens a clearer pathway, BPC-157 stops being just a
-          research-chemical peptide and becomes a peptide with a real regulatory
-          lane. That is a story worth tracking.
+          There is a wrinkle worth knowing. A substance under FDA review used to
+          land in <strong className="text-navy">Category 1</strong>, which came
+          with some enforcement discretion while the review ran. Since January 7,
+          2025, newly nominated substances do not get those categorical
+          assignments automatically, and a favorable PCAC vote does not confer
+          Category 1 status on its own. So BPC-157 is currently in an odd spot:
+          recommended by a committee, unauthorized by rule, holding no interim
+          protection. That is a step forward from where it was in April, when it
+          came off the Category 2 list under docket FDA-2025-N-6895 after the
+          original nominators withdrew — but it is a smaller step than the
+          headlines suggest.
+        </p>
+        <p className="mt-4 leading-relaxed text-navy/70">
+          The other thing to be clear about: this pathway leads to{" "}
+          <strong className="text-navy">
+            licensed compounding pharmacies dispensing against a prescription
+          </strong>
+          . It does not lead to the research-chemical market. If it completes,
+          the winner is a patient with a prescription, not a vial in an online
+          checkout cart. Nothing about the vote makes research-use product more
+          legal, more tested, or more legitimate than it was in June.
         </p>
         <p className="mt-4 font-medium text-navy">A few other regulatory notes:</p>
         <ul className="mt-4 space-y-2">
@@ -378,8 +404,7 @@ export default function BPC157Page() {
               <strong className="text-navy">WADA</strong> has specifically named
               BPC-157 on the Prohibited List under S0 (non-approved substances)
               since the 2022 list. It is banned at all times in WADA-tested
-              sport. USADA has explained that BPC-157 was added because it is
-              clinically unapproved and sold as an experimental peptide.
+              sport. The PCAC vote has no effect on anti-doping status.
             </span>
           </li>
           <li className="flex items-start gap-3 text-sm text-navy/70">
@@ -397,16 +422,28 @@ export default function BPC157Page() {
             <span>
               <strong className="text-navy">FDA</strong> has flagged BPC-157
               specifically for peptide impurities, API characterization concerns,
-              and lack of adequate human exposure data — concerns that connect
-              directly to the purity question covered next.
+              and lack of adequate human exposure data. Those same concerns were
+              central to staff&apos;s argument against the July recommendation,
+              and they connect directly to the purity question covered next.
+            </span>
+          </li>
+          <li className="flex items-start gap-3 text-sm text-navy/70">
+            <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+            <span>
+              <strong className="text-navy">The evidence FDA saw:</strong> the
+              clinical support for the ulcerative colitis indication came down
+              largely to one small randomized trial of 53 patients from 2005 —
+              for a condition that already has multiple approved treatments.
+              Worth knowing when you read that the committee voted yes.
             </span>
           </li>
         </ul>
         <p className="mt-4 leading-relaxed text-navy/70">
           Bottom line: BPC-157 is in the most active regulatory window of its
-          existence. The July 2026 PCAC consultation will probably move things in
-          a clearer direction, and that is the date I have circled on the
-          calendar.
+          existence, and July moved it in a direction nobody would have predicted
+          a year ago. But recommended is not approved, and approved is not what
+          happened. The next real checkpoint is whatever FDA decides to do with
+          the recommendation.
         </p>
       </section>
 
@@ -530,7 +567,7 @@ export default function BPC157Page() {
         <p className="mt-4 leading-relaxed text-navy/70">
           BPC-157 has interesting biology, decades of animal research behind it,
           a small but growing human research base, and a regulatory situation
-          that is actively moving as of April 2026. All four of those things are
+          that is actively moving as of August 2026. All four of those things are
           true at once, and put together, they make BPC-157 one of the more
           interesting peptides in this category.
         </p>
@@ -540,13 +577,16 @@ export default function BPC157Page() {
           fibroblast activation — are the kind of biology that explains why so
           many people in injury-recovery communities have gravitated toward it.
           The human evidence is early but is accumulating. The regulatory
-          situation is in a window of active reconsideration that will probably
-          resolve into something clearer after the July 2026 PCAC consultation.
+          situation is in the most active window of reconsideration it has ever
+          been in — an FDA advisory committee recommended it for a compounding
+          pathway in July 2026, over the objection of the agency&apos;s own
+          scientists.
         </p>
         <p className="mt-4 leading-relaxed text-navy/70">
-          My honest read: if July 2026 opens a clearer pathway, this could
-          become one of the more important peptides to watch over the next few
-          years. The animal data is hard to ignore. The mechanisms make sense.
+          My honest read: if FDA follows through on the July 2026
+          recommendation, this could become one of the more important peptides to
+          watch over the next few years — though that is a rulemaking process
+          measured in years, not months, and it may not happen at all. The animal data is hard to ignore. The mechanisms make sense.
           The human research is early, but I do not think early automatically
           means worthless — early means early. There is a real difference between
           &ldquo;this peptide is overhyped marketing nonsense&rdquo; and

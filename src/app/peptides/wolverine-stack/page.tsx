@@ -29,7 +29,7 @@ export default function WolverineStackPage() {
       <h1 className="mt-4 text-3xl font-bold text-navy md:text-4xl">
         The Wolverine Stack: BPC-157 + TB-500
       </h1>
-      <p className="mt-2 text-sm text-navy/50">Last updated: April 2026</p>
+      <p className="mt-2 text-sm text-navy/50">Last updated: August 2026</p>
       <AuthorByline />
 
       <p className="mt-6 text-lg leading-relaxed text-navy/80">
@@ -344,21 +344,26 @@ export default function WolverineStackPage() {
             <p className="text-sm font-semibold text-navy">BPC-157</p>
             <p className="mt-1 text-sm leading-relaxed text-navy/70">
               Not FDA approved. Removed from Category 2 effective April 22,
-              2026 after nominator withdrawal. Scheduled for PCAC consultation
-              on July 23, 2026. WADA prohibited under S0.
+              2026 after nominator withdrawal. On July 23, 2026 an FDA advisory
+              committee voted 8&ndash;6 to recommend it for the 503A bulks list
+              &mdash; a non-binding recommendation, not an authorization. WADA
+              prohibited under S0.
             </p>
           </div>
           <div className="rounded-lg border border-gray-200 bg-gray-50 p-4">
             <p className="text-sm font-semibold text-navy">TB-500</p>
             <p className="mt-1 text-sm leading-relaxed text-navy/70">
               Not FDA approved. Also removed from Category 2 effective April 22,
-              2026. Also scheduled for PCAC consultation on July 23, 2026. WADA
-              prohibits thymosin-beta-4 and its derivatives under S2.
+              2026. Also recommended 8&ndash;6 by the same advisory committee on
+              July 23, 2026, with a wound-healing indication. Same caveat: a
+              recommendation is not an authorization. WADA prohibits
+              thymosin-beta-4 and its derivatives under S2.
             </p>
           </div>
         </div>
         <p className="mt-4 font-medium text-navy">
-          That shared July 23, 2026 date is worth watching.
+          Both halves of this stack cleared the same advisory vote on the same
+          day &mdash; and neither one is any more legal because of it.
         </p>
         <p className="mt-4 leading-relaxed text-navy/70">
           For the Wolverine Stack, both compounds are moving through the same

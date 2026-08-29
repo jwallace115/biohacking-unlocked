@@ -22,6 +22,11 @@ const peptideLinks = [
   { href: "/peptides/semax", label: "Semax" },
 ];
 
+const trackerLink = {
+  href: "/fda-peptide-status",
+  label: "FDA Status Tracker",
+};
+
 const stackLinks = [
   { href: "/peptides/wolverine-stack", label: "Wolverine Stack" },
   { href: "/peptides/gh-stack", label: "GH Stack" },
@@ -96,8 +101,16 @@ export default function Navbar() {
                   </div>
                   <div className="mt-3 border-t border-white/10 pt-3">
                     <Link
+                      href={trackerLink.href}
+                      className="flex items-center gap-2 rounded px-2 py-1.5 text-xs font-medium text-white/80 hover:bg-white/5 hover:text-white transition-colors"
+                      onClick={() => setPeptidesOpen(false)}
+                    >
+                      <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
+                      {trackerLink.label}
+                    </Link>
+                    <Link
                       href="/peptides"
-                      className="block text-xs font-medium text-accent hover:text-accent-dark transition-colors"
+                      className="mt-2 block text-xs font-medium text-accent hover:text-accent-dark transition-colors"
                       onClick={() => setPeptidesOpen(false)}
                     >
                       View all guides &rarr;
@@ -176,6 +189,13 @@ export default function Navbar() {
             <p className="text-[10px] font-medium uppercase tracking-widest text-white/30">
               Peptides
             </p>
+            <Link
+              href={trackerLink.href}
+              className="block py-1.5 text-sm font-medium text-accent hover:text-white transition-colors"
+              onClick={() => setMobileOpen(false)}
+            >
+              {trackerLink.label}
+            </Link>
             {peptideLinks.map((link) => (
               <Link
                 key={link.href}

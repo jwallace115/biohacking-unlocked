@@ -2,21 +2,22 @@ import type { MetadataRoute } from "next";
 
 const BASE_URL = "https://biohackingunlocked.com";
 
-export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    {
-      url: BASE_URL,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 1.0,
-    },
-    {
-      url: `${BASE_URL}/best-peptide-sources`,
-      lastModified: new Date(),
-      changeFrequency: "weekly",
-      priority: 0.9,
-    },
-    ...[
+// Priority tiers. Every live route belongs to exactly one tier.
+const tiers: { priority: number; routes: string[] }[] = [
+  {
+    // Revenue + regulatory authority pages
+    priority: 0.9,
+    routes: ["/best-peptide-sources", "/fda-peptide-status"],
+  },
+  {
+    // Hubs
+    priority: 0.85,
+    routes: ["/peptides", "/sleep", "/reviews", "/start-here"],
+  },
+  {
+    // Individual compound + stack guides
+    priority: 0.8,
+    routes: [
       "/peptides/bpc-157",
       "/peptides/tb-500",
       "/peptides/ghk-cu",
@@ -29,30 +30,68 @@ export default function sitemap(): MetadataRoute.Sitemap {
       "/peptides/semax",
       "/peptides/wolverine-stack",
       "/peptides/gh-stack",
-    ].map((route) => ({
-      url: `${BASE_URL}${route}`,
-      lastModified: new Date(),
-      changeFrequency: "weekly" as const,
-      priority: 0.8,
-    })),
-    ...[
+    ],
+  },
+  {
+    // Problem-focused guides
+    priority: 0.75,
+    routes: [
+      "/peptides-for-recovery",
+      "/peptides-for-skin",
+      "/peptides-for-fat-loss",
+      "/peptides-for-sleep",
+      "/peptides-for-brain-health",
+    ],
+  },
+  {
+    // Education, safety, trust and reviews
+    priority: 0.7,
+    routes: [
+      "/peptides/what-are-peptides",
+      "/peptides/how-peptides-work",
+      "/peptides/peptide-safety",
+      "/peptides/how-to-store-peptides",
+      "/peptides/research-vs-pharma-peptides",
       "/peptide-coa-explained",
       "/how-to-identify-fake-peptides",
+      "/peptide-side-effects",
+      "/peptide-quality-testing",
+      "/peptide-research-safety",
+      "/reviews/swiss-chems-review",
+      "/sleep/why-sleep-matters-for-biohacking",
+      "/sleep/what-sleep-trackers-actually-measure",
+    ],
+  },
+  {
+    // Site furniture
+    priority: 0.5,
+    routes: [
       "/about",
       "/editorial-policy",
       "/contact",
       "/disclaimer",
       "/privacy-policy",
-      "/start-here",
-      "/peptide-side-effects",
-      "/peptide-quality-testing",
-      "/peptide-research-safety",
-      "/reviews",
-    ].map((route) => ({
-      url: `${BASE_URL}${route}`,
-      lastModified: new Date(),
+    ],
+  },
+];
+
+export default function sitemap(): MetadataRoute.Sitemap {
+  const lastModified = new Date();
+
+  return [
+    {
+      url: BASE_URL,
+      lastModified,
       changeFrequency: "weekly" as const,
-      priority: 0.7,
-    })),
+      priority: 1.0,
+    },
+    ...tiers.flatMap((tier) =>
+      tier.routes.map((route) => ({
+        url: `${BASE_URL}${route}`,
+        lastModified,
+        changeFrequency: "weekly" as const,
+        priority: tier.priority,
+      }))
+    ),
   ];
 }

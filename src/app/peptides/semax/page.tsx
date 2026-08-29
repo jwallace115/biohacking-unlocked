@@ -7,7 +7,7 @@ import AuthorByline from "@/components/AuthorByline";
 export const metadata: Metadata = {
   title: "Semax: What the Research Actually Shows (2026)",
   description:
-    "Deep-dive into Semax research: the ACTH-fragment origin, BDNF and neuroprotection, Russian stroke-recovery data, Selank + Semax stack, regulatory status, and July 2026 PCAC review.",
+    "Deep-dive into Semax research: the ACTH-fragment origin, BDNF and neuroprotection, Russian stroke-recovery data, Selank + Semax stack, regulatory status, and the July 2026 PCAC vote outcome.",
 };
 
 export default function SemaxPage() {
@@ -29,7 +29,7 @@ export default function SemaxPage() {
       <h1 className="mt-4 text-3xl font-bold text-navy md:text-4xl">
         Semax: What the Research Actually Shows
       </h1>
-      <p className="mt-2 text-sm text-navy/50">Last updated: April 2026</p>
+      <p className="mt-2 text-sm text-navy/50">Last updated: August 2026</p>
       <AuthorByline />
 
       <p className="mt-6 text-lg leading-relaxed text-navy/80">
@@ -369,7 +369,7 @@ export default function SemaxPage() {
       {/* Regulatory situation */}
       <section className="mt-12">
         <h2 className="text-2xl font-bold text-navy">
-          The regulatory situation (April 2026)
+          The regulatory situation (August 2026)
         </h2>
         <ul className="mt-4 space-y-4">
           <li className="rounded-lg border border-gray-200 bg-gray-50 p-4">
@@ -393,20 +393,57 @@ export default function SemaxPage() {
           </li>
         </ul>
         <p className="mt-4 leading-relaxed text-navy/70">
-          As of April 2026, Semax was removed from FDA&apos;s Category 2 list
-          after nominator withdrawal — docket FDA-2025-N-6895. Category 2
-          removal is not a finding of safety or efficacy.
+          Semax came off FDA&apos;s Category 2 list in April 2026 after
+          nominator withdrawal — docket FDA-2025-N-6895. Category 2 removal was
+          never a finding of safety or efficacy. What happened next is the more
+          interesting part.
         </p>
         <div className="mt-4 rounded-lg border border-gray-200 bg-gray-50 p-5">
           <p className="text-sm leading-relaxed text-navy/70">
             <strong className="text-navy">
-              FDA&apos;s Pharmacy Compounding Advisory Committee consultation for
-              Semax acetate and Semax free base is scheduled for July 24, 2026.
+              On July 24, 2026, FDA&apos;s Pharmacy Compounding Advisory
+              Committee voted 8–5, with one abstention, to recommend Semax for
+              inclusion on the 503A bulks list
             </strong>{" "}
-            Whatever FDA does in that process will be the next meaningful U.S.
-            regulatory signal for Semax. That is worth watching.
+            — for cerebral ischemia, migraine, and trigeminal neuralgia. Semax
+            was one of six peptides that got a favorable vote across the two-day
+            meeting. Emideltide (DSIP) was the only one that failed.
           </p>
         </div>
+        <p className="mt-4 leading-relaxed text-navy/70">
+          That is a genuinely notable moment for a compound most Americans have
+          never heard of. It is also not what a lot of people are reporting it
+          as.
+        </p>
+        <div className="mt-4 rounded-lg border border-amber-200 bg-amber-50 p-5">
+          <p className="text-sm leading-relaxed text-amber-900/80">
+            <strong>
+              As of August 2026, Semax still cannot be lawfully compounded in the
+              United States.
+            </strong>{" "}
+            PCAC recommendations are advisory and non-binding. FDA has to accept
+            the recommendation, publish a proposed rule, take public comment, and
+            issue a final rule before anything changes — a process with no
+            deadline that analysts estimate at twelve to twenty-four months or
+            longer. FDA&apos;s own scientific staff had recommended against all
+            seven peptides, including Semax, on evidence-quality grounds.
+          </p>
+        </div>
+        <p className="mt-4 leading-relaxed text-navy/70">
+          Worth noting what this pathway is and is not. It leads to a licensed
+          pharmacy compounding Semax against a prescription for a named
+          indication. It does not touch the research-chemical market, and it does
+          not make the nasal spray you can order online any more regulated,
+          tested, or legitimate than it was in June. Full detail on the vote,
+          the objections, and the timeline lives on the{" "}
+          <Link
+            href="/fda-peptide-status"
+            className="text-accent-dark underline underline-offset-2 hover:text-accent"
+          >
+            FDA peptide status tracker
+          </Link>
+          .
+        </p>
 
         <h3 className="mt-6 text-lg font-semibold text-navy">WADA</h3>
         <p className="mt-2 leading-relaxed text-navy/70">
@@ -422,10 +459,11 @@ export default function SemaxPage() {
           legal framing, not a safety guarantee.
         </p>
         <p className="mt-4 leading-relaxed text-navy/70">
-          My read: the July 2026 PCAC date makes Semax one of the more
-          interesting regulatory watches on the site. This is not just an old
-          Russian nootropic sitting in the background. It is actively coming up
-          in the U.S. compounding conversation.
+          My read: the July 2026 vote makes Semax one of the more interesting
+          regulatory watches on the site. This is not just an old Russian
+          nootropic sitting in the background — a U.S. advisory committee just
+          recommended it for a compounding pathway. Whether FDA follows through
+          is the open question, and that answer is probably a year or more away.
         </p>
       </section>
 
@@ -516,8 +554,8 @@ export default function SemaxPage() {
               a: "The pairing makes sense. Combination data is not established.",
             },
             {
-              q: "What happens at the July 2026 PCAC consultation?",
-              a: "That will be the next meaningful U.S. regulatory signal.",
+              q: "What happened at the July 2026 PCAC consultation?",
+              a: "The committee voted 8-5, with one abstention, to recommend Semax for the 503A bulks list. The vote is non-binding — FDA still has to run rulemaking before Semax can be lawfully compounded, which is likely a year or more away.",
             },
             {
               q: "How much of the nootropic reputation is extrapolated from stroke and injury contexts?",
@@ -572,7 +610,7 @@ export default function SemaxPage() {
         <p className="mt-4 leading-relaxed text-navy/70">
           The BDNF and NGF story is compelling. The ACTH-fragment origin is
           fascinating. The intranasal use history is different from the usual
-          peptide-vial conversation. And the July 2026 PCAC review gives Semax a
+          peptide-vial conversation. And the July 2026 PCAC recommendation gives Semax a
           real U.S. regulatory moment to watch.
         </p>
         <p className="mt-4 leading-relaxed text-navy/70">
