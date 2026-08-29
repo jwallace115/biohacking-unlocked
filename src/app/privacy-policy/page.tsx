@@ -25,7 +25,7 @@ export default function PrivacyPolicyPage() {
       <h1 className="text-3xl font-bold text-navy md:text-4xl">
         Privacy Policy
       </h1>
-      <p className="mt-2 text-sm text-navy/50">Last updated: April 2026</p>
+      <p className="mt-2 text-sm text-navy/50">Last updated: August 2026</p>
 
       <p className="mt-6 leading-relaxed text-navy/70">
         This Privacy Policy describes how Biohacking Unlocked collects, uses,
@@ -56,6 +56,27 @@ export default function PrivacyPolicyPage() {
           and forwarded to the site author. This information is used only to
           respond to your message and is not shared with third parties or used
           for marketing.
+        </p>
+
+        <h3 className="mt-6 text-lg font-semibold text-navy">
+          Email list signups
+        </h3>
+        <p className="mt-2 leading-relaxed text-navy/70">
+          If you sign up for the COA checklist or the regulatory update email,
+          your email address is transmitted to Kit (formerly ConvertKit), a
+          third-party email service provider, and stored there. We also record
+          which page you signed up from, so we know which content is useful.
+          Your address is used only to send you the material you asked for and
+          the update email. It is never sold, rented, or shared with vendors or
+          advertisers. Every email includes a one-click unsubscribe link, and
+          you can ask to be deleted from the list at any time through the{" "}
+          <Link
+            href="/contact"
+            className="text-accent-dark underline underline-offset-2 hover:text-accent"
+          >
+            contact page
+          </Link>
+          .
         </p>
 
         <h3 className="mt-6 text-lg font-semibold text-navy">Cookies</h3>

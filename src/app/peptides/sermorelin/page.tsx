@@ -4,6 +4,7 @@ import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
 import { ArticleSchema } from "@/components/JsonLd";
+import EmailSignup from "@/components/EmailSignup";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/peptides/sermorelin" },
@@ -643,6 +644,8 @@ export default function SermorelinPage() {
           <AffiliateDisclosure />
         </div>
       </section>
+
+      <EmailSignup variant="inline" source="article-peptides-sermorelin" />
 
       {/* Disclaimer */}
       <section className="mt-12 rounded-lg border border-gray-200 bg-gray-50 p-5">

@@ -5,6 +5,7 @@ import COABadge from "@/components/COABadge";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
 import { ArticleSchema } from "@/components/JsonLd";
+import EmailSignup from "@/components/EmailSignup";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/peptides/bpc-157" },
@@ -698,6 +699,8 @@ export default function BPC157Page() {
           Find Trusted Peptide Sources
         </Link>
       </section>
+
+      <EmailSignup variant="inline" source="article-peptides-bpc-157" />
 
       {/* Disclaimer */}
       <section className="mt-12 rounded-lg border border-gray-200 bg-gray-50 p-5">

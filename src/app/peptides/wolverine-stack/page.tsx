@@ -4,6 +4,7 @@ import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
 import { ArticleSchema } from "@/components/JsonLd";
+import EmailSignup from "@/components/EmailSignup";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/peptides/wolverine-stack" },
@@ -517,6 +518,8 @@ export default function WolverineStackPage() {
       <section className="mt-10">
         <AffiliateDisclosure />
       </section>
+
+      <EmailSignup variant="inline" source="article-peptides-wolverine-stack" />
 
       {/* Disclaimer */}
       <section className="mt-12 rounded-lg border border-gray-200 bg-gray-50 p-5">

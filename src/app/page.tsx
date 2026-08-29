@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import EmailSignup from "@/components/EmailSignup";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -238,6 +239,8 @@ export default function HomePage() {
           </div>
         </div>
       </section>
+
+      <EmailSignup variant="panel" source="homepage" />
 
       {/* Bottom CTA */}
       <section className="bg-navy py-16 text-center text-white md:py-20">

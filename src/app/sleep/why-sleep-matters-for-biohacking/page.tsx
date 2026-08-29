@@ -3,6 +3,7 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AuthorByline from "@/components/AuthorByline";
 import { ArticleSchema } from "@/components/JsonLd";
+import EmailSignup from "@/components/EmailSignup";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/sleep/why-sleep-matters-for-biohacking" },
@@ -511,6 +512,8 @@ export default function WhySleepMattersPage() {
           </Link>
         </p>
       </section>
+
+      <EmailSignup variant="inline" source="article-sleep-why-sleep-matters-for-biohacking" />
 
       {/* Disclaimer */}
       <section className="mt-12 rounded-lg border border-gray-200 bg-gray-50 p-5">

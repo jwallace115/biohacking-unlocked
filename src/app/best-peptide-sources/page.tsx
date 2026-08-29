@@ -4,6 +4,7 @@ import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import COABadge from "@/components/COABadge";
 import AffiliateLink from "@/components/AffiliateLink";
 import { ArticleSchema } from "@/components/JsonLd";
+import EmailSignup from "@/components/EmailSignup";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/best-peptide-sources" },
@@ -430,6 +431,8 @@ export default function BestPeptideSourcesPage() {
           </Link>
         </div>
       </section>
+
+      <EmailSignup variant="inline" source="article-best-peptide-sources" />
 
       {/* Disclaimer */}
       <section className="mt-12 rounded-lg border border-gray-200 bg-gray-50 p-5">

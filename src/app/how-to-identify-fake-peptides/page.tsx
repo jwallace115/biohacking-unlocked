@@ -3,6 +3,7 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AuthorByline from "@/components/AuthorByline";
 import { ArticleSchema } from "@/components/JsonLd";
+import EmailSignup from "@/components/EmailSignup";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/how-to-identify-fake-peptides" },
@@ -271,6 +272,8 @@ export default function HowToIdentifyFakePeptidesPage() {
       <section className="mt-10">
         <AffiliateDisclosure />
       </section>
+
+      <EmailSignup variant="inline" source="article-how-to-identify-fake-peptides" />
 
       {/* Disclaimer */}
       <section className="mt-12 rounded-lg border border-gray-200 bg-gray-50 p-5">

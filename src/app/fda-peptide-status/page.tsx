@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import AuthorByline from "@/components/AuthorByline";
 import { ArticleSchema } from "@/components/JsonLd";
+import EmailSignup from "@/components/EmailSignup";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/fda-peptide-status" },
@@ -556,6 +557,8 @@ export default function FDAPeptideStatusPage() {
           recommendations, and the February 2027 meeting.
         </p>
       </section>
+
+      <EmailSignup variant="inline" source="article-fda-peptide-status" />
 
       {/* Related */}
       <section className="mt-12 rounded-xl border border-gray-200 bg-gray-50 p-6">
