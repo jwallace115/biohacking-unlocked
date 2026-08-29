@@ -2,8 +2,21 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptide-coa-explained" },
+  openGraph: {
+    type: "article",
+    url: "/peptide-coa-explained",
+    title: "How to Verify a Peptide COA \u2014 The 6-Point Check (2026)",
+    description: "Learn how to verify a peptide Certificate of Analysis. Lab verification, batch matching, identity vs purity, COA forgery patterns, and the approved testing labs.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "How to Verify a Peptide COA \u2014 The 6-Point Check (2026)",
+    description: "Learn how to verify a peptide Certificate of Analysis. Lab verification, batch matching, identity vs purity, COA forgery patterns, and the approved testing labs.",
+  },
   title: "How to Verify a Peptide COA — The 6-Point Check (2026)",
   description:
     "Learn how to verify a peptide Certificate of Analysis. Lab verification, batch matching, identity vs purity, COA forgery patterns, and the approved testing labs.",
@@ -12,6 +25,13 @@ export const metadata: Metadata = {
 export default function PeptideCOAExplainedPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"How to Verify a Peptide COA \u2014 The 6-Point Check (2026)"}
+        description={"Learn how to verify a peptide Certificate of Analysis. Lab verification, batch matching, identity vs purity, COA forgery patterns, and the approved testing labs."}
+        path="/peptide-coa-explained"
+        dateModified="2026-04-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "How to Verify a Peptide COA", "path": "/peptide-coa-explained"}]}
+      />
       <h1 className="text-3xl font-bold text-navy md:text-4xl">
         How to Verify a Peptide COA
       </h1>

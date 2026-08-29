@@ -3,16 +3,60 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/tb-500" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/tb-500",
+    title: "TB-500: What the Research Actually Shows (2026)",
+    description: "Deep-dive into TB-500 and thymosin beta-4 research: the identity problem, animal and human data, the Wolverine stack, regulatory updates as of August 2026 including the July PCAC vote, and purity risks.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "TB-500: What the Research Actually Shows (2026)",
+    description: "Deep-dive into TB-500 and thymosin beta-4 research: the identity problem, animal and human data, the Wolverine stack, regulatory updates as of August 2026 including the July PCAC vote, and purity risks.",
+  },
   title: "TB-500: What the Research Actually Shows (2026)",
   description:
     "Deep-dive into TB-500 and thymosin beta-4 research: the identity problem, animal and human data, the Wolverine stack, regulatory updates as of August 2026 including the July PCAC vote, and purity risks.",
 };
 
+const openQuestions = [
+            {
+              q: "Does the TB-500 fragment reproduce full thymosin beta-4 effects?",
+              a: "This is the core question. Full TB4 has the stronger research base. TB-500 is usually a synthetic fragment. The fragment may capture some relevant biology, but the human clinical evidence does not fully answer that.",
+            },
+            {
+              q: "What is the long-term human safety profile?",
+              a: "The human research is limited, especially for the TB-500 fragment specifically. Short-term signals from TB4-related research are useful, but they do not replace multi-year safety data.",
+            },
+            {
+              q: "What is an effective human dose?",
+              a: "Community consensus around 2\u20135 mg per week is not the same thing as a medically validated dosing standard. It is a pattern of reported use, not a clinical guideline.",
+            },
+            {
+              q: "What about cancer risk?",
+              a: "This is theoretical, but worth mentioning once. TB4 is overexpressed in some tumor types, and the biology involves angiogenesis and cell migration. That does not prove TB-500 causes cancer. It means the question cannot be waved away. There is no good human cancer-risk dataset for TB-500 specifically.",
+            },
+            {
+              q: "Do commercial TB-500 products match the research molecule?",
+              a: "This is the TB-500-specific issue that makes the page different from BPC-157. If a product labeled TB-500 is actually a different fragment, underdosed, contaminated, or mislabeled, then the research comparison becomes shaky from the start.",
+            },
+          ];
+
 export default function TB500Page() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"TB-500: What the Research Actually Shows (2026)"}
+        description={"Deep-dive into TB-500 and thymosin beta-4 research: the identity problem, animal and human data, the Wolverine stack, regulatory updates as of August 2026 including the July PCAC vote, and purity risks."}
+        path="/peptides/tb-500"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "TB-500", "path": "/peptides/tb-500"}]}
+        faqs={openQuestions}
+      />
       {/* Breadcrumb */}
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
@@ -80,7 +124,7 @@ export default function TB500Page() {
 
       <AffiliateBox
         productName="TB-500"
-        productUrl="https://ascensionpeptides.com/product/tb-500-5mg/ref/Biohackingunlocked/"
+        product="tb-500"
         size="5mg"
       />
 
@@ -671,28 +715,7 @@ export default function TB500Page() {
           A few honest open questions worth knowing about, and my read on each:
         </p>
         <ul className="mt-4 space-y-4">
-          {[
-            {
-              q: "Does the TB-500 fragment reproduce full thymosin beta-4 effects?",
-              a: "This is the core question. Full TB4 has the stronger research base. TB-500 is usually a synthetic fragment. The fragment may capture some relevant biology, but the human clinical evidence does not fully answer that.",
-            },
-            {
-              q: "What is the long-term human safety profile?",
-              a: "The human research is limited, especially for the TB-500 fragment specifically. Short-term signals from TB4-related research are useful, but they do not replace multi-year safety data.",
-            },
-            {
-              q: "What is an effective human dose?",
-              a: "Community consensus around 2\u20135 mg per week is not the same thing as a medically validated dosing standard. It is a pattern of reported use, not a clinical guideline.",
-            },
-            {
-              q: "What about cancer risk?",
-              a: "This is theoretical, but worth mentioning once. TB4 is overexpressed in some tumor types, and the biology involves angiogenesis and cell migration. That does not prove TB-500 causes cancer. It means the question cannot be waved away. There is no good human cancer-risk dataset for TB-500 specifically.",
-            },
-            {
-              q: "Do commercial TB-500 products match the research molecule?",
-              a: "This is the TB-500-specific issue that makes the page different from BPC-157. If a product labeled TB-500 is actually a different fragment, underdosed, contaminated, or mislabeled, then the research comparison becomes shaky from the start.",
-            },
-          ].map((item) => (
+          {openQuestions.map((item) => (
             <li
               key={item.q}
               className="rounded-lg border border-gray-200 bg-gray-50 p-4"

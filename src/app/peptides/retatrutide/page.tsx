@@ -3,8 +3,21 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/retatrutide" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/retatrutide",
+    title: "Retatrutide: What the Research Actually Shows (2026)",
+    description: "Deep-dive into retatrutide research: the triple agonist GLP-1/GIP/glucagon story, Jastreboff Phase 2 data, 24% weight loss signal, regulatory status, and gray-market risks as of April 2026.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Retatrutide: What the Research Actually Shows (2026)",
+    description: "Deep-dive into retatrutide research: the triple agonist GLP-1/GIP/glucagon story, Jastreboff Phase 2 data, 24% weight loss signal, regulatory status, and gray-market risks as of April 2026.",
+  },
   title: "Retatrutide: What the Research Actually Shows (2026)",
   description:
     "Deep-dive into retatrutide research: the triple agonist GLP-1/GIP/glucagon story, Jastreboff Phase 2 data, 24% weight loss signal, regulatory status, and gray-market risks as of April 2026.",
@@ -13,6 +26,13 @@ export const metadata: Metadata = {
 export default function RetatrutidePage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Retatrutide: What the Research Actually Shows (2026)"}
+        description={"Deep-dive into retatrutide research: the triple agonist GLP-1/GIP/glucagon story, Jastreboff Phase 2 data, 24% weight loss signal, regulatory status, and gray-market risks as of April 2026."}
+        path="/peptides/retatrutide"
+        dateModified="2026-04-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Retatrutide", "path": "/peptides/retatrutide"}]}
+      />
       {/* Breadcrumb */}
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
@@ -86,7 +106,7 @@ export default function RetatrutidePage() {
 
       <AffiliateBox
         productName="Retatrutide"
-        productUrl="https://ascensionpeptides.com/product/r-10/ref/Biohackingunlocked/"
+        product="retatrutide"
       />
 
       {/* What Retatrutide actually is */}

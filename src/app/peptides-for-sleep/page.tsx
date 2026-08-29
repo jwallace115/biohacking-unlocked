@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides-for-sleep" },
+  openGraph: {
+    type: "article",
+    url: "/peptides-for-sleep",
+    title: "Best Peptides for Sleep \u2014 Improve Sleep Quality Naturally",
+    description: "Discover peptides that may improve sleep quality and duration. Research on Ipamorelin, CJC-1295, and their effects on sleep.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Best Peptides for Sleep \u2014 Improve Sleep Quality Naturally",
+    description: "Discover peptides that may improve sleep quality and duration. Research on Ipamorelin, CJC-1295, and their effects on sleep.",
+  },
   title: "Best Peptides for Sleep — Improve Sleep Quality Naturally",
   description:
     "Discover peptides that may improve sleep quality and duration. Research on Ipamorelin, CJC-1295, and their effects on sleep.",
@@ -11,6 +24,13 @@ export const metadata: Metadata = {
 export default function PeptidesForSleepPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Best Peptides for Sleep \u2014 Improve Sleep Quality Naturally"}
+        description={"Discover peptides that may improve sleep quality and duration. Research on Ipamorelin, CJC-1295, and their effects on sleep."}
+        path="/peptides-for-sleep"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Best Peptides for Sleep", "path": "/peptides-for-sleep"}]}
+      />
       <h1 className="text-3xl font-bold text-navy md:text-4xl">
         Best Peptides for Sleep
       </h1>

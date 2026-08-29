@@ -2,8 +2,21 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/sleep/what-sleep-trackers-actually-measure" },
+  openGraph: {
+    type: "article",
+    url: "/sleep/what-sleep-trackers-actually-measure",
+    title: "What Sleep Trackers Actually Measure",
+    description: "Your sleep tracker is not reading your brain. It is reading your wrist. Here is what that means for the data you are looking at every morning.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "What Sleep Trackers Actually Measure",
+    description: "Your sleep tracker is not reading your brain. It is reading your wrist. Here is what that means for the data you are looking at every morning.",
+  },
   title: "What Sleep Trackers Actually Measure",
   description:
     "Your sleep tracker is not reading your brain. It is reading your wrist. Here is what that means for the data you are looking at every morning.",
@@ -12,6 +25,13 @@ export const metadata: Metadata = {
 export default function WhatSleepTrackersActuallyMeasurePage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"What Sleep Trackers Actually Measure"}
+        description={"Your sleep tracker is not reading your brain. It is reading your wrist. Here is what that means for the data you are looking at every morning."}
+        path="/sleep/what-sleep-trackers-actually-measure"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Sleep", "path": "/sleep"}, {"name": "Sleep Trackers", "path": "/sleep/what-sleep-trackers-actually-measure"}]}
+      />
       {/* Breadcrumb */}
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/sleep" className="hover:text-accent-dark">

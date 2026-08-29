@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptide-research-safety" },
+  openGraph: {
+    type: "article",
+    url: "/peptide-research-safety",
+    title: "Peptide Research Safety \u2014 Best Practices & Protocols",
+    description: "Safety protocols for peptide research. Proper handling, storage, contamination prevention, and responsible use.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Peptide Research Safety \u2014 Best Practices & Protocols",
+    description: "Safety protocols for peptide research. Proper handling, storage, contamination prevention, and responsible use.",
+  },
   title: "Peptide Research Safety — Best Practices & Protocols",
   description:
     "Safety protocols for peptide research. Proper handling, storage, contamination prevention, and responsible use.",
@@ -11,6 +24,13 @@ export const metadata: Metadata = {
 export default function PeptideResearchSafetyPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Peptide Research Safety \u2014 Best Practices & Protocols"}
+        description={"Safety protocols for peptide research. Proper handling, storage, contamination prevention, and responsible use."}
+        path="/peptide-research-safety"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Peptide Research Safety", "path": "/peptide-research-safety"}]}
+      />
       <h1 className="text-3xl font-bold text-navy md:text-4xl">
         Peptide Research Safety
       </h1>

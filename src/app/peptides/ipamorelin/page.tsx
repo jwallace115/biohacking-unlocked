@@ -3,16 +3,68 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/ipamorelin" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/ipamorelin",
+    title: "Ipamorelin: What the Research Actually Shows (2026)",
+    description: "Deep-dive into Ipamorelin research: the selective GHRP story, Raun 1998 human data, the CJC-1295 stack, Beck trial failure, regulatory updates as of April 2026, and purity risks.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Ipamorelin: What the Research Actually Shows (2026)",
+    description: "Deep-dive into Ipamorelin research: the selective GHRP story, Raun 1998 human data, the CJC-1295 stack, Beck trial failure, regulatory updates as of April 2026, and purity risks.",
+  },
   title: "Ipamorelin: What the Research Actually Shows (2026)",
   description:
     "Deep-dive into Ipamorelin research: the selective GHRP story, Raun 1998 human data, the CJC-1295 stack, Beck trial failure, regulatory updates as of April 2026, and purity risks.",
 };
 
+const openQuestions = [
+            {
+              q: "Does GH elevation from Ipamorelin translate to clinical benefits in healthy adults?",
+              a: "The GH-release pharmacology is established. The body-composition, recovery, sleep, and anti-aging outcomes are not.",
+            },
+            {
+              q: "What is the long-term safety picture?",
+              a: "Short-term pharmacology data is not the same as long-term repeated-use safety. That dataset does not exist yet.",
+            },
+            {
+              q: "What happens to IGF-1 with chronic use?",
+              a: "GH-axis stimulation raises IGF-1. Chronic IGF-1 elevation is associated in epidemiological research with several cancer types. That does not prove Ipamorelin causes cancer, but it is a reason the question cannot be dismissed.",
+            },
+            {
+              q: "What happens to glucose and insulin sensitivity?",
+              a: "GH signaling can affect glucose metabolism. Long-term effects in healthy users are not well characterized.",
+            },
+            {
+              q: "Does pre-bed timing actually improve outcomes?",
+              a: "The reasoning is physiologically coherent. Better timing logic is not the same as proven better outcomes.",
+            },
+            {
+              q: "Does the CJC-1295 + Ipamorelin stack outperform either compound alone in humans?",
+              a: "Mechanistically, the stack makes sense. The clinical outcome data is not there yet.",
+            },
+            {
+              q: "Why did the Beck postoperative ileus trial fail?",
+              a: "It may simply mean Ipamorelin was not effective for that GI indication. It may also be a useful reminder that translating receptor activity into real clinical outcomes is harder than the mechanism makes it look.",
+            },
+          ];
+
 export default function IpamorelinPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Ipamorelin: What the Research Actually Shows (2026)"}
+        description={"Deep-dive into Ipamorelin research: the selective GHRP story, Raun 1998 human data, the CJC-1295 stack, Beck trial failure, regulatory updates as of April 2026, and purity risks."}
+        path="/peptides/ipamorelin"
+        dateModified="2026-04-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Ipamorelin", "path": "/peptides/ipamorelin"}]}
+        faqs={openQuestions}
+      />
       {/* Breadcrumb */}
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
@@ -78,7 +130,7 @@ export default function IpamorelinPage() {
 
       <AffiliateBox
         productName="Ipamorelin"
-        productUrl="https://ascensionpeptides.com/Ipamorelin/ref/Biohackingunlocked/"
+        product="ipamorelin"
       />
 
       {/* What Ipamorelin actually is */}
@@ -565,36 +617,7 @@ export default function IpamorelinPage() {
           A few honest open questions, and my read on each:
         </p>
         <ul className="mt-4 space-y-4">
-          {[
-            {
-              q: "Does GH elevation from Ipamorelin translate to clinical benefits in healthy adults?",
-              a: "The GH-release pharmacology is established. The body-composition, recovery, sleep, and anti-aging outcomes are not.",
-            },
-            {
-              q: "What is the long-term safety picture?",
-              a: "Short-term pharmacology data is not the same as long-term repeated-use safety. That dataset does not exist yet.",
-            },
-            {
-              q: "What happens to IGF-1 with chronic use?",
-              a: "GH-axis stimulation raises IGF-1. Chronic IGF-1 elevation is associated in epidemiological research with several cancer types. That does not prove Ipamorelin causes cancer, but it is a reason the question cannot be dismissed.",
-            },
-            {
-              q: "What happens to glucose and insulin sensitivity?",
-              a: "GH signaling can affect glucose metabolism. Long-term effects in healthy users are not well characterized.",
-            },
-            {
-              q: "Does pre-bed timing actually improve outcomes?",
-              a: "The reasoning is physiologically coherent. Better timing logic is not the same as proven better outcomes.",
-            },
-            {
-              q: "Does the CJC-1295 + Ipamorelin stack outperform either compound alone in humans?",
-              a: "Mechanistically, the stack makes sense. The clinical outcome data is not there yet.",
-            },
-            {
-              q: "Why did the Beck postoperative ileus trial fail?",
-              a: "It may simply mean Ipamorelin was not effective for that GI indication. It may also be a useful reminder that translating receptor activity into real clinical outcomes is harder than the mechanism makes it look.",
-            },
-          ].map((item) => (
+          {openQuestions.map((item) => (
             <li
               key={item.q}
               className="rounded-lg border border-gray-200 bg-gray-50 p-4"

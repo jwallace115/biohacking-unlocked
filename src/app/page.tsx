@@ -2,6 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/" },
+  openGraph: {
+    type: "website",
+    url: "/",
+    title: "Biohacking Unlocked \u2014 Research-First Biohacking Guides",
+    description: "Peptides, sleep tools, recovery tech, red light therapy, and supplements \u2014 explained in plain English. Research-first. Ad-free. Built by a first responder who did the work.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Biohacking Unlocked \u2014 Research-First Biohacking Guides",
+    description: "Peptides, sleep tools, recovery tech, red light therapy, and supplements \u2014 explained in plain English. Research-first. Ad-free. Built by a first responder who did the work.",
+  },
   title: "Biohacking Unlocked — Research-First Biohacking Guides",
   description:
     "Peptides, sleep tools, recovery tech, red light therapy, and supplements — explained in plain English. Research-first. Ad-free. Built by a first responder who did the work.",

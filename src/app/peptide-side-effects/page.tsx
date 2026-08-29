@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptide-side-effects" },
+  openGraph: {
+    type: "article",
+    url: "/peptide-side-effects",
+    title: "Peptide Side Effects \u2014 Complete Guide to Risks & Reactions",
+    description: "Understand common and rare peptide side effects. Learn what to watch for and when to seek medical attention.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Peptide Side Effects \u2014 Complete Guide to Risks & Reactions",
+    description: "Understand common and rare peptide side effects. Learn what to watch for and when to seek medical attention.",
+  },
   title: "Peptide Side Effects — Complete Guide to Risks & Reactions",
   description:
     "Understand common and rare peptide side effects. Learn what to watch for and when to seek medical attention.",
@@ -11,6 +24,13 @@ export const metadata: Metadata = {
 export default function PeptideSideEffectsPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Peptide Side Effects \u2014 Complete Guide to Risks & Reactions"}
+        description={"Understand common and rare peptide side effects. Learn what to watch for and when to seek medical attention."}
+        path="/peptide-side-effects"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Peptide Side Effects", "path": "/peptide-side-effects"}]}
+      />
       <h1 className="text-3xl font-bold text-navy md:text-4xl">
         Peptide Side Effects
       </h1>

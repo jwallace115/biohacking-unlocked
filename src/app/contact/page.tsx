@@ -2,6 +2,18 @@ import type { Metadata } from "next";
 import ContactForm from "@/components/ContactForm";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/contact" },
+  openGraph: {
+    type: "website",
+    url: "/contact",
+    title: "Get in Touch \u2014 Contact Biohacking Unlocked",
+    description: "Have a question about the research, a factual correction, or a vendor tip? Contact Scott Williams at Biohacking Unlocked.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Get in Touch \u2014 Contact Biohacking Unlocked",
+    description: "Have a question about the research, a factual correction, or a vendor tip? Contact Scott Williams at Biohacking Unlocked.",
+  },
   title: "Get in Touch — Contact Biohacking Unlocked",
   description:
     "Have a question about the research, a factual correction, or a vendor tip? Contact Scott Williams at Biohacking Unlocked.",

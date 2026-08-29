@@ -3,16 +3,64 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/melanotan-2" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/melanotan-2",
+    title: "Melanotan II: What the Research Actually Shows (2026)",
+    description: "Deep-dive into Melanotan II research: melanocortin biology, tanning mechanism, mole and melanoma concerns, PT-141 connection, regulatory status, and safety profile as of April 2026.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Melanotan II: What the Research Actually Shows (2026)",
+    description: "Deep-dive into Melanotan II research: melanocortin biology, tanning mechanism, mole and melanoma concerns, PT-141 connection, regulatory status, and safety profile as of April 2026.",
+  },
   title: "Melanotan II: What the Research Actually Shows (2026)",
   description:
     "Deep-dive into Melanotan II research: melanocortin biology, tanning mechanism, mole and melanoma concerns, PT-141 connection, regulatory status, and safety profile as of April 2026.",
 };
 
+const openQuestions = [
+            {
+              q: "Does Melanotan II cause melanoma, or does it reveal pre-existing risk?",
+              a: "This is not settled. Case reports exist, but causation is not proven.",
+            },
+            {
+              q: "What is the long-term mole-change profile?",
+              a: "We do not have large, long-term monitored datasets of repeated community-style use.",
+            },
+            {
+              q: "Is appetite suppression medically meaningful?",
+              a: "The pathway is real, but MT-II is not an approved weight-management drug and the non-selective effect profile makes this a rough tool for that goal.",
+            },
+            {
+              q: "What are the cardiovascular effects with chronic use?",
+              a: "Blood pressure effects and autonomic symptoms are part of the melanocortin receptor story, but long-term data is limited.",
+            },
+            {
+              q: "Is non-selective melanocortin activation inherently harder to manage?",
+              a: "My read is yes, conceptually. The more switches a peptide hits, the harder it is to isolate the effect you want from the effects you do not.",
+            },
+            {
+              q: "What will the February 2027 PCAC consultation conclude?",
+              a: "It has not happened yet — FDA has said it will hold the meeting before the end of February 2027, and the specific date has not been announced. Melanotan II is on that agenda alongside GHK-Cu, LL-37, dihexa and PEG-MGF. Worth watching, especially given the safety history around MT-II.",
+            },
+          ];
+
 export default function MelanotanIIPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Melanotan II: What the Research Actually Shows (2026)"}
+        description={"Deep-dive into Melanotan II research: melanocortin biology, tanning mechanism, mole and melanoma concerns, PT-141 connection, regulatory status, and safety profile as of April 2026."}
+        path="/peptides/melanotan-2"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Melanotan II", "path": "/peptides/melanotan-2"}]}
+        faqs={openQuestions}
+      />
       {/* Breadcrumb */}
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
@@ -29,7 +77,7 @@ export default function MelanotanIIPage() {
       <h1 className="mt-4 text-3xl font-bold text-navy md:text-4xl">
         Melanotan II: What the Research Actually Shows
       </h1>
-      <p className="mt-2 text-sm text-navy/50">Last updated: April 2026</p>
+      <p className="mt-2 text-sm text-navy/50">Last updated: August 2026</p>
       <AuthorByline />
 
       <p className="mt-6 text-lg leading-relaxed text-navy/80">
@@ -85,7 +133,7 @@ export default function MelanotanIIPage() {
 
       <AffiliateBox
         productName="Melanotan II"
-        productUrl="https://ascensionpeptides.com/product/melanotan-ii-10mg/ref/Biohackingunlocked/"
+        product="melanotan-2"
         size="10mg"
       />
 
@@ -503,32 +551,7 @@ export default function MelanotanIIPage() {
           What isn&apos;t settled yet
         </h2>
         <ul className="mt-4 space-y-4">
-          {[
-            {
-              q: "Does Melanotan II cause melanoma, or does it reveal pre-existing risk?",
-              a: "This is not settled. Case reports exist, but causation is not proven.",
-            },
-            {
-              q: "What is the long-term mole-change profile?",
-              a: "We do not have large, long-term monitored datasets of repeated community-style use.",
-            },
-            {
-              q: "Is appetite suppression medically meaningful?",
-              a: "The pathway is real, but MT-II is not an approved weight-management drug and the non-selective effect profile makes this a rough tool for that goal.",
-            },
-            {
-              q: "What are the cardiovascular effects with chronic use?",
-              a: "Blood pressure effects and autonomic symptoms are part of the melanocortin receptor story, but long-term data is limited.",
-            },
-            {
-              q: "Is non-selective melanocortin activation inherently harder to manage?",
-              a: "My read is yes, conceptually. The more switches a peptide hits, the harder it is to isolate the effect you want from the effects you do not.",
-            },
-            {
-              q: "What will the February 2027 PCAC consultation conclude?",
-              a: "It has not happened yet — FDA has said it will hold the meeting before the end of February 2027, and the specific date has not been announced. Melanotan II is on that agenda alongside GHK-Cu, LL-37, dihexa and PEG-MGF. Worth watching, especially given the safety history around MT-II.",
-            },
-          ].map((item) => (
+          {openQuestions.map((item) => (
             <li
               key={item.q}
               className="rounded-lg border border-gray-200 bg-gray-50 p-4"

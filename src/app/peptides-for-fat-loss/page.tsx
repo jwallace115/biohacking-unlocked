@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides-for-fat-loss" },
+  openGraph: {
+    type: "article",
+    url: "/peptides-for-fat-loss",
+    title: "Best Peptides for Fat Loss \u2014 Research-Based Guide",
+    description: "Evidence-based guide to peptides for fat loss. Research on CJC-1295, Ipamorelin, and growth hormone secretagogues.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Best Peptides for Fat Loss \u2014 Research-Based Guide",
+    description: "Evidence-based guide to peptides for fat loss. Research on CJC-1295, Ipamorelin, and growth hormone secretagogues.",
+  },
   title: "Best Peptides for Fat Loss — Research-Based Guide",
   description:
     "Evidence-based guide to peptides for fat loss. Research on CJC-1295, Ipamorelin, and growth hormone secretagogues.",
@@ -11,6 +24,13 @@ export const metadata: Metadata = {
 export default function PeptidesForFatLossPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Best Peptides for Fat Loss \u2014 Research-Based Guide"}
+        description={"Evidence-based guide to peptides for fat loss. Research on CJC-1295, Ipamorelin, and growth hormone secretagogues."}
+        path="/peptides-for-fat-loss"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Best Peptides for Fat Loss", "path": "/peptides-for-fat-loss"}]}
+      />
       <h1 className="text-3xl font-bold text-navy md:text-4xl">
         Best Peptides for Fat Loss
       </h1>

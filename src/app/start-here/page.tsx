@@ -1,7 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/start-here" },
+  openGraph: {
+    type: "article",
+    url: "/start-here",
+    title: "Start Here \u2014 Choose Your Research Path",
+    description: "New to biohacking? Start here. Choose from peptides, sleep, cold & heat therapy, red light therapy, and supplements \u2014 all explained in plain English.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Start Here \u2014 Choose Your Research Path",
+    description: "New to biohacking? Start here. Choose from peptides, sleep, cold & heat therapy, red light therapy, and supplements \u2014 all explained in plain English.",
+  },
   title: "Start Here — Choose Your Research Path",
   description:
     "New to biohacking? Start here. Choose from peptides, sleep, cold & heat therapy, red light therapy, and supplements — all explained in plain English.",
@@ -43,6 +56,13 @@ export default function StartHerePage() {
       {/* Hero */}
       <section className="bg-navy text-white">
         <div className="mx-auto max-w-3xl px-4 py-20 md:py-28">
+      <ArticleSchema
+        headline={"Start Here \u2014 Choose Your Research Path"}
+        description={"New to biohacking? Start here. Choose from peptides, sleep, cold & heat therapy, red light therapy, and supplements \u2014 all explained in plain English."}
+        path="/start-here"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Start here.", "path": "/start-here"}]}
+      />
           <h1 className="text-3xl font-bold tracking-tight md:text-5xl">
             Start here.
           </h1>

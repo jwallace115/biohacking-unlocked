@@ -1,7 +1,20 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/editorial-policy" },
+  openGraph: {
+    type: "article",
+    url: "/editorial-policy",
+    title: "Editorial Policy \u2014 How We Research & Write",
+    description: "How Biohacking Unlocked labels evidence, vets vendors, handles affiliate relationships, and maintains editorial standards. Written by Scott Williams.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Editorial Policy \u2014 How We Research & Write",
+    description: "How Biohacking Unlocked labels evidence, vets vendors, handles affiliate relationships, and maintains editorial standards. Written by Scott Williams.",
+  },
   title: "Editorial Policy — How We Research & Write",
   description:
     "How Biohacking Unlocked labels evidence, vets vendors, handles affiliate relationships, and maintains editorial standards. Written by Scott Williams.",
@@ -10,6 +23,13 @@ export const metadata: Metadata = {
 export default function EditorialPolicyPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Editorial Policy \u2014 How We Research & Write"}
+        description={"How Biohacking Unlocked labels evidence, vets vendors, handles affiliate relationships, and maintains editorial standards. Written by Scott Williams."}
+        path="/editorial-policy"
+        dateModified="2026-04-01"
+        breadcrumbs={[{"name": "Editorial Policy", "path": "/editorial-policy"}]}
+      />
       <h1 className="text-3xl font-bold text-navy md:text-4xl">
         Editorial Policy
       </h1>

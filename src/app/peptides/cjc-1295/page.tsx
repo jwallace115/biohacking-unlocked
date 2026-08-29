@@ -3,16 +3,68 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/cjc-1295" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/cjc-1295",
+    title: "CJC-1295: What the Research Actually Shows (2026)",
+    description: "Deep-dive into CJC-1295 research: with DAC vs without DAC, Phase 1 human data, the Ipamorelin stack, GH-axis pharmacology, regulatory updates as of April 2026, and purity risks.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "CJC-1295: What the Research Actually Shows (2026)",
+    description: "Deep-dive into CJC-1295 research: with DAC vs without DAC, Phase 1 human data, the Ipamorelin stack, GH-axis pharmacology, regulatory updates as of April 2026, and purity risks.",
+  },
   title: "CJC-1295: What the Research Actually Shows (2026)",
   description:
     "Deep-dive into CJC-1295 research: with DAC vs without DAC, Phase 1 human data, the Ipamorelin stack, GH-axis pharmacology, regulatory updates as of April 2026, and purity risks.",
 };
 
+const openQuestions = [
+            {
+              q: "Does GH/IGF-1 elevation in healthy adults translate to clinical benefits?",
+              a: "The pharmacology is established. The clinical outcomes in healthy people are not.",
+            },
+            {
+              q: "What are the long-term cardiovascular effects?",
+              a: "The Phase II event and FDA-flagged reactions mean this deserves a real answer that the current data does not fully provide.",
+            },
+            {
+              q: "Does the DAC version carry extra risk from sustained GH elevation?",
+              a: "The Ionescu paper shows pulsatility is preserved but trough GH is elevated. Whether a chronically elevated GH baseline has different long-term consequences than a pulsatile-only pattern is not established.",
+            },
+            {
+              q: "What happens to glucose metabolism with chronic use?",
+              a: "GH axis stimulation can affect insulin sensitivity. The long-term picture for healthy users is not well characterized.",
+            },
+            {
+              q: "Cancer risk via IGF-1?",
+              a: "IGF-1 elevation is associated in epidemiological research with several cancer types. That does not prove CJC-1295 causes cancer, but it is a reason the question cannot be dismissed, especially with long-term use.",
+            },
+            {
+              q: "Does the CJC-1295 + Ipamorelin stack produce meaningful outcomes?",
+              a: "The mechanistic rationale is real. Human clinical outcome data on the combination in healthy adults is not there yet.",
+            },
+            {
+              q: "Does with-DAC offer any practical advantage over without-DAC?",
+              a: "The longer half-life is measurable. Whether that translates to better outcomes compared to a more physiological short-pulse approach has not been established.",
+            },
+          ];
+
 export default function CJC1295Page() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"CJC-1295: What the Research Actually Shows (2026)"}
+        description={"Deep-dive into CJC-1295 research: with DAC vs without DAC, Phase 1 human data, the Ipamorelin stack, GH-axis pharmacology, regulatory updates as of April 2026, and purity risks."}
+        path="/peptides/cjc-1295"
+        dateModified="2026-04-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "CJC-1295", "path": "/peptides/cjc-1295"}]}
+        faqs={openQuestions}
+      />
       {/* Breadcrumb */}
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
@@ -82,7 +134,7 @@ export default function CJC1295Page() {
 
       <AffiliateBox
         productName="CJC-1295"
-        productUrl="https://ascensionpeptides.com/product/cjc-1295-5mg/ref/Biohackingunlocked/"
+        product="cjc-1295"
         size="5mg"
       />
 
@@ -522,36 +574,7 @@ export default function CJC1295Page() {
           A few honest open questions, and my read on each:
         </p>
         <ul className="mt-4 space-y-4">
-          {[
-            {
-              q: "Does GH/IGF-1 elevation in healthy adults translate to clinical benefits?",
-              a: "The pharmacology is established. The clinical outcomes in healthy people are not.",
-            },
-            {
-              q: "What are the long-term cardiovascular effects?",
-              a: "The Phase II event and FDA-flagged reactions mean this deserves a real answer that the current data does not fully provide.",
-            },
-            {
-              q: "Does the DAC version carry extra risk from sustained GH elevation?",
-              a: "The Ionescu paper shows pulsatility is preserved but trough GH is elevated. Whether a chronically elevated GH baseline has different long-term consequences than a pulsatile-only pattern is not established.",
-            },
-            {
-              q: "What happens to glucose metabolism with chronic use?",
-              a: "GH axis stimulation can affect insulin sensitivity. The long-term picture for healthy users is not well characterized.",
-            },
-            {
-              q: "Cancer risk via IGF-1?",
-              a: "IGF-1 elevation is associated in epidemiological research with several cancer types. That does not prove CJC-1295 causes cancer, but it is a reason the question cannot be dismissed, especially with long-term use.",
-            },
-            {
-              q: "Does the CJC-1295 + Ipamorelin stack produce meaningful outcomes?",
-              a: "The mechanistic rationale is real. Human clinical outcome data on the combination in healthy adults is not there yet.",
-            },
-            {
-              q: "Does with-DAC offer any practical advantage over without-DAC?",
-              a: "The longer half-life is measurable. Whether that translates to better outcomes compared to a more physiological short-pulse approach has not been established.",
-            },
-          ].map((item) => (
+          {openQuestions.map((item) => (
             <li
               key={item.q}
               className="rounded-lg border border-gray-200 bg-gray-50 p-4"

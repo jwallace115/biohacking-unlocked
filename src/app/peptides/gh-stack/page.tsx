@@ -3,8 +3,21 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/gh-stack" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/gh-stack",
+    title: "The GH Stack: CJC-1295 + Ipamorelin \u2014 What the Research Shows (2026)",
+    description: "Deep-dive into the GH Stack: CJC-1295 without DAC + Ipamorelin. Two-switch GH-release logic, individual research, safety picture, community protocols, and why the combination has not been clinically proven.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "The GH Stack: CJC-1295 + Ipamorelin \u2014 What the Research Shows (2026)",
+    description: "Deep-dive into the GH Stack: CJC-1295 without DAC + Ipamorelin. Two-switch GH-release logic, individual research, safety picture, community protocols, and why the combination has not been clinically proven.",
+  },
   title: "The GH Stack: CJC-1295 + Ipamorelin — What the Research Shows (2026)",
   description:
     "Deep-dive into the GH Stack: CJC-1295 without DAC + Ipamorelin. Two-switch GH-release logic, individual research, safety picture, community protocols, and why the combination has not been clinically proven.",
@@ -13,6 +26,13 @@ export const metadata: Metadata = {
 export default function GHStackPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"The GH Stack: CJC-1295 + Ipamorelin \u2014 What the Research Shows (2026)"}
+        description={"Deep-dive into the GH Stack: CJC-1295 without DAC + Ipamorelin. Two-switch GH-release logic, individual research, safety picture, community protocols, and why the combination has not been clinically proven."}
+        path="/peptides/gh-stack"
+        dateModified="2026-04-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "GH Stack", "path": "/peptides/gh-stack"}]}
+      />
       {/* Breadcrumb */}
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
@@ -72,7 +92,7 @@ export default function GHStackPage() {
 
       <AffiliateBox
         productName="CJC-1295 + Ipamorelin"
-        productUrl="https://ascensionpeptides.com/product/fit-stack-cjc-1295-ipamorelin/ref/Biohackingunlocked/"
+        product="gh-stack"
       />
 
       {/* What the GH Stack actually is */}

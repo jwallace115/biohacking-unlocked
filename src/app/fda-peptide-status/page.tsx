@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/fda-peptide-status" },
+  openGraph: {
+    type: "article",
+    url: "/fda-peptide-status",
+    title: "FDA Peptide Status Tracker: What the July 2026 PCAC Vote Actually Changed",
+    description: "The FDA advisory committee voted to recommend six of seven peptides for compounding in July 2026 \u2014 over its own scientists' objections. Here is what the vote did, what it did not do, and what it means if you are buying research peptides today. Updated August 2026.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "FDA Peptide Status Tracker: What the July 2026 PCAC Vote Actually Changed",
+    description: "The FDA advisory committee voted to recommend six of seven peptides for compounding in July 2026 \u2014 over its own scientists' objections. Here is what the vote did, what it did not do, and what it means if you are buying research peptides today. Updated August 2026.",
+  },
   title: "FDA Peptide Status Tracker: What the July 2026 PCAC Vote Actually Changed",
   description:
     "The FDA advisory committee voted to recommend six of seven peptides for compounding in July 2026 — over its own scientists' objections. Here is what the vote did, what it did not do, and what it means if you are buying research peptides today. Updated August 2026.",
@@ -78,6 +91,13 @@ const upcoming = [
 export default function FDAPeptideStatusPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"FDA Peptide Status Tracker: What the July 2026 PCAC Vote Actually Changed"}
+        description={"The FDA advisory committee voted to recommend six of seven peptides for compounding in July 2026 \u2014 over its own scientists' objections. Here is what the vote did, what it did not do, and what it means if you are buying research peptides today. Updated August 2026."}
+        path="/fda-peptide-status"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "FDA Status Tracker", "path": "/fda-peptide-status"}]}
+      />
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
           Peptides

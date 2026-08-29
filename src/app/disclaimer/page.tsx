@@ -1,6 +1,18 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/disclaimer" },
+  openGraph: {
+    type: "article",
+    url: "/disclaimer",
+    title: "Disclaimer \u2014 Legal, Medical & Affiliate Disclosures",
+    description: "Full legal disclaimer for Biohacking Unlocked. Not medical advice. Research-use context, affiliate relationships, accuracy limitations, and liability.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Disclaimer \u2014 Legal, Medical & Affiliate Disclosures",
+    description: "Full legal disclaimer for Biohacking Unlocked. Not medical advice. Research-use context, affiliate relationships, accuracy limitations, and liability.",
+  },
   title: "Disclaimer — Legal, Medical & Affiliate Disclosures",
   description:
     "Full legal disclaimer for Biohacking Unlocked. Not medical advice. Research-use context, affiliate relationships, accuracy limitations, and liability.",

@@ -3,16 +3,68 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/sermorelin" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/sermorelin",
+    title: "Sermorelin: What the Research Actually Shows (2026)",
+    description: "Deep-dive into Sermorelin research: the FDA history, Geref approval and discontinuation, adult anti-aging evidence gap, compounding vs research-grade, and regulatory updates as of April 2026.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sermorelin: What the Research Actually Shows (2026)",
+    description: "Deep-dive into Sermorelin research: the FDA history, Geref approval and discontinuation, adult anti-aging evidence gap, compounding vs research-grade, and regulatory updates as of April 2026.",
+  },
   title: "Sermorelin: What the Research Actually Shows (2026)",
   description:
     "Deep-dive into Sermorelin research: the FDA history, Geref approval and discontinuation, adult anti-aging evidence gap, compounding vs research-grade, and regulatory updates as of April 2026.",
 };
 
+const openQuestions = [
+            {
+              q: "Does sermorelin produce meaningful clinical benefits in healthy non-deficient adults?",
+              a: "The pediatric GH deficiency history is real. Adult wellness outcomes are a separate evidence question.",
+            },
+            {
+              q: "How consistent is compounded sermorelin compared with Geref?",
+              a: "Compounded products can be legitimate, but they are not the same as an FDA-approved finished drug product.",
+            },
+            {
+              q: "What is the long-term safety picture for adult anti-aging use?",
+              a: "The FDA approval was for pediatric deficiency, not broad adult wellness use.",
+            },
+            {
+              q: "What happens to IGF-1 with chronic use?",
+              a: "Chronic GH-axis stimulation raises the same IGF-1-related questions as other GH peptides. Not proof of harm, but a reason the question belongs in the conversation.",
+            },
+            {
+              q: "What about thyroid function?",
+              a: "GH-axis stimulation can interact with thyroid physiology. Hypothyroidism is worth monitoring in this category \u2014 not the headline concern, but a real enough endocrine consideration to note.",
+            },
+            {
+              q: "What about glucose metabolism?",
+              a: "Growth hormone can affect insulin sensitivity, relevant for anyone with diabetes risk or existing glucose-control issues.",
+            },
+            {
+              q: "Does Sermorelin + Ipamorelin produce better outcomes than either alone?",
+              a: "The mechanism is coherent. Human outcome data on the combination is not established.",
+            },
+          ];
+
 export default function SermorelinPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Sermorelin: What the Research Actually Shows (2026)"}
+        description={"Deep-dive into Sermorelin research: the FDA history, Geref approval and discontinuation, adult anti-aging evidence gap, compounding vs research-grade, and regulatory updates as of April 2026."}
+        path="/peptides/sermorelin"
+        dateModified="2026-04-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Sermorelin", "path": "/peptides/sermorelin"}]}
+        faqs={openQuestions}
+      />
       {/* Breadcrumb */}
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
@@ -103,7 +155,7 @@ export default function SermorelinPage() {
 
       <AffiliateBox
         productName="Sermorelin"
-        productUrl="https://ascensionpeptides.com/Sermorelin/ref/Biohackingunlocked/"
+        product="sermorelin"
       />
 
       {/* What Sermorelin actually is */}
@@ -504,36 +556,7 @@ export default function SermorelinPage() {
           What isn&apos;t settled yet
         </h2>
         <ul className="mt-4 space-y-4">
-          {[
-            {
-              q: "Does sermorelin produce meaningful clinical benefits in healthy non-deficient adults?",
-              a: "The pediatric GH deficiency history is real. Adult wellness outcomes are a separate evidence question.",
-            },
-            {
-              q: "How consistent is compounded sermorelin compared with Geref?",
-              a: "Compounded products can be legitimate, but they are not the same as an FDA-approved finished drug product.",
-            },
-            {
-              q: "What is the long-term safety picture for adult anti-aging use?",
-              a: "The FDA approval was for pediatric deficiency, not broad adult wellness use.",
-            },
-            {
-              q: "What happens to IGF-1 with chronic use?",
-              a: "Chronic GH-axis stimulation raises the same IGF-1-related questions as other GH peptides. Not proof of harm, but a reason the question belongs in the conversation.",
-            },
-            {
-              q: "What about thyroid function?",
-              a: "GH-axis stimulation can interact with thyroid physiology. Hypothyroidism is worth monitoring in this category \u2014 not the headline concern, but a real enough endocrine consideration to note.",
-            },
-            {
-              q: "What about glucose metabolism?",
-              a: "Growth hormone can affect insulin sensitivity, relevant for anyone with diabetes risk or existing glucose-control issues.",
-            },
-            {
-              q: "Does Sermorelin + Ipamorelin produce better outcomes than either alone?",
-              a: "The mechanism is coherent. Human outcome data on the combination is not established.",
-            },
-          ].map((item) => (
+          {openQuestions.map((item) => (
             <li
               key={item.q}
               className="rounded-lg border border-gray-200 bg-gray-50 p-4"

@@ -3,16 +3,68 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/selank" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/selank",
+    title: "Selank: What the Research Actually Shows (2026)",
+    description: "Deep-dive into Selank research: the Russian nootropic tradition, tuftsin origins, anxiety and GABA biology, Selank + Semax stack, regulatory status, and Western evidence gap as of April 2026.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Selank: What the Research Actually Shows (2026)",
+    description: "Deep-dive into Selank research: the Russian nootropic tradition, tuftsin origins, anxiety and GABA biology, Selank + Semax stack, regulatory status, and Western evidence gap as of April 2026.",
+  },
   title: "Selank: What the Research Actually Shows (2026)",
   description:
     "Deep-dive into Selank research: the Russian nootropic tradition, tuftsin origins, anxiety and GABA biology, Selank + Semax stack, regulatory status, and Western evidence gap as of April 2026.",
 };
 
+const openQuestions = [
+            {
+              q: "Does Selank produce meaningful anxiolytic effects in controlled Western trials?",
+              a: "That is the big one. The Russian clinical experience is real, but Western replication is limited.",
+            },
+            {
+              q: "How does Selank compare to established anxiety medications?",
+              a: "There is not enough high-quality head-to-head research to place it confidently against SSRIs, benzodiazepines, buspirone, or other established options.",
+            },
+            {
+              q: "What is the long-term safety profile?",
+              a: "Regional use gives some comfort, but large long-term datasets by Western standards are limited.",
+            },
+            {
+              q: "Are the Russian clinical findings replicable?",
+              a: "This is not a criticism. It is the normal scientific question when a compound is studied mostly in one research system.",
+            },
+            {
+              q: "What are the chronic effects on BDNF, GABA, enkephalin, serotonin, and dopamine systems?",
+              a: "The mechanism story is interesting, but not fully mapped.",
+            },
+            {
+              q: "Does the Selank + Semax stack actually outperform either peptide alone?",
+              a: "The community logic is coherent. Human combination data is not established.",
+            },
+            {
+              q: "What does the U.S. regulatory path look like after Category 2 removal?",
+              a: "That remains an open question.",
+            },
+          ];
+
 export default function SelankPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Selank: What the Research Actually Shows (2026)"}
+        description={"Deep-dive into Selank research: the Russian nootropic tradition, tuftsin origins, anxiety and GABA biology, Selank + Semax stack, regulatory status, and Western evidence gap as of April 2026."}
+        path="/peptides/selank"
+        dateModified="2026-04-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Selank", "path": "/peptides/selank"}]}
+        faqs={openQuestions}
+      />
       {/* Breadcrumb */}
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
@@ -77,7 +129,7 @@ export default function SelankPage() {
 
       <AffiliateBox
         productName="Selank"
-        productUrl="https://ascensionpeptides.com/product/selank-10mg/ref/Biohackingunlocked/"
+        product="selank"
         size="10mg"
       />
 
@@ -473,36 +525,7 @@ export default function SelankPage() {
           What isn&apos;t settled yet
         </h2>
         <ul className="mt-4 space-y-4">
-          {[
-            {
-              q: "Does Selank produce meaningful anxiolytic effects in controlled Western trials?",
-              a: "That is the big one. The Russian clinical experience is real, but Western replication is limited.",
-            },
-            {
-              q: "How does Selank compare to established anxiety medications?",
-              a: "There is not enough high-quality head-to-head research to place it confidently against SSRIs, benzodiazepines, buspirone, or other established options.",
-            },
-            {
-              q: "What is the long-term safety profile?",
-              a: "Regional use gives some comfort, but large long-term datasets by Western standards are limited.",
-            },
-            {
-              q: "Are the Russian clinical findings replicable?",
-              a: "This is not a criticism. It is the normal scientific question when a compound is studied mostly in one research system.",
-            },
-            {
-              q: "What are the chronic effects on BDNF, GABA, enkephalin, serotonin, and dopamine systems?",
-              a: "The mechanism story is interesting, but not fully mapped.",
-            },
-            {
-              q: "Does the Selank + Semax stack actually outperform either peptide alone?",
-              a: "The community logic is coherent. Human combination data is not established.",
-            },
-            {
-              q: "What does the U.S. regulatory path look like after Category 2 removal?",
-              a: "That remains an open question.",
-            },
-          ].map((item) => (
+          {openQuestions.map((item) => (
             <li
               key={item.q}
               className="rounded-lg border border-gray-200 bg-gray-50 p-4"

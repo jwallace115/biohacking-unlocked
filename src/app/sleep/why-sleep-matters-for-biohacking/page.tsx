@@ -2,8 +2,21 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/sleep/why-sleep-matters-for-biohacking" },
+  openGraph: {
+    type: "article",
+    url: "/sleep/why-sleep-matters-for-biohacking",
+    title: "Why Sleep Is the Foundation of Every Biohack That Actually Works",
+    description: "Sleep is not a wellness habit. It is the substrate every biohacking protocol runs on. Here is what the research actually shows.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Why Sleep Is the Foundation of Every Biohack That Actually Works",
+    description: "Sleep is not a wellness habit. It is the substrate every biohacking protocol runs on. Here is what the research actually shows.",
+  },
   title:
     "Why Sleep Is the Foundation of Every Biohack That Actually Works",
   description:
@@ -13,6 +26,13 @@ export const metadata: Metadata = {
 export default function WhySleepMattersPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Why Sleep Is the Foundation of Every Biohack That Actually Works"}
+        description={"Sleep is not a wellness habit. It is the substrate every biohacking protocol runs on. Here is what the research actually shows."}
+        path="/sleep/why-sleep-matters-for-biohacking"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Sleep", "path": "/sleep"}, {"name": "Why Sleep Matters", "path": "/sleep/why-sleep-matters-for-biohacking"}]}
+      />
       {/* Breadcrumb */}
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/sleep" className="hover:text-accent-dark">

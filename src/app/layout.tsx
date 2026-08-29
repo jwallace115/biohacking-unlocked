@@ -6,6 +6,8 @@ import Navbar from "@/components/Navbar";
 import Footer from "@/components/Footer";
 import DisclaimerBanner from "@/components/DisclaimerBanner";
 import CookieNotice from "@/components/CookieNotice";
+import { SiteSchema } from "@/components/JsonLd";
+import { SITE_NAME, SITE_URL, SITE_TAGLINE } from "@/lib/site";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -17,14 +19,39 @@ const geistMono = Geist_Mono({
   subsets: ["latin"],
 });
 
+const DEFAULT_TITLE = `${SITE_NAME} — ${SITE_TAGLINE}`;
+const DEFAULT_DESCRIPTION =
+  "Your trusted starting point for evidence-based peptide and biohacking education. Research first, hype never.";
+
 export const metadata: Metadata = {
   title: {
-    default: "Biohacking Unlocked — Research First. Hype Never.",
-    template: "%s | Biohacking Unlocked",
+    default: DEFAULT_TITLE,
+    template: `%s | ${SITE_NAME}`,
   },
-  description:
-    "Your trusted starting point for evidence-based peptide and biohacking education. Research first, hype never.",
-  metadataBase: new URL("https://biohackingunlocked.com"),
+  description: DEFAULT_DESCRIPTION,
+  metadataBase: new URL(SITE_URL),
+  applicationName: SITE_NAME,
+  authors: [{ name: "Scott Williams", url: `${SITE_URL}/about` }],
+  creator: "Scott Williams",
+  publisher: SITE_NAME,
+  openGraph: {
+    type: "website",
+    siteName: SITE_NAME,
+    locale: "en_US",
+    url: SITE_URL,
+    title: DEFAULT_TITLE,
+    description: DEFAULT_DESCRIPTION,
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: DEFAULT_TITLE,
+    description: DEFAULT_DESCRIPTION,
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: { index: true, follow: true, "max-image-preview": "large", "max-snippet": -1 },
+  },
 };
 
 export default function RootLayout({
@@ -43,6 +70,7 @@ export default function RootLayout({
         <main className="flex-1">{children}</main>
         <Footer />
         <CookieNotice />
+        <SiteSchema />
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-QQG5WRHDKP"
           strategy="afterInteractive"

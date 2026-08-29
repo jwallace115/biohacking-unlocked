@@ -2,8 +2,21 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/how-to-identify-fake-peptides" },
+  openGraph: {
+    type: "article",
+    url: "/how-to-identify-fake-peptides",
+    title: "How to Identify Fake Peptides and Bad Vendors (2026)",
+    description: "12 red flag patterns for spotting fake peptides and untrustworthy vendors. COA forgery, enforcement cases, verification key removal, and the vendor checklist.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "How to Identify Fake Peptides and Bad Vendors (2026)",
+    description: "12 red flag patterns for spotting fake peptides and untrustworthy vendors. COA forgery, enforcement cases, verification key removal, and the vendor checklist.",
+  },
   title: "How to Identify Fake Peptides and Bad Vendors (2026)",
   description:
     "12 red flag patterns for spotting fake peptides and untrustworthy vendors. COA forgery, enforcement cases, verification key removal, and the vendor checklist.",
@@ -12,6 +25,13 @@ export const metadata: Metadata = {
 export default function HowToIdentifyFakePeptidesPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"How to Identify Fake Peptides and Bad Vendors (2026)"}
+        description={"12 red flag patterns for spotting fake peptides and untrustworthy vendors. COA forgery, enforcement cases, verification key removal, and the vendor checklist."}
+        path="/how-to-identify-fake-peptides"
+        dateModified="2026-04-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "How to Identify Fake Peptides and Bad Vendors", "path": "/how-to-identify-fake-peptides"}]}
+      />
       <h1 className="text-3xl font-bold text-navy md:text-4xl">
         How to Identify Fake Peptides and Bad Vendors
       </h1>

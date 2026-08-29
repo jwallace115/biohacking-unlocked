@@ -3,8 +3,21 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/wolverine-stack" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/wolverine-stack",
+    title: "The Wolverine Stack: BPC-157 + TB-500 \u2014 What the Research Shows (2026)",
+    description: "Deep-dive into the Wolverine Stack: BPC-157 + TB-500 for tissue repair. The mechanistic logic, individual research, community protocols, purity risks, and why the combination has not been clinically tested.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "The Wolverine Stack: BPC-157 + TB-500 \u2014 What the Research Shows (2026)",
+    description: "Deep-dive into the Wolverine Stack: BPC-157 + TB-500 for tissue repair. The mechanistic logic, individual research, community protocols, purity risks, and why the combination has not been clinically tested.",
+  },
   title: "The Wolverine Stack: BPC-157 + TB-500 — What the Research Shows (2026)",
   description:
     "Deep-dive into the Wolverine Stack: BPC-157 + TB-500 for tissue repair. The mechanistic logic, individual research, community protocols, purity risks, and why the combination has not been clinically tested.",
@@ -13,6 +26,13 @@ export const metadata: Metadata = {
 export default function WolverineStackPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"The Wolverine Stack: BPC-157 + TB-500 \u2014 What the Research Shows (2026)"}
+        description={"Deep-dive into the Wolverine Stack: BPC-157 + TB-500 for tissue repair. The mechanistic logic, individual research, community protocols, purity risks, and why the combination has not been clinically tested."}
+        path="/peptides/wolverine-stack"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Wolverine Stack", "path": "/peptides/wolverine-stack"}]}
+      />
       {/* Breadcrumb */}
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
@@ -80,7 +100,7 @@ export default function WolverineStackPage() {
 
       <AffiliateBox
         productName="Wolverine Stack"
-        productUrl="https://ascensionpeptides.com/product/wolverine-stack/ref/Biohackingunlocked/"
+        product="wolverine-stack"
       />
 
       {/* What the Wolverine Stack actually is */}

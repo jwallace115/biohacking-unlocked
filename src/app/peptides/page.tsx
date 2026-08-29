@@ -3,6 +3,18 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides" },
+  openGraph: {
+    type: "website",
+    url: "/peptides",
+    title: "Peptides Hub \u2014 Research-Backed Compound Guides",
+    description: "Your complete peptide resource. Explore compound guides, safety information, storage tips, and sourcing advice. Evidence-based and beginner-friendly.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Peptides Hub \u2014 Research-Backed Compound Guides",
+    description: "Your complete peptide resource. Explore compound guides, safety information, storage tips, and sourcing advice. Evidence-based and beginner-friendly.",
+  },
   title: "Peptides Hub — Research-Backed Compound Guides",
   description:
     "Your complete peptide resource. Explore compound guides, safety information, storage tips, and sourcing advice. Evidence-based and beginner-friendly.",

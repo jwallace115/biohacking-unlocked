@@ -2,6 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/sleep" },
+  openGraph: {
+    type: "website",
+    url: "/sleep",
+    title: "Sleep Hub \u2014 The Biology Behind Better Rest",
+    description: "Sleep is the substrate every biohacking protocol runs on. Research-backed guides on sleep architecture, tracking, and optimization for biohackers.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Sleep Hub \u2014 The Biology Behind Better Rest",
+    description: "Sleep is the substrate every biohacking protocol runs on. Research-backed guides on sleep architecture, tracking, and optimization for biohackers.",
+  },
   title: "Sleep Hub — The Biology Behind Better Rest",
   description:
     "Sleep is the substrate every biohacking protocol runs on. Research-backed guides on sleep architecture, tracking, and optimization for biohackers.",

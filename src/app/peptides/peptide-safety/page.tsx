@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/peptide-safety" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/peptide-safety",
+    title: "Peptide Safety \u2014 What You Need to Know",
+    description: "Understanding peptide safety: risks, side effects, quality concerns, and how to minimize harm. Research-based safety guide.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Peptide Safety \u2014 What You Need to Know",
+    description: "Understanding peptide safety: risks, side effects, quality concerns, and how to minimize harm. Research-based safety guide.",
+  },
   title: "Peptide Safety — What You Need to Know",
   description:
     "Understanding peptide safety: risks, side effects, quality concerns, and how to minimize harm. Research-based safety guide.",
@@ -12,6 +25,13 @@ export const metadata: Metadata = {
 export default function PeptideSafetyPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Peptide Safety \u2014 What You Need to Know"}
+        description={"Understanding peptide safety: risks, side effects, quality concerns, and how to minimize harm. Research-based safety guide."}
+        path="/peptides/peptide-safety"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Peptide Safety", "path": "/peptides/peptide-safety"}]}
+      />
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
           Peptides

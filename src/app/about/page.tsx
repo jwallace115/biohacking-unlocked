@@ -1,6 +1,19 @@
 import type { Metadata } from "next";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/about" },
+  openGraph: {
+    type: "article",
+    url: "/about",
+    title: "About Biohacking Unlocked \u2014 Who's Behind This Site",
+    description: "Meet Scott Williams \u2014 firefighter, paramedic, and the researcher behind Biohacking Unlocked. 25 years of first-responder experience applied to evidence-based peptide education.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "About Biohacking Unlocked \u2014 Who's Behind This Site",
+    description: "Meet Scott Williams \u2014 firefighter, paramedic, and the researcher behind Biohacking Unlocked. 25 years of first-responder experience applied to evidence-based peptide education.",
+  },
   title: "About Biohacking Unlocked — Who's Behind This Site",
   description:
     "Meet Scott Williams — firefighter, paramedic, and the researcher behind Biohacking Unlocked. 25 years of first-responder experience applied to evidence-based peptide education.",
@@ -9,6 +22,13 @@ export const metadata: Metadata = {
 export default function AboutPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"About Biohacking Unlocked \u2014 Who's Behind This Site"}
+        description={"Meet Scott Williams \u2014 firefighter, paramedic, and the researcher behind Biohacking Unlocked. 25 years of first-responder experience applied to evidence-based peptide education."}
+        path="/about"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "About Biohacking Unlocked", "path": "/about"}]}
+      />
       <h1 className="text-3xl font-bold text-navy md:text-4xl">
         About Biohacking Unlocked
       </h1>

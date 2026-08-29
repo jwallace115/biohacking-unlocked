@@ -2,6 +2,18 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/privacy-policy" },
+  openGraph: {
+    type: "article",
+    url: "/privacy-policy",
+    title: "Privacy Policy \u2014 How We Handle Your Data",
+    description: "Privacy policy for Biohacking Unlocked. What we collect, how we use it, third-party services, cookies, affiliate links, and your rights.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Privacy Policy \u2014 How We Handle Your Data",
+    description: "Privacy policy for Biohacking Unlocked. What we collect, how we use it, third-party services, cookies, affiliate links, and your rights.",
+  },
   title: "Privacy Policy — How We Handle Your Data",
   description:
     "Privacy policy for Biohacking Unlocked. What we collect, how we use it, third-party services, cookies, affiliate links, and your rights.",

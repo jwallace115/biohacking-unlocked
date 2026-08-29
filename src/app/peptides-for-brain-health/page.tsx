@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides-for-brain-health" },
+  openGraph: {
+    type: "article",
+    url: "/peptides-for-brain-health",
+    title: "Best Peptides for Brain Health \u2014 Nootropic Peptide Guide",
+    description: "Explore nootropic peptides for brain health, cognitive enhancement, and neuroprotection. Research on Selank, Semax, and more.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Best Peptides for Brain Health \u2014 Nootropic Peptide Guide",
+    description: "Explore nootropic peptides for brain health, cognitive enhancement, and neuroprotection. Research on Selank, Semax, and more.",
+  },
   title: "Best Peptides for Brain Health — Nootropic Peptide Guide",
   description:
     "Explore nootropic peptides for brain health, cognitive enhancement, and neuroprotection. Research on Selank, Semax, and more.",
@@ -11,6 +24,13 @@ export const metadata: Metadata = {
 export default function PeptidesForBrainHealthPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Best Peptides for Brain Health \u2014 Nootropic Peptide Guide"}
+        description={"Explore nootropic peptides for brain health, cognitive enhancement, and neuroprotection. Research on Selank, Semax, and more."}
+        path="/peptides-for-brain-health"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Best Peptides for Brain Health", "path": "/peptides-for-brain-health"}]}
+      />
       <h1 className="text-3xl font-bold text-navy md:text-4xl">
         Best Peptides for Brain Health
       </h1>

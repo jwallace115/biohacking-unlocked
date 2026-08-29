@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/how-to-store-peptides" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/how-to-store-peptides",
+    title: "How to Store Peptides \u2014 Proper Storage & Handling Guide",
+    description: "Learn how to properly store, reconstitute, and handle peptides to maintain potency. Temperature, light, and storage best practices.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "How to Store Peptides \u2014 Proper Storage & Handling Guide",
+    description: "Learn how to properly store, reconstitute, and handle peptides to maintain potency. Temperature, light, and storage best practices.",
+  },
   title: "How to Store Peptides — Proper Storage & Handling Guide",
   description:
     "Learn how to properly store, reconstitute, and handle peptides to maintain potency. Temperature, light, and storage best practices.",
@@ -12,6 +25,13 @@ export const metadata: Metadata = {
 export default function HowToStorePeptidesPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"How to Store Peptides \u2014 Proper Storage & Handling Guide"}
+        description={"Learn how to properly store, reconstitute, and handle peptides to maintain potency. Temperature, light, and storage best practices."}
+        path="/peptides/how-to-store-peptides"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "How to Store Peptides", "path": "/peptides/how-to-store-peptides"}]}
+      />
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
           Peptides

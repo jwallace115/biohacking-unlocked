@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides-for-recovery" },
+  openGraph: {
+    type: "article",
+    url: "/peptides-for-recovery",
+    title: "Best Peptides for Recovery \u2014 Evidence-Based Guide",
+    description: "Discover the best peptides for recovery from injury, surgery, and exercise. Research-backed guide covering BPC-157, TB-500, and more.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Best Peptides for Recovery \u2014 Evidence-Based Guide",
+    description: "Discover the best peptides for recovery from injury, surgery, and exercise. Research-backed guide covering BPC-157, TB-500, and more.",
+  },
   title: "Best Peptides for Recovery — Evidence-Based Guide",
   description:
     "Discover the best peptides for recovery from injury, surgery, and exercise. Research-backed guide covering BPC-157, TB-500, and more.",
@@ -11,6 +24,13 @@ export const metadata: Metadata = {
 export default function PeptidesForRecoveryPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Best Peptides for Recovery \u2014 Evidence-Based Guide"}
+        description={"Discover the best peptides for recovery from injury, surgery, and exercise. Research-backed guide covering BPC-157, TB-500, and more."}
+        path="/peptides-for-recovery"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Best Peptides for Recovery", "path": "/peptides-for-recovery"}]}
+      />
       <h1 className="text-3xl font-bold text-navy md:text-4xl">
         Best Peptides for Recovery
       </h1>

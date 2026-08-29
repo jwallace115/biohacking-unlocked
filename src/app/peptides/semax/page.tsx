@@ -3,16 +3,68 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/semax" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/semax",
+    title: "Semax: What the Research Actually Shows (2026)",
+    description: "Deep-dive into Semax research: the ACTH-fragment origin, BDNF and neuroprotection, Russian stroke-recovery data, Selank + Semax stack, regulatory status, and the July 2026 PCAC vote outcome.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Semax: What the Research Actually Shows (2026)",
+    description: "Deep-dive into Semax research: the ACTH-fragment origin, BDNF and neuroprotection, Russian stroke-recovery data, Selank + Semax stack, regulatory status, and the July 2026 PCAC vote outcome.",
+  },
   title: "Semax: What the Research Actually Shows (2026)",
   description:
     "Deep-dive into Semax research: the ACTH-fragment origin, BDNF and neuroprotection, Russian stroke-recovery data, Selank + Semax stack, regulatory status, and the July 2026 PCAC vote outcome.",
 };
 
+const openQuestions = [
+            {
+              q: "Does Semax improve cognition in healthy, non-injured adults?",
+              a: "The stroke evidence does not automatically answer this. That extrapolation needs its own research.",
+            },
+            {
+              q: "Are the Russian stroke findings replicable in Western trials?",
+              a: "Stroke recovery is a serious endpoint that deserves rigorous independent replication.",
+            },
+            {
+              q: "What are the long-term effects of BDNF and NGF modulation?",
+              a: "Neurotrophin pathways are exciting. Chronic modulation over years is a different question.",
+            },
+            {
+              q: "Does Semax have meaningful HPA-axis interactions with repeated use?",
+              a: "Because Semax comes from an ACTH fragment, it is fair to ask whether repeated use has any stress-axis effects, even though it was designed not to trigger the adrenal cortisol pathway.",
+            },
+            {
+              q: "Does the Selank + Semax stack outperform either compound alone?",
+              a: "The pairing makes sense. Combination data is not established.",
+            },
+            {
+              q: "What happened at the July 2026 PCAC consultation?",
+              a: "The committee voted 8-5, with one abstention, to recommend Semax for the 503A bulks list. The vote is non-binding — FDA still has to run rulemaking before Semax can be lawfully compounded, which is likely a year or more away.",
+            },
+            {
+              q: "How much of the nootropic reputation is extrapolated from stroke and injury contexts?",
+              a: "This is not a criticism. It is the key evidence question.",
+            },
+          ];
+
 export default function SemaxPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Semax: What the Research Actually Shows (2026)"}
+        description={"Deep-dive into Semax research: the ACTH-fragment origin, BDNF and neuroprotection, Russian stroke-recovery data, Selank + Semax stack, regulatory status, and the July 2026 PCAC vote outcome."}
+        path="/peptides/semax"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Semax", "path": "/peptides/semax"}]}
+        faqs={openQuestions}
+      />
       {/* Breadcrumb */}
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
@@ -88,7 +140,7 @@ export default function SemaxPage() {
 
       <AffiliateBox
         productName="Semax"
-        productUrl="https://ascensionpeptides.com/product/semax-10mg/ref/Biohackingunlocked/"
+        product="semax"
         size="10mg"
       />
 
@@ -532,36 +584,7 @@ export default function SemaxPage() {
           What isn&apos;t settled yet
         </h2>
         <ul className="mt-4 space-y-4">
-          {[
-            {
-              q: "Does Semax improve cognition in healthy, non-injured adults?",
-              a: "The stroke evidence does not automatically answer this. That extrapolation needs its own research.",
-            },
-            {
-              q: "Are the Russian stroke findings replicable in Western trials?",
-              a: "Stroke recovery is a serious endpoint that deserves rigorous independent replication.",
-            },
-            {
-              q: "What are the long-term effects of BDNF and NGF modulation?",
-              a: "Neurotrophin pathways are exciting. Chronic modulation over years is a different question.",
-            },
-            {
-              q: "Does Semax have meaningful HPA-axis interactions with repeated use?",
-              a: "Because Semax comes from an ACTH fragment, it is fair to ask whether repeated use has any stress-axis effects, even though it was designed not to trigger the adrenal cortisol pathway.",
-            },
-            {
-              q: "Does the Selank + Semax stack outperform either compound alone?",
-              a: "The pairing makes sense. Combination data is not established.",
-            },
-            {
-              q: "What happened at the July 2026 PCAC consultation?",
-              a: "The committee voted 8-5, with one abstention, to recommend Semax for the 503A bulks list. The vote is non-binding — FDA still has to run rulemaking before Semax can be lawfully compounded, which is likely a year or more away.",
-            },
-            {
-              q: "How much of the nootropic reputation is extrapolated from stroke and injury contexts?",
-              a: "This is not a criticism. It is the key evidence question.",
-            },
-          ].map((item) => (
+          {openQuestions.map((item) => (
             <li
               key={item.q}
               className="rounded-lg border border-gray-200 bg-gray-50 p-4"

@@ -3,16 +3,64 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/ghk-cu" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/ghk-cu",
+    title: "GHK-Cu: What the Research Actually Shows (2026)",
+    description: "Deep-dive into GHK-Cu copper peptide research: topical vs injectable evidence, skin and anti-aging studies, the copper problem, regulatory status as of August 2026 including the Category 1 move, and purity risks.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "GHK-Cu: What the Research Actually Shows (2026)",
+    description: "Deep-dive into GHK-Cu copper peptide research: topical vs injectable evidence, skin and anti-aging studies, the copper problem, regulatory status as of August 2026 including the Category 1 move, and purity risks.",
+  },
   title: "GHK-Cu: What the Research Actually Shows (2026)",
   description:
-    "Deep-dive into GHK-Cu copper peptide research: topical vs injectable evidence, skin and anti-aging studies, the copper problem, regulatory updates as of April 2026, and purity risks.",
+    "Deep-dive into GHK-Cu copper peptide research: topical vs injectable evidence, skin and anti-aging studies, the copper problem, regulatory status as of August 2026 including the Category 1 move, and purity risks.",
 };
+
+const openQuestions = [
+            {
+              q: "Does injectable GHK-Cu do anything meaningful in humans?",
+              a: "That is the big one. Topical evidence does not answer it.",
+            },
+            {
+              q: "What is the effective systemic dose?",
+              a: "Community protocols are not clinical validation.",
+            },
+            {
+              q: "Can chronic injection create copper accumulation problems?",
+              a: "This is plausible enough to take seriously, especially with long-term use, but not well answered in human data.",
+            },
+            {
+              q: "Does the gene-expression work translate in living humans?",
+              a: "The in vitro data is interesting. It should stay in the \"mechanism\" bucket until human outcomes catch up.",
+            },
+            {
+              q: "What is the cancer story?",
+              a: "The picture is not settled. GHK-Cu touches repair biology, inflammation, angiogenesis, and gene expression. That is exactly the kind of biology where context matters.",
+            },
+            {
+              q: "Are topical product results transferable across brands?",
+              a: "Not automatically. A good topical study does not validate every cream or serum that uses the ingredient name.",
+            },
+          ];
 
 export default function GHKCuPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"GHK-Cu: What the Research Actually Shows (2026)"}
+        description={"Deep-dive into GHK-Cu copper peptide research: topical vs injectable evidence, skin and anti-aging studies, the copper problem, regulatory status as of August 2026 including the Category 1 move, and purity risks."}
+        path="/peptides/ghk-cu"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "GHK-Cu", "path": "/peptides/ghk-cu"}]}
+        faqs={openQuestions}
+      />
       {/* Breadcrumb */}
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
@@ -29,7 +77,7 @@ export default function GHKCuPage() {
       <h1 className="mt-4 text-3xl font-bold text-navy md:text-4xl">
         GHK-Cu: What the Research Actually Shows
       </h1>
-      <p className="mt-2 text-sm text-navy/50">Last updated: April 2026</p>
+      <p className="mt-2 text-sm text-navy/50">Last updated: August 2026</p>
       <AuthorByline />
 
       <p className="mt-6 text-lg leading-relaxed text-navy/80">
@@ -89,7 +137,7 @@ export default function GHKCuPage() {
 
       <AffiliateBox
         productName="GHK-Cu"
-        productUrl="https://ascensionpeptides.com/product/ghk-cu-100mg/ref/Biohackingunlocked/"
+        product="ghk-cu"
         size="100mg"
       />
 
@@ -652,32 +700,7 @@ export default function GHKCuPage() {
           A few honest open questions matter most:
         </p>
         <ul className="mt-4 space-y-4">
-          {[
-            {
-              q: "Does injectable GHK-Cu do anything meaningful in humans?",
-              a: "That is the big one. Topical evidence does not answer it.",
-            },
-            {
-              q: "What is the effective systemic dose?",
-              a: "Community protocols are not clinical validation.",
-            },
-            {
-              q: "Can chronic injection create copper accumulation problems?",
-              a: "This is plausible enough to take seriously, especially with long-term use, but not well answered in human data.",
-            },
-            {
-              q: "Does the gene-expression work translate in living humans?",
-              a: "The in vitro data is interesting. It should stay in the \"mechanism\" bucket until human outcomes catch up.",
-            },
-            {
-              q: "What is the cancer story?",
-              a: "The picture is not settled. GHK-Cu touches repair biology, inflammation, angiogenesis, and gene expression. That is exactly the kind of biology where context matters.",
-            },
-            {
-              q: "Are topical product results transferable across brands?",
-              a: "Not automatically. A good topical study does not validate every cream or serum that uses the ingredient name.",
-            },
-          ].map((item) => (
+          {openQuestions.map((item) => (
             <li
               key={item.q}
               className="rounded-lg border border-gray-200 bg-gray-50 p-4"

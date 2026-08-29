@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import AffiliateLink from "@/components/AffiliateLink";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/reviews" },
+  openGraph: {
+    type: "website",
+    url: "/reviews",
+    title: "Peptide Vendor Reviews \u2014 Honest, Research-Based Assessments",
+    description: "In-depth reviews of peptide vendors. We evaluate COA compliance, reputation, pricing, and customer service.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Peptide Vendor Reviews \u2014 Honest, Research-Based Assessments",
+    description: "In-depth reviews of peptide vendors. We evaluate COA compliance, reputation, pricing, and customer service.",
+  },
   title: "Peptide Vendor Reviews — Honest, Research-Based Assessments",
   description:
     "In-depth reviews of peptide vendors. We evaluate COA compliance, reputation, pricing, and customer service.",
@@ -110,14 +123,13 @@ export default function ReviewsPage() {
               )
             )}
           </div>
-          <a
-            href="https://ascensionpeptides.com/ref/Biohackingunlocked/"
-            target="_blank"
-            rel="noopener noreferrer"
+          <AffiliateLink
+            vendor="ascension"
+            placement="reviews-hub"
             className="mt-5 inline-block rounded-lg bg-accent px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-accent-dark"
           >
             Shop Ascension Peptides &rarr;
-          </a>
+          </AffiliateLink>
         </div>
       </section>
 

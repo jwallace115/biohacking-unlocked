@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/how-peptides-work" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/how-peptides-work",
+    title: "How Peptides Work \u2014 Mechanisms of Action Explained",
+    description: "Understand the science behind how peptides work in your body. From receptor binding to cellular signaling \u2014 explained simply.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "How Peptides Work \u2014 Mechanisms of Action Explained",
+    description: "Understand the science behind how peptides work in your body. From receptor binding to cellular signaling \u2014 explained simply.",
+  },
   title: "How Peptides Work — Mechanisms of Action Explained",
   description:
     "Understand the science behind how peptides work in your body. From receptor binding to cellular signaling — explained simply.",
@@ -12,6 +25,13 @@ export const metadata: Metadata = {
 export default function HowPeptidesWorkPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"How Peptides Work \u2014 Mechanisms of Action Explained"}
+        description={"Understand the science behind how peptides work in your body. From receptor binding to cellular signaling \u2014 explained simply."}
+        path="/peptides/how-peptides-work"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "How Peptides Work", "path": "/peptides/how-peptides-work"}]}
+      />
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
           Peptides

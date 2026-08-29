@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/what-are-peptides" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/what-are-peptides",
+    title: "What Are Peptides? \u2014 Complete Beginner's Guide",
+    description: "Learn what peptides are, how they work in your body, and why they matter for biohacking. Evidence-based guide for beginners.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "What Are Peptides? \u2014 Complete Beginner's Guide",
+    description: "Learn what peptides are, how they work in your body, and why they matter for biohacking. Evidence-based guide for beginners.",
+  },
   title: "What Are Peptides? — Complete Beginner's Guide",
   description:
     "Learn what peptides are, how they work in your body, and why they matter for biohacking. Evidence-based guide for beginners.",
@@ -12,6 +25,13 @@ export const metadata: Metadata = {
 export default function WhatArePeptidesPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"What Are Peptides? \u2014 Complete Beginner's Guide"}
+        description={"Learn what peptides are, how they work in your body, and why they matter for biohacking. Evidence-based guide for beginners."}
+        path="/peptides/what-are-peptides"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "What Are Peptides?", "path": "/peptides/what-are-peptides"}]}
+      />
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
           Peptides

@@ -2,19 +2,37 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import COABadge from "@/components/COABadge";
+import AffiliateLink from "@/components/AffiliateLink";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/best-peptide-sources" },
+  openGraph: {
+    type: "article",
+    url: "/best-peptide-sources",
+    title: "Best Peptide Sources (2026) \u2014 How We Vet Vendors",
+    description: "Find the most trusted peptide sources. Our vendor vetting standard explained \u2014 COA verification, batch testing, and why the list is short on purpose. Updated August 2026.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Best Peptide Sources (2026) \u2014 How We Vet Vendors",
+    description: "Find the most trusted peptide sources. Our vendor vetting standard explained \u2014 COA verification, batch testing, and why the list is short on purpose. Updated August 2026.",
+  },
   title: "Best Peptide Sources (2026) — How We Vet Vendors",
   description:
-    "Find the most trusted peptide sources. Our vendor vetting standard explained — COA verification, batch testing, and why the list is short on purpose. Updated April 2026.",
+    "Find the most trusted peptide sources. Our vendor vetting standard explained — COA verification, batch testing, and why the list is short on purpose. Updated August 2026.",
 };
-
-const ascensionUrl =
-  "https://ascensionpeptides.com/ref/Biohackingunlocked/";
 
 export default function BestPeptideSourcesPage() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Best Peptide Sources (2026) \u2014 How We Vet Vendors"}
+        description={"Find the most trusted peptide sources. Our vendor vetting standard explained \u2014 COA verification, batch testing, and why the list is short on purpose. Updated August 2026."}
+        path="/best-peptide-sources"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "The Best Peptide Sources", "path": "/best-peptide-sources"}]}
+      />
       <h1 className="text-3xl font-bold text-navy md:text-4xl">
         The Best Peptide Sources: How We Vet Vendors
       </h1>
@@ -44,14 +62,13 @@ export default function BestPeptideSourcesPage() {
             </span>
           </span>
         </div>
-        <a
-          href={ascensionUrl}
-          target="_blank"
-          rel="noopener noreferrer"
+        <AffiliateLink
+          vendor="ascension"
+          placement="best-sources-hero"
           className="mt-6 inline-block rounded-lg bg-accent px-8 py-3 text-sm font-semibold text-white transition-colors hover:bg-accent-dark"
         >
           Shop Ascension Peptides &rarr;
-        </a>
+        </AffiliateLink>
         <p className="mt-4 text-[11px] text-white/30">
           Affiliate link. We may earn a commission at no extra cost to you.
         </p>
@@ -280,14 +297,13 @@ export default function BestPeptideSourcesPage() {
             </span>{" "}
             for 50% off your first purchase.
           </p>
-          <a
-            href={ascensionUrl}
-            target="_blank"
-            rel="noopener noreferrer"
+          <AffiliateLink
+            vendor="ascension"
+            placement="best-sources-footer"
             className="mt-4 inline-block rounded-lg bg-accent px-8 py-3 text-sm font-semibold text-white transition-colors hover:bg-accent-dark"
           >
             Shop Ascension Peptides &rarr;
-          </a>
+          </AffiliateLink>
         </div>
       </section>
 

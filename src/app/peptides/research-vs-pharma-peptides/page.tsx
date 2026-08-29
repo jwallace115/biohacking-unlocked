@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/research-vs-pharma-peptides" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/research-vs-pharma-peptides",
+    title: "Research vs Pharmaceutical Peptides \u2014 Key Differences",
+    description: "Understand the differences between research-grade and pharmaceutical-grade peptides. Quality, regulation, and what it means for you.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Research vs Pharmaceutical Peptides \u2014 Key Differences",
+    description: "Understand the differences between research-grade and pharmaceutical-grade peptides. Quality, regulation, and what it means for you.",
+  },
   title: "Research vs Pharmaceutical Peptides — Key Differences",
   description:
     "Understand the differences between research-grade and pharmaceutical-grade peptides. Quality, regulation, and what it means for you.",
@@ -12,6 +25,13 @@ export const metadata: Metadata = {
 export default function ResearchVsPharmaPeptidesPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Research vs Pharmaceutical Peptides \u2014 Key Differences"}
+        description={"Understand the differences between research-grade and pharmaceutical-grade peptides. Quality, regulation, and what it means for you."}
+        path="/peptides/research-vs-pharma-peptides"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Research vs Pharmaceutical Peptides", "path": "/peptides/research-vs-pharma-peptides"}]}
+      />
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
           Peptides

@@ -2,8 +2,21 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import COABadge from "@/components/COABadge";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptide-quality-testing" },
+  openGraph: {
+    type: "article",
+    url: "/peptide-quality-testing",
+    title: "Peptide Quality Testing \u2014 How to Verify Purity & Authenticity",
+    description: "Learn how peptide quality testing works. HPLC, mass spectrometry, and third-party verification explained.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Peptide Quality Testing \u2014 How to Verify Purity & Authenticity",
+    description: "Learn how peptide quality testing works. HPLC, mass spectrometry, and third-party verification explained.",
+  },
   title: "Peptide Quality Testing — How to Verify Purity & Authenticity",
   description:
     "Learn how peptide quality testing works. HPLC, mass spectrometry, and third-party verification explained.",
@@ -12,6 +25,13 @@ export const metadata: Metadata = {
 export default function PeptideQualityTestingPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Peptide Quality Testing \u2014 How to Verify Purity & Authenticity"}
+        description={"Learn how peptide quality testing works. HPLC, mass spectrometry, and third-party verification explained."}
+        path="/peptide-quality-testing"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Peptide Quality Testing", "path": "/peptide-quality-testing"}]}
+      />
       <h1 className="text-3xl font-bold text-navy md:text-4xl">
         Peptide Quality Testing
       </h1>

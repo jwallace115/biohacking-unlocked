@@ -1,8 +1,21 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides-for-skin" },
+  openGraph: {
+    type: "article",
+    url: "/peptides-for-skin",
+    title: "Best Peptides for Skin \u2014 Anti-Aging & Healing Guide",
+    description: "Explore the best peptides for skin health, anti-aging, and wound healing. Research on GHK-Cu, BPC-157, and collagen peptides.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Best Peptides for Skin \u2014 Anti-Aging & Healing Guide",
+    description: "Explore the best peptides for skin health, anti-aging, and wound healing. Research on GHK-Cu, BPC-157, and collagen peptides.",
+  },
   title: "Best Peptides for Skin — Anti-Aging & Healing Guide",
   description:
     "Explore the best peptides for skin health, anti-aging, and wound healing. Research on GHK-Cu, BPC-157, and collagen peptides.",
@@ -11,6 +24,13 @@ export const metadata: Metadata = {
 export default function PeptidesForSkinPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Best Peptides for Skin \u2014 Anti-Aging & Healing Guide"}
+        description={"Explore the best peptides for skin health, anti-aging, and wound healing. Research on GHK-Cu, BPC-157, and collagen peptides."}
+        path="/peptides-for-skin"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "Best Peptides for Skin", "path": "/peptides-for-skin"}]}
+      />
       <h1 className="text-3xl font-bold text-navy md:text-4xl">
         Best Peptides for Skin
       </h1>

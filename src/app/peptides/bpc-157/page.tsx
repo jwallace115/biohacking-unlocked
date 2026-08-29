@@ -4,16 +4,64 @@ import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import COABadge from "@/components/COABadge";
 import AffiliateBox from "@/components/AffiliateBox";
 import AuthorByline from "@/components/AuthorByline";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/peptides/bpc-157" },
+  openGraph: {
+    type: "article",
+    url: "/peptides/bpc-157",
+    title: "BPC-157: What the Research Actually Shows (2026)",
+    description: "Deep-dive into BPC-157 research: 30+ years of animal data, early human trials, the VEGFR2 mechanism, regulatory updates as of August 2026 including the July PCAC vote, purity risks, and practical guidance.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "BPC-157: What the Research Actually Shows (2026)",
+    description: "Deep-dive into BPC-157 research: 30+ years of animal data, early human trials, the VEGFR2 mechanism, regulatory updates as of August 2026 including the July PCAC vote, purity risks, and practical guidance.",
+  },
   title: "BPC-157: What the Research Actually Shows (2026)",
   description:
     "Deep-dive into BPC-157 research: 30+ years of animal data, early human trials, the VEGFR2 mechanism, regulatory updates as of August 2026 including the July PCAC vote, purity risks, and practical guidance.",
 };
 
+const openQuestions = [
+            {
+              q: "Whether the animal effects translate to humans at the same magnitude.",
+              a: "Rat tendon healing is the foundation. Human tendon recovery is the next chapter. The early human work is encouraging on safety, and I am genuinely curious to see what the next few years of human studies show.",
+            },
+            {
+              q: "Long-term human safety.",
+              a: "The published human studies are short. There is no multi-year follow-up data yet. That is normal for an early-stage research peptide.",
+            },
+            {
+              q: "Effective human dosing.",
+              a: "The 250\u2013500 mcg range is community consensus, not medical validation. Eventually this gets pinned down through proper trials.",
+            },
+            {
+              q: "Whether oral BPC-157 produces the systemic effects claimed.",
+              a: "Acid stability is real and unusual. Bioavailability and clinical effect through the oral route are less established.",
+            },
+            {
+              q: "Cancer-related considerations.",
+              a: "VEGF-mediated angiogenesis is part of why BPC-157 is interesting for tissue repair, but VEGF pathways are also part of how tumors recruit blood supply. There is no human cancer-risk data showing harm or showing safety. It is a reasonable topic to raise with a doctor for anyone with active or recent cancer.",
+            },
+            {
+              q: "Reproductive safety, immunogenicity, drug interactions.",
+              a: "Standard gaps for any compound at this research stage.",
+            },
+          ];
+
 export default function BPC157Page() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"BPC-157: What the Research Actually Shows (2026)"}
+        description={"Deep-dive into BPC-157 research: 30+ years of animal data, early human trials, the VEGFR2 mechanism, regulatory updates as of August 2026 including the July PCAC vote, purity risks, and practical guidance."}
+        path="/peptides/bpc-157"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Peptides", "path": "/peptides"}, {"name": "BPC-157", "path": "/peptides/bpc-157"}]}
+        faqs={openQuestions}
+      />
       {/* Breadcrumb */}
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/peptides" className="hover:text-accent-dark">
@@ -69,7 +117,7 @@ export default function BPC157Page() {
 
       <AffiliateBox
         productName="BPC-157"
-        productUrl="https://ascensionpeptides.com/product/bpc-157-10mg/ref/Biohackingunlocked/"
+        product="bpc-157"
         size="10mg"
       />
 
@@ -517,32 +565,7 @@ export default function BPC157Page() {
           A few honest open questions worth knowing about, and my read on each:
         </p>
         <ul className="mt-4 space-y-4">
-          {[
-            {
-              q: "Whether the animal effects translate to humans at the same magnitude.",
-              a: "Rat tendon healing is the foundation. Human tendon recovery is the next chapter. The early human work is encouraging on safety, and I am genuinely curious to see what the next few years of human studies show.",
-            },
-            {
-              q: "Long-term human safety.",
-              a: "The published human studies are short. There is no multi-year follow-up data yet. That is normal for an early-stage research peptide.",
-            },
-            {
-              q: "Effective human dosing.",
-              a: "The 250\u2013500 mcg range is community consensus, not medical validation. Eventually this gets pinned down through proper trials.",
-            },
-            {
-              q: "Whether oral BPC-157 produces the systemic effects claimed.",
-              a: "Acid stability is real and unusual. Bioavailability and clinical effect through the oral route are less established.",
-            },
-            {
-              q: "Cancer-related considerations.",
-              a: "VEGF-mediated angiogenesis is part of why BPC-157 is interesting for tissue repair, but VEGF pathways are also part of how tumors recruit blood supply. There is no human cancer-risk data showing harm or showing safety. It is a reasonable topic to raise with a doctor for anyone with active or recent cancer.",
-            },
-            {
-              q: "Reproductive safety, immunogenicity, drug interactions.",
-              a: "Standard gaps for any compound at this research stage.",
-            },
-          ].map((item) => (
+          {openQuestions.map((item) => (
             <li
               key={item.q}
               className="rounded-lg border border-gray-200 bg-gray-50 p-4"

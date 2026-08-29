@@ -2,8 +2,21 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import COABadge from "@/components/COABadge";
+import { ArticleSchema } from "@/components/JsonLd";
 
 export const metadata: Metadata = {
+  alternates: { canonical: "/reviews/swiss-chems-review" },
+  openGraph: {
+    type: "article",
+    url: "/reviews/swiss-chems-review",
+    title: "Swiss Chems Review (2026) \u2014 Is It Legit?",
+    description: "Honest review of Swiss Chems. Product range, COA compliance, pricing, and customer experience assessment.",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Swiss Chems Review (2026) \u2014 Is It Legit?",
+    description: "Honest review of Swiss Chems. Product range, COA compliance, pricing, and customer experience assessment.",
+  },
   title: "Swiss Chems Review (2026) — Is It Legit?",
   description:
     "Honest review of Swiss Chems. Product range, COA compliance, pricing, and customer experience assessment.",
@@ -12,6 +25,13 @@ export const metadata: Metadata = {
 export default function SwissChemReviewPage() {
   return (
     <div className="mx-auto max-w-3xl px-4 py-16 md:py-20">
+      <ArticleSchema
+        headline={"Swiss Chems Review (2026) \u2014 Is It Legit?"}
+        description={"Honest review of Swiss Chems. Product range, COA compliance, pricing, and customer experience assessment."}
+        path="/reviews/swiss-chems-review"
+        dateModified="2026-08-01"
+        breadcrumbs={[{"name": "Reviews", "path": "/reviews"}, {"name": "Swiss Chems", "path": "/reviews/swiss-chems-review"}]}
+      />
       <nav className="mb-6 text-sm text-navy/50">
         <Link href="/reviews" className="hover:text-accent-dark">
           Reviews
