@@ -21,6 +21,11 @@ export const metadata: Metadata = {
 
 const publishedArticles = [
   {
+    title: "Can You Catch Up on Sleep?",
+    href: "/sleep/can-you-catch-up-on-sleep",
+    desc: "What extra sleep can help with, and why it may not fully erase sleep debt.",
+  },
+  {
     title: "Which Sleep Metrics Matter?",
     href: "/sleep/which-sleep-metrics-matter",
     desc: "Start with timing and duration. Learn which estimates not to overread.",

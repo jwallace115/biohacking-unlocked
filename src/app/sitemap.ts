@@ -55,6 +55,7 @@ const tiers: { priority: number; routes: string[] }[] = [
       "/sleep/what-sleep-trackers-actually-measure",
       "/sleep/which-sleep-metrics-matter",
       "/sleep/apple-watch-vs-oura",
+      "/sleep/can-you-catch-up-on-sleep",
     ],
   },
   {

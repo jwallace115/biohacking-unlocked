@@ -49,6 +49,7 @@ export default function Page() {
       <aside className="mt-10 rounded-xl border border-gray-200 bg-gray-50 p-6">
         <h2 className="text-xl font-bold">Read next</h2>
         <GuideLink from={path} href="/sleep/apple-watch-vs-oura" className="mt-2 inline-block font-semibold text-accent-dark underline">{"Apple Watch vs. Oura for Sleep Tracking"}</GuideLink>
+        <p className="mt-3"><GuideLink from={path} href="/sleep/can-you-catch-up-on-sleep" className="text-accent-dark underline">Can you catch up on sleep?</GuideLink></p>
         <p className="mt-3"><a href="/downloads/sleep-data-cheat-sheet.html" className="text-accent-dark underline">View or print the sleep-data cheat sheet</a></p>
       </aside>
       <p className="mt-6 text-sm text-navy/70">For general education. A wearable is not a substitute for clinical evaluation of a sleep problem.</p>
