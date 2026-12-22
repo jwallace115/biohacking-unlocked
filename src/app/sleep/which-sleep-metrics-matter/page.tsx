@@ -1,21 +1,38 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import GuideLink from "@/components/GuideLink";
+import { ArticleSchema } from "@/components/JsonLd";
+import { SITE_NAME } from "@/lib/site";
 
 const title = "Which Sleep Metrics Are Worth Paying Attention To?";
 const description = "Start with when you sleep and how long you sleep. Treat stages and scores as estimates, not grades.";
 const path = "/sleep/which-sleep-metrics-matter";
+const published = "2026-12-21";
 
 export const metadata: Metadata = {
   title, description, alternates: { canonical: path },
-  openGraph: { type: "article", title, description, url: path },
+  openGraph: { type: "article", title, description, url: path, publishedTime: published },
+  twitter: { card: "summary", title, description },
 };
 
 export default function Page() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-12 text-navy md:py-20">
-      <nav aria-label="Breadcrumb"><Link href="/sleep" className="text-accent-dark underline">Sleep Guides</Link></nav>
+      <ArticleSchema headline={title} description={description} path={path}
+        datePublished={published} dateModified={published} editorialAuthor
+        breadcrumbs={[{ name: "Sleep Guides", path: "/sleep" }, { name: title, path }]} />
+      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-sm">
+        <Link href="/" className="text-accent-dark underline">Home</Link>
+        <span aria-hidden="true">/</span>
+        <Link href="/sleep" className="text-accent-dark underline">Sleep Guides</Link>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{title}</span>
+      </nav>
       <h1 className="mt-5 text-3xl font-bold md:text-5xl">{title}</h1>
+      <p className="mt-2 text-sm text-navy/70">
+        By <Link href="/editorial-policy" className="underline">{SITE_NAME}</Link>
+        {" · "}<time dateTime={published}>December 21, 2026</time>
+      </p>
       <p className="mt-4 text-lg leading-relaxed">{description}</p>
       <section className="mt-8"><h2 className="text-xl font-bold">{"Start with timing"}</h2><p className="mt-2 leading-relaxed text-navy/80">{"Look at bedtime and wake time across a week instead of trying to explain a single night. If you work shifts, compare like with like: work nights with work nights, and days off with days off."}</p></section>
       <section className="mt-8"><h2 className="text-xl font-bold">{"Look at duration next"}</h2><p className="mt-2 leading-relaxed text-navy/80">{"Use total sleep time as a rough trend, not a stopwatch. A tracker can mistake quiet wakefulness for sleep. Compare the estimate with how the night felt and whether you know you were awake."}</p></section>
@@ -24,9 +41,9 @@ export default function Page() {
       <section className="mt-8">
         <h2 className="text-xl font-bold">Sources</h2>
         <ul className="mt-2 list-disc space-y-2 pl-5">
-        <li><a className="underline" href={"https://pubmed.ncbi.nlm.nih.gov/33378539/"}>{"Chinoy et al., Sleep (2021): comparison with polysomnography"}</a></li>
-        <li><a className="underline" href={"https://www.apple.com/health/pdf/Estimating_Sleep_Stages_from_Apple_Watch_Oct_2025.pdf"}>{"Apple: Estimating Sleep Stages from Apple Watch"}</a></li>
-        <li><a className="underline" href={"https://support.ouraring.com/hc/en-us/articles/11752397946003-Sleep-Stages"}>{"Oura: Sleep stages in the app"}</a></li>
+          <li><a className="underline" href={"https://pubmed.ncbi.nlm.nih.gov/33378539/"}>{"Chinoy et al., Sleep (2021): comparison with polysomnography"}</a></li>
+          <li><a className="underline" href={"https://www.apple.com/health/pdf/Estimating_Sleep_Stages_from_Apple_Watch_Oct_2025.pdf"}>{"Apple: Estimating Sleep Stages from Apple Watch"}</a></li>
+          <li><a className="underline" href={"https://support.ouraring.com/hc/en-us/articles/11752397946003-Sleep-Stages"}>{"Oura: Sleep stages in the app"}</a></li>
         </ul>
       </section>
       <aside className="mt-10 rounded-xl border border-gray-200 bg-gray-50 p-6">

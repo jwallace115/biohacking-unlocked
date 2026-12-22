@@ -1,21 +1,38 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import GuideLink from "@/components/GuideLink";
+import { ArticleSchema } from "@/components/JsonLd";
+import { SITE_NAME } from "@/lib/site";
 
 const title = "Apple Watch vs. Oura for Sleep Tracking";
 const description = "If you already own an Apple Watch and wear it overnight comfortably, start there. Consider a ring if wearing a watch to bed or timing its charging keeps interrupting your tracking.";
 const path = "/sleep/apple-watch-vs-oura";
+const published = "2026-12-21";
 
 export const metadata: Metadata = {
   title, description, alternates: { canonical: path },
-  openGraph: { type: "article", title, description, url: path },
+  openGraph: { type: "article", title, description, url: path, publishedTime: published },
+  twitter: { card: "summary", title, description },
 };
 
 export default function Page() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-12 text-navy md:py-20">
-      <nav aria-label="Breadcrumb"><Link href="/sleep" className="text-accent-dark underline">Sleep Guides</Link></nav>
+      <ArticleSchema headline={title} description={description} path={path}
+        datePublished={published} dateModified={published} editorialAuthor
+        breadcrumbs={[{ name: "Sleep Guides", path: "/sleep" }, { name: title, path }]} />
+      <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-sm">
+        <Link href="/" className="text-accent-dark underline">Home</Link>
+        <span aria-hidden="true">/</span>
+        <Link href="/sleep" className="text-accent-dark underline">Sleep Guides</Link>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">{title}</span>
+      </nav>
       <h1 className="mt-5 text-3xl font-bold md:text-5xl">{title}</h1>
+      <p className="mt-2 text-sm text-navy/70">
+        By <Link href="/editorial-policy" className="underline">{SITE_NAME}</Link>
+        {" · "}<time dateTime={published}>December 21, 2026</time>
+      </p>
       <p className="mt-4 text-lg leading-relaxed">{description}</p>
       <section className="mt-8"><h2 className="text-xl font-bold">{"Apple Watch: use what you already own"}</h2><p className="mt-2 leading-relaxed text-navy/80">{"Apple Watch estimates awake, REM, Core and Deep periods. The simplest test is whether you can wear it consistently overnight and find a charging window that fits your routine."}</p></section>
       <section className="mt-8"><h2 className="text-xl font-bold">{"Oura: a different form factor"}</h2><p className="mt-2 leading-relaxed text-navy/80">{"Oura estimates awake, light, deep and REM periods in its app. The practical question is whether you will wear a ring more consistently. Check current membership terms and fit before committing."}</p></section>
@@ -24,9 +41,9 @@ export default function Page() {
       <section className="mt-8">
         <h2 className="text-xl font-bold">Sources</h2>
         <ul className="mt-2 list-disc space-y-2 pl-5">
-        <li><a className="underline" href={"https://www.apple.com/health/pdf/Estimating_Sleep_Stages_from_Apple_Watch_Oct_2025.pdf"}>{"Apple: Estimating Sleep Stages from Apple Watch"}</a></li>
-        <li><a className="underline" href={"https://support.ouraring.com/hc/en-us/articles/11752397946003-Sleep-Stages"}>{"Oura: Sleep stages in the app"}</a></li>
-        <li><a className="underline" href={"https://pubmed.ncbi.nlm.nih.gov/33378539/"}>{"Chinoy et al., Sleep (2021): comparison with polysomnography"}</a></li>
+          <li><a className="underline" href={"https://www.apple.com/health/pdf/Estimating_Sleep_Stages_from_Apple_Watch_Oct_2025.pdf"}>{"Apple: Estimating Sleep Stages from Apple Watch"}</a></li>
+          <li><a className="underline" href={"https://support.ouraring.com/hc/en-us/articles/11752397946003-Sleep-Stages"}>{"Oura: Sleep stages in the app"}</a></li>
+          <li><a className="underline" href={"https://pubmed.ncbi.nlm.nih.gov/33378539/"}>{"Chinoy et al., Sleep (2021): comparison with polysomnography"}</a></li>
         </ul>
       </section>
       <aside className="mt-10 rounded-xl border border-gray-200 bg-gray-50 p-6">

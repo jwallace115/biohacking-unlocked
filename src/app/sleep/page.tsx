@@ -6,17 +6,17 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     url: "/sleep",
-    title: "Sleep Hub \u2014 The Biology Behind Better Rest",
-    description: "Sleep is the substrate every biohacking protocol runs on. Research-backed guides on sleep architecture, tracking, and optimization for biohackers.",
+    title: "Sleep & Wearable Tracking Guides",
+    description: "Understand what sleep trackers actually measure, which numbers are useful, and how Apple Watch and Oura compare.",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Sleep Hub \u2014 The Biology Behind Better Rest",
-    description: "Sleep is the substrate every biohacking protocol runs on. Research-backed guides on sleep architecture, tracking, and optimization for biohackers.",
+    title: "Sleep & Wearable Tracking Guides",
+    description: "Understand what sleep trackers actually measure, which numbers are useful, and how Apple Watch and Oura compare.",
   },
-  title: "Sleep Hub — The Biology Behind Better Rest",
+  title: "Sleep & Wearable Tracking Guides",
   description:
-    "Sleep is the substrate every biohacking protocol runs on. Research-backed guides on sleep architecture, tracking, and optimization for biohackers.",
+    "Understand what sleep trackers actually measure, which numbers are useful, and how Apple Watch and Oura compare.",
 };
 
 const publishedArticles = [
@@ -49,10 +49,8 @@ export default function SleepPage() {
         Sleep Guides
       </h1>
       <p className="mt-4 max-w-2xl text-lg text-navy/70">
-        Sleep is not one more thing to optimize. It is the operating system
-        everything else runs on. These guides break down the research on sleep
-        architecture, tracking, and the biology that connects sleep to every
-        other protocol you are running.
+        Understand what your watch or ring can tell you about sleep, where its
+        estimates fall short, and which trends are worth following.
       </p>
 
       {/* Published Articles */}
