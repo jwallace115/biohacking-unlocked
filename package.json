@@ -6,7 +6,11 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "catalog:generate": "node scripts/generate-article-catalog.mjs",
+    "catalog:check": "node scripts/generate-article-catalog.mjs --check",
+    "prebuild": "npm run catalog:generate",
+    "predev": "npm run catalog:generate"
   },
   "dependencies": {
     "next": "16.2.4",

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import Image from "next/image";
 import GuideLink from "@/components/GuideLink";
 import { ArticleSchema } from "@/components/JsonLd";
 import { SITE_NAME } from "@/lib/site";
@@ -18,8 +19,8 @@ const studies = [
 
 export const metadata: Metadata = {
   title, description, alternates: { canonical: path },
-  openGraph: { type: "article", title, description, url: path, publishedTime: published },
-  twitter: { card: "summary", title, description },
+  openGraph: { type: "article", title, description, url: path, publishedTime: published, images: [{ url: "/images/editorial/sleep-recovery.png", width: 1200, height: 675 }] },
+  twitter: { card: "summary_large_image", title, description, images: ["/images/editorial/sleep-recovery.png"] },
 };
 
 export default function Page() {
@@ -37,6 +38,7 @@ export default function Page() {
       </nav>
       <h1 className="mt-5 text-3xl font-bold md:text-5xl">{title}</h1>
       <p className="mt-2 text-sm text-navy/70">By <Link href="/editorial-policy" className="underline">{SITE_NAME}</Link>{" · "}<time dateTime={published}>December 22, 2026</time></p>
+      <figure className="mt-5 overflow-hidden rounded-xl"><Image src="/images/editorial/sleep-recovery.png" width={1200} height={675} alt="" sizes="(min-width: 768px) 736px, 95vw" className="h-auto w-full" /></figure>
       <div className="mt-5 space-y-4 text-lg leading-relaxed">
         <p>After a few nights of getting less sleep than you planned, you finally have a chance to sleep longer. Maybe it is the weekend, or you have a rare morning without an alarm. It feels like a couple of good nights should get you back to normal.</p>
         <p>But does your body recover on the same schedule as your alarm clock?</p>

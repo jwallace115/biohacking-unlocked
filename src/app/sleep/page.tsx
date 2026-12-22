@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import GuideLink from "@/components/GuideLink";
+import { articlesForCategory, formatArticleDate } from "@/lib/article-catalog";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/sleep" },
@@ -19,43 +20,7 @@ export const metadata: Metadata = {
     "Understand what sleep trackers actually measure, which numbers are useful, and how Apple Watch and Oura compare.",
 };
 
-const publishedArticles = [
-  {
-    title: "Why Is My HRV So Low?",
-    href: "/sleep/why-is-my-hrv-so-low",
-    desc: "Why your own baseline matters, and why devices may disagree.",
-  },
-  {
-    title: "Why Am I Still Tired Despite a High Sleep Score?",
-    href: "/sleep/tired-despite-high-sleep-score",
-    desc: "What a high score counts, what it misses, and what to look for.",
-  },
-  {
-    title: "Can You Catch Up on Sleep?",
-    href: "/sleep/can-you-catch-up-on-sleep",
-    desc: "What extra sleep can help with, and why it may not fully erase sleep debt.",
-  },
-  {
-    title: "Which Sleep Metrics Matter?",
-    href: "/sleep/which-sleep-metrics-matter",
-    desc: "Start with timing and duration. Learn which estimates not to overread.",
-  },
-  {
-    title: "Apple Watch vs. Oura for Sleep Tracking",
-    href: "/sleep/apple-watch-vs-oura",
-    desc: "When the watch you already own is enough, and when a ring might make sense.",
-  },
-  {
-    title: "Why Sleep Matters for Alertness and Recovery",
-    href: "/sleep/why-sleep-matters-for-biohacking",
-    desc: "The findings on alertness, recovery and shift work, and the limits of the evidence.",
-  },
-  {
-    title: "What Sleep Trackers Actually Measure",
-    href: "/sleep/what-sleep-trackers-actually-measure",
-    desc: "Your sleep tracker is not reading your brain. It is reading your wrist. Here is what that means for the data you are looking at every morning.",
-  },
-];
+const publishedArticles = articlesForCategory("Sleep");
 
 export default function SleepPage() {
   return (
@@ -81,11 +46,14 @@ export default function SleepPage() {
               <span className="inline-block rounded-full bg-accent/10 px-3 py-1 text-xs font-medium text-accent-dark">
                 Sleep
               </span>
+              {article.published && (
+                <time className="ml-2 text-xs text-slate-600" dateTime={article.published}>{formatArticleDate(article.published)}</time>
+              )}
               <h3 className="mt-3 text-lg font-semibold text-navy group-hover:text-accent-dark transition-colors">
                 {article.title}
               </h3>
               <p className="mt-2 text-sm leading-relaxed text-navy/60">
-                {article.desc}
+                {article.description}
               </p>
               <span className="mt-4 inline-block text-sm font-medium text-accent-dark">
                 Read guide &rarr;

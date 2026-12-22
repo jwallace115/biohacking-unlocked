@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import GuideLink from "@/components/GuideLink";
+import { articlesForCategory, formatArticleDate } from "@/lib/article-catalog";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/peptides" },
@@ -19,12 +21,9 @@ export const metadata: Metadata = {
     "Your complete peptide resource. Explore compound guides, safety information, storage tips, and sourcing advice. Evidence-based and beginner-friendly.",
 };
 
+const latestGuides = articlesForCategory("Peptides").filter((article) => article.published).slice(0, 4);
+
 const educationPages = [
-  {
-    title: "Do Collagen Supplements Actually Work?",
-    href: "/peptides/do-collagen-supplements-work",
-    desc: "Human research on oral collagen, skin and joint outcomes.",
-  },
   {
     title: "What Are Peptides?",
     href: "/peptides/what-are-peptides",
@@ -136,6 +135,24 @@ export default function PeptidesPage() {
         assessments of what we know and what we don&apos;t.
       </p>
 
+      {latestGuides.length > 0 && (
+        <section className="mt-10">
+          <h2 className="text-2xl font-bold text-navy">Latest Peptide Articles</h2>
+          <div className="mt-4 grid gap-4 sm:grid-cols-2">
+            {latestGuides.map((article) => (
+              <GuideLink from="/peptides" key={article.href} href={article.href}
+                className="rounded-xl border border-slate-200 bg-slate-50 p-5 transition-colors hover:border-green-800">
+                {article.published && (
+                  <time dateTime={article.published} className="text-xs font-semibold text-green-800">{formatArticleDate(article.published)}</time>
+                )}
+                <h3 className="mt-1 font-semibold text-navy">{article.title}</h3>
+                <p className="mt-1 text-sm leading-relaxed text-slate-700">{article.description}</p>
+              </GuideLink>
+            ))}
+          </div>
+        </section>
+      )}
+
       {/* Education Section */}
       <section className="mt-12">
         <h2 className="text-2xl font-bold text-navy">Learn the Basics</h2>
@@ -226,8 +243,7 @@ export default function PeptidesPage() {
           Understanding Vendor Claims
         </h2>
         <p className="mt-2 text-sm text-white/60">
-          Every vendor we recommend has been vetted for COA compliance and
-          product quality.
+          Vendor recommendations are paused. Learn what a test report can tell you, and where it falls short.
         </p>
         <Link
           href="/best-peptide-sources"

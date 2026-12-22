@@ -1,0 +1,24 @@
+import sharp from 'sharp';
+import * as fs from 'node:fs/promises';
+import path from 'node:path';
+const dir = path.join(process.cwd(),'public/images/editorial');
+const W=1200,H=675;
+const svg=(bg,accent,inner)=>`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}"><defs>
+<linearGradient id="base" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b1929"/><stop offset="1" stop-color="${bg}"/></linearGradient>
+<radialGradient id="halo"><stop stop-color="${accent}" stop-opacity=".18"/><stop offset="1" stop-color="${accent}" stop-opacity="0"/></radialGradient>
+<pattern id="grid" width="56" height="56" patternUnits="userSpaceOnUse"><path d="M56 0H0V56" fill="none" stroke="#c2d9e2" stroke-opacity=".045"/></pattern>
+<linearGradient id="light"><stop stop-color="#f0f8df"/><stop offset="1" stop-color="${accent}"/></linearGradient>
+</defs><rect width="1200" height="675" fill="url(#base)"/><rect width="1200" height="675" fill="url(#grid)"/><ellipse cx="620" cy="300" rx="520" ry="330" fill="url(#halo)"/>${inner}<path d="M52 52h58M52 52v58M1148 623h-58M1148 623v-58" stroke="${accent}" stroke-opacity=".45" stroke-width="2" fill="none"/></svg>`;
+const orbit=(cx,cy,r)=>[r,r+43,r+96].map((v,i)=>`<circle cx="${cx}" cy="${cy}" r="${v}" fill="none" stroke="#e9f8ec" stroke-opacity="${[.19,.11,.065][i]}" stroke-width="1.6" stroke-dasharray="${i===1?'5 11':'none'}"/>`).join('');
+const moon=svg('#23413f','#89dab5',orbit(798,265,132)+`<circle cx="798" cy="265" r="102" fill="url(#light)"/><circle cx="846" cy="230" r="100" fill="#1c3638"/><path d="M0 500Q180 440 400 510T820 490T1200 520V675H0Z" fill="#0c202c"/><path d="M0 570Q190 510 350 570T710 560T1200 565V675H0Z" fill="#0b1929"/><g stroke="#94d7b6" opacity=".6" stroke-width="2" fill="none"><path d="M138 350h430"/><path d="M148 332v36M218 340v20M288 340v20M358 332v36M428 340v20M498 340v20M568 332v36"/><path d="M148 350c40-112 100-112 140 0s100 112 140 0 100-112 140 0" stroke-width="5"/></g><g fill="#e7f8eb"><circle cx="313" cy="130" r="3"/><circle cx="566" cy="172" r="3"/><circle cx="1028" cy="120" r="4"/><circle cx="432" cy="87" r="2"/></g>`);
+const heart=svg('#173c43','#56d5ad',orbit(600,335,210)+`<path d="M600 515C540 463 350 341 350 232C350 110 500 86 600 203C700 86 850 110 850 232C850 341 660 463 600 515Z" fill="#2b5552" stroke="#87d8b8" stroke-width="3"/><path d="M127 335h240l34-45 42 90 36-140 42 95h51l31-50 29 85 37-151 42 116h362" stroke="#c0f1dc" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><g fill="#86dbb7"><circle cx="367" cy="335" r="7"/><circle cx="572" cy="335" r="7"/><circle cx="711" cy="335" r="7"/></g>`);
+const score=svg('#344351','#b3e3d0',orbit(600,336,220)+`<g transform="rotate(-12 600 335)"><rect x="511" y="-40" width="178" height="755" rx="68" fill="#506463"/><rect x="429" y="153" width="342" height="364" rx="82" fill="#0a1826" stroke="#b6dcd2" stroke-width="9"/><rect x="448" y="173" width="304" height="326" rx="64" fill="#122b37"/><circle cx="600" cy="325" r="105" stroke="#33555d" stroke-width="18" fill="none"/><circle cx="600" cy="325" r="105" stroke="#83d7b2" stroke-width="18" stroke-dasharray="545 660" stroke-linecap="round" transform="rotate(-90 600 325)" fill="none"/><path d="M603 260a66 66 0 1 0 43 105 74 74 0 0 1-43-105" fill="#e1f4e7"/><path d="M548 452h104" stroke="#91a7aa" stroke-width="4" stroke-linecap="round"/></g>`);
+const collagen=svg('#3d383b','#e2bf8d',`<g transform="translate(180 70) rotate(-18 400 260)">${[0,1,2].map((n)=>`<path d="M${n*30} 255 C140 ${0+n*90},230 ${520-n*100},380 255 S640 ${n*90},800 255" fill="none" stroke="${['#f4dfbf','#c2967b','#86c9b5'][n]}" stroke-width="34" stroke-linecap="round" opacity=".9"/>`).join('')}${Array.from({length:12},(_,i)=>{const x=28+i*67;return `<circle cx="${x}" cy="${250+Math.sin(i*1.4)*68}" r="8" fill="#fff4d8" opacity=".65"/>`}).join('')}</g><g fill="none" stroke="#f1dcb8" stroke-opacity=".3" stroke-width="2"><circle cx="955" cy="142" r="64"/><circle cx="955" cy="142" r="91" stroke-dasharray="5 12"/><circle cx="204" cy="526" r="42"/><circle cx="204" cy="526" r="65"/></g>`);
+const generic=svg('#21453e','#9ddabb',orbit(600,337,160)+`<g fill="none" stroke="#b1e3ca" stroke-width="5"><path d="M375 160h380v360H375z" transform="rotate(-6 565 340)" fill="#153a3b"/><path d="M441 234h252M441 286h197M441 338h252M441 390h154" stroke-linecap="round"/><circle cx="758" cy="423" r="87" fill="#173e3c"/><path d="M819 485l84 84" stroke-width="16" stroke-linecap="round"/></g>`);
+async function main(){
+ await fs.mkdir(dir,{recursive:true});
+ for (const [name,art] of Object.entries({'sleep-recovery':moon,'heart-rate-variability':heart,'sleep-score':score,'collagen':collagen,'research':generic})){
+   await sharp(Buffer.from(art)).png({compressionLevel:9}).toFile(path.join(dir,name+'.png'));
+ }
+}
+main().catch(e=>{console.error(e);process.exitCode=1});

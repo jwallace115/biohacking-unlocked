@@ -103,8 +103,8 @@ const guide: ResearchGuideData = {
 export const metadata: Metadata = {
   title: guide.title, description: guide.description,
   alternates: { canonical: guide.path },
-  openGraph: { type: "article", title: guide.title, description: guide.description, url: guide.path, publishedTime: guide.published },
-  twitter: { card: "summary", title: guide.title, description: guide.description },
+  openGraph: { type: "article", title: guide.title, description: guide.description, url: guide.path, publishedTime: guide.published, images: [{ url: "/images/editorial/collagen.png", width: 1200, height: 675 }] },
+  twitter: { card: "summary_large_image", title: guide.title, description: guide.description, images: ["/images/editorial/collagen.png"] },
 };
 
 export default function Page() { return <ResearchGuide guide={guide} />; }

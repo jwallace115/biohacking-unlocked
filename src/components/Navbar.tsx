@@ -3,238 +3,32 @@
 import Link from "next/link";
 import { useState } from "react";
 
-const topLinks = [
+const links = [
+  { href: "/articles", label: "Latest" },
+  { href: "/sleep", label: "Sleep" },
+  { href: "/peptides", label: "Peptides" },
   { href: "/start-here", label: "Start Here" },
-  { href: "/best-peptide-sources", label: "Vendor Claims" },
-  { href: "/about", label: "About" },
 ];
-
-const peptideLinks = [
-  { href: "/peptides/bpc-157", label: "BPC-157" },
-  { href: "/peptides/tb-500", label: "TB-500" },
-  { href: "/peptides/ghk-cu", label: "GHK-Cu" },
-  { href: "/peptides/cjc-1295", label: "CJC-1295" },
-  { href: "/peptides/ipamorelin", label: "Ipamorelin" },
-  { href: "/peptides/sermorelin", label: "Sermorelin" },
-  { href: "/peptides/retatrutide", label: "Retatrutide" },
-  { href: "/peptides/melanotan-2", label: "Melanotan II" },
-  { href: "/peptides/selank", label: "Selank" },
-  { href: "/peptides/semax", label: "Semax" },
-];
-
-const trackerLink = {
-  href: "/fda-peptide-status",
-  label: "FDA Status Tracker",
-};
-
-const stackLinks = [
-  { href: "/peptides/wolverine-stack", label: "Wolverine Stack" },
-  { href: "/peptides/gh-stack", label: "GH Stack" },
-];
-
 export default function Navbar() {
-  const [mobileOpen, setMobileOpen] = useState(false);
-  const [peptidesOpen, setPeptidesOpen] = useState(false);
-
-  return (
-    <nav className="bg-navy text-white">
-      <div className="mx-auto max-w-6xl flex items-center justify-between px-4 py-4">
-        <Link href="/" className="text-xl font-bold tracking-tight">
-          Biohacking<span className="text-accent">Unlocked</span>
-        </Link>
-
-        {/* Desktop links */}
-        <div className="hidden md:flex items-center gap-6">
-          <Link
-            href="/start-here"
-            className="text-sm font-medium text-white/80 hover:text-white transition-colors"
-          >
-            Start Here
-          </Link>
-
-          {/* Peptides dropdown */}
-          <div
-            className="relative"
-            onMouseEnter={() => setPeptidesOpen(true)}
-            onMouseLeave={() => setPeptidesOpen(false)}
-          >
-            <Link
-              href="/peptides"
-              className="text-sm font-medium text-white/80 hover:text-white transition-colors"
-            >
-              Peptides
-            </Link>
-            {peptidesOpen && (
-              <div className="absolute left-1/2 -translate-x-1/2 top-full pt-2 z-50">
-                <div className="w-64 rounded-lg border border-white/10 bg-navy-light shadow-xl p-4">
-                  <p className="text-[10px] font-medium uppercase tracking-widest text-white/30">
-                    Compounds
-                  </p>
-                  <div className="mt-2 grid grid-cols-2 gap-1">
-                    {peptideLinks.map((link) => (
-                      <Link
-                        key={link.href}
-                        href={link.href}
-                        className="rounded px-2 py-1.5 text-xs text-white/70 hover:bg-white/5 hover:text-white transition-colors"
-                        onClick={() => setPeptidesOpen(false)}
-                      >
-                        {link.label}
-                      </Link>
-                    ))}
-                  </div>
-                  <div className="mt-3 border-t border-white/10 pt-3">
-                    <p className="text-[10px] font-medium uppercase tracking-widest text-white/30">
-                      Stacks
-                    </p>
-                    <div className="mt-2 space-y-1">
-                      {stackLinks.map((link) => (
-                        <Link
-                          key={link.href}
-                          href={link.href}
-                          className="block rounded px-2 py-1.5 text-xs text-white/70 hover:bg-white/5 hover:text-white transition-colors"
-                          onClick={() => setPeptidesOpen(false)}
-                        >
-                          {link.label}
-                        </Link>
-                      ))}
-                    </div>
-                  </div>
-                  <div className="mt-3 border-t border-white/10 pt-3">
-                    <Link
-                      href={trackerLink.href}
-                      className="flex items-center gap-2 rounded px-2 py-1.5 text-xs font-medium text-white/80 hover:bg-white/5 hover:text-white transition-colors"
-                      onClick={() => setPeptidesOpen(false)}
-                    >
-                      <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-accent" />
-                      {trackerLink.label}
-                    </Link>
-                    <Link
-                      href="/peptides"
-                      className="mt-2 block text-xs font-medium text-accent hover:text-accent-dark transition-colors"
-                      onClick={() => setPeptidesOpen(false)}
-                    >
-                      View all guides &rarr;
-                    </Link>
-                  </div>
-                </div>
-              </div>
-            )}
-          </div>
-
-          <Link
-            href="/sleep"
-            className="text-sm font-medium text-white/80 hover:text-white transition-colors"
-          >
-            Sleep
-          </Link>
-          <Link
-            href="/best-peptide-sources"
-            className="text-sm font-medium text-white/80 hover:text-white transition-colors"
-          >
-            Vendor Claims
-          </Link>
-          <Link
-            href="/about"
-            className="text-sm font-medium text-white/80 hover:text-white transition-colors"
-          >
-            About
-          </Link>
-        </div>
-
-        {/* Mobile menu button */}
-        <button
-          className="md:hidden text-white"
-          onClick={() => setMobileOpen(!mobileOpen)}
-          aria-label="Toggle menu"
-        >
-          <svg
-            className="h-6 w-6"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-            strokeWidth={2}
-          >
-            {mobileOpen ? (
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M6 18L18 6M6 6l12 12"
-              />
-            ) : (
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M4 6h16M4 12h16M4 18h16"
-              />
-            )}
-          </svg>
-        </button>
+  const [open, setOpen] = useState(false);
+  return <nav aria-label="Main navigation" className="bg-navy text-white">
+    <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-4 px-5 py-3">
+      <Link href="/" className="whitespace-nowrap text-lg font-bold tracking-tight sm:text-xl" onClick={()=>setOpen(false)}>Biohacking<span className="text-accent">Unlocked</span></Link>
+      <div className="hidden items-center gap-5 md:flex">
+        {links.map(l=><Link href={l.href} key={l.href} className="text-sm font-medium text-white/90 hover:underline">{l.label}</Link>)}
+        <Link href="/articles#search" className="flex items-center gap-2 rounded-md border border-white/25 px-3 py-2 text-sm font-medium hover:bg-white/10"><SearchIcon/>Search</Link>
       </div>
-
-      {/* Mobile menu */}
-      {mobileOpen && (
-        <div className="md:hidden border-t border-white/10 px-4 pb-4">
-          {topLinks.map((link) => (
-            <Link
-              key={link.href}
-              href={link.href}
-              className="block py-2 text-sm text-white/80 hover:text-white transition-colors"
-              onClick={() => setMobileOpen(false)}
-            >
-              {link.label}
-            </Link>
-          ))}
-
-          <div className="mt-3 border-t border-white/10 pt-3">
-            <p className="text-[10px] font-medium uppercase tracking-widest text-white/30">
-              Peptides
-            </p>
-            <Link
-              href={trackerLink.href}
-              className="block py-1.5 text-sm font-medium text-accent hover:text-white transition-colors"
-              onClick={() => setMobileOpen(false)}
-            >
-              {trackerLink.label}
-            </Link>
-            {peptideLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className="block py-1.5 text-sm text-white/60 hover:text-white transition-colors"
-                onClick={() => setMobileOpen(false)}
-              >
-                {link.label}
-              </Link>
-            ))}
-          </div>
-
-          <div className="mt-3 border-t border-white/10 pt-3">
-            <Link
-              href="/sleep"
-              className="block py-2 text-sm text-white/80 hover:text-white transition-colors"
-              onClick={() => setMobileOpen(false)}
-            >
-              Sleep
-            </Link>
-          </div>
-
-          <div className="mt-3 border-t border-white/10 pt-3">
-            <p className="text-[10px] font-medium uppercase tracking-widest text-white/30">
-              Stacks
-            </p>
-            {stackLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={link.href}
-                className="block py-1.5 text-sm text-white/60 hover:text-white transition-colors"
-                onClick={() => setMobileOpen(false)}
-              >
-                {link.label}
-              </Link>
-            ))}
-          </div>
-        </div>
-      )}
-    </nav>
-  );
+      <div className="flex items-center gap-3 md:hidden">
+        <Link href="/articles#search" aria-label="Search articles" className="rounded p-2 hover:bg-white/10" onClick={()=>setOpen(false)}><SearchIcon/></Link>
+        <button aria-expanded={open} aria-controls="mobile-menu" aria-label={open?"Close menu":"Open menu"} onClick={()=>setOpen(!open)} className="rounded p-2 hover:bg-white/10"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><path d={open?"M6 6l12 12M6 18L18 6":"M4 6h16M4 12h16M4 18h16"}/></svg></button>
+      </div>
+      <div className="flex w-full justify-between gap-3 border-t border-white/15 pt-2 mt-2 md:hidden">
+        {links.map(l=><Link key={l.href} href={l.href} onClick={()=>setOpen(false)} className="py-1 text-sm font-medium text-white/90 hover:underline">{l.label}</Link>)}
+      </div>
+      {open&&<div id="mobile-menu" className="w-full space-y-3 border-t border-white/15 pt-3 md:hidden">
+        <Link href="/editorial-policy" onClick={()=>setOpen(false)} className="block text-sm">Editorial policy</Link><Link href="/best-peptide-sources" onClick={()=>setOpen(false)} className="block text-sm">Vendor Claims</Link><Link href="/about" onClick={()=>setOpen(false)} className="block text-sm">About</Link><Link href="/contact" onClick={()=>setOpen(false)} className="block text-sm">Contact</Link>
+      </div>}
+    </div>
+  </nav>;
 }
+function SearchIcon(){return <svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg>}

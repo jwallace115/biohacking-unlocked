@@ -1,4 +1,6 @@
 import Link from "next/link";
+import Image from "next/image";
+import { articleImage } from "@/lib/article-images";
 import GuideLink from "@/components/GuideLink";
 import { ArticleSchema } from "@/components/JsonLd";
 import { SITE_NAME } from "@/lib/site";
@@ -43,6 +45,7 @@ export default function ResearchGuide({ guide }: { guide: ResearchGuideData }) {
       </nav>
       <h1 className="mt-5 text-3xl font-bold md:text-5xl">{guide.title}</h1>
       <p className="mt-2 text-sm text-navy/70">By <Link href="/editorial-policy" className="underline">{SITE_NAME}</Link>{" · "}<time dateTime={guide.published}>{guide.publishedLabel}</time></p>
+      <figure className="mt-5 overflow-hidden rounded-xl"><Image src={articleImage(guide.path)} width={1200} height={675} alt="" sizes="(min-width: 768px) 736px, 95vw" className="h-auto w-full" /></figure>
       <div className="mt-5 space-y-4 text-lg leading-relaxed">
         {guide.intro.map((p,i)=><p key={i}><InlineReferences text={p}/></p>)}
         <p className="rounded-xl border border-accent/30 bg-gray-50 p-4 text-base"><strong>The short answer:</strong> <InlineReferences text={guide.answer}/></p>

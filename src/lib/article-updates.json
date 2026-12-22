@@ -1,0 +1,14 @@
+{
+  "/fda-peptide-status": {
+    "updated": "2026-12-21",
+    "note": "Added the December FDA proposal and clarified what a proposal can and cannot change."
+  },
+  "/peptides/bpc-157": {
+    "updated": "2026-12-21",
+    "note": "Clarified why the two-person pilot cannot establish benefit or safety."
+  },
+  "/sleep/what-sleep-trackers-actually-measure": {
+    "updated": "2026-12-21",
+    "note": "Corrected study attributions and separated device validation findings from conclusions they do not support."
+  }
+}

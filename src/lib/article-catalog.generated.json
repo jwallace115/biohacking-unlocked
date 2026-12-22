@@ -1,0 +1,204 @@
+[
+  {
+    "href": "/sleep/can-you-catch-up-on-sleep",
+    "title": "Can You Catch Up on Sleep?",
+    "description": "Extra sleep can help you recover after short nights, but it may not fully restore attention or reverse the metabolic effects of repeated short nights. Here is what human studies show.",
+    "category": "Sleep",
+    "published": "2026-12-22",
+    "image": "/images/editorial/sleep-recovery.png"
+  },
+  {
+    "href": "/sleep/why-is-my-hrv-so-low",
+    "title": "Why Is My HRV So Low?",
+    "description": "A low HRV reading is not automatically a problem. Learn what heart rate variability means, how wearables measure it, and why your own baseline matters.",
+    "category": "Sleep",
+    "published": "2026-12-22",
+    "image": "/images/editorial/heart-rate-variability.png"
+  },
+  {
+    "href": "/sleep/tired-despite-high-sleep-score",
+    "title": "Why Am I Still Tired Despite a High Sleep Score?",
+    "description": "A high sleep score cannot guarantee you feel rested. Learn why trackers and your experience disagree, from missed awakenings to sleep debt.",
+    "category": "Sleep",
+    "published": "2026-12-22",
+    "image": "/images/editorial/sleep-score.png"
+  },
+  {
+    "href": "/peptides/do-collagen-supplements-work",
+    "title": "Do Collagen Supplements Actually Work?",
+    "description": "Compare human studies of oral collagen supplements for skin hydration, elasticity, wrinkles and knee osteoarthritis, with research limitations explained.",
+    "category": "Peptides",
+    "published": "2026-12-22",
+    "image": "/images/editorial/collagen.png"
+  },
+  {
+    "href": "/sleep/apple-watch-vs-oura",
+    "title": "Apple Watch vs. Oura for Sleep Tracking",
+    "description": "If you already own an Apple Watch and wear it overnight comfortably, start there. Consider a ring if wearing a watch to bed or timing its charging keeps interrupting your tracking.",
+    "category": "Sleep",
+    "published": "2026-12-21"
+  },
+  {
+    "href": "/sleep/which-sleep-metrics-matter",
+    "title": "Which Sleep Metrics Are Worth Paying Attention To?",
+    "description": "Start with when you sleep and how long you sleep. Treat stages and scores as estimates, not grades.",
+    "category": "Sleep",
+    "published": "2026-12-21"
+  },
+  {
+    "href": "/peptides/wolverine-stack",
+    "title": "BPC-157 and TB-500: The Evidence on the Combination",
+    "description": "Reliable controlled human evidence for the combination was not identified.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptides/bpc-157",
+    "title": "BPC-157: What the Human Research Shows",
+    "description": "The human evidence is too limited to establish benefit or safety.",
+    "category": "Peptides",
+    "updated": "2026-12-21",
+    "updateNote": "Clarified why the two-person pilot cannot establish benefit or safety."
+  },
+  {
+    "href": "/peptides/gh-stack",
+    "title": "CJC-1295 and Ipamorelin: What Is Known About the Combination",
+    "description": "Reliable clinical evidence establishing combination benefits or safety was not identified.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptides/cjc-1295",
+    "title": "CJC-1295: Hormone Studies and FDA Status",
+    "description": "A small human study measured hormone levels, not clinical benefits such as better sleep, strength or recovery.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptides-for-skin",
+    "title": "Copper Peptides and Skin: What Has Been Studied",
+    "description": "Topical studies are limited and cannot establish injectable effects or safety.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/fda-peptide-status",
+    "title": "FDA Peptide Status: What Has Changed",
+    "description": "Drug approval, compounding eligibility and advisory committee votes are three different things.",
+    "category": "Peptides",
+    "updated": "2026-12-21",
+    "updateNote": "Added the December FDA proposal and clarified what a proposal can and cannot change."
+  },
+  {
+    "href": "/peptides/ghk-cu",
+    "title": "GHK-Cu: Topical Evidence and Its Limits",
+    "description": "Small studies of topical copper peptides do not establish clinical benefit or safety for injectable products.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptides/ipamorelin",
+    "title": "Ipamorelin: What the Animal and Human Studies Show",
+    "description": "The often-cited 1998 selectivity study was done in animal and cell models, not human volunteers.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptides/melanotan-2",
+    "title": "Melanotan II: Evidence, Identity and Safety",
+    "description": "Melanotan II and bremelanotide (PT-141) are different drugs.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptide-side-effects",
+    "title": "Peptide Side Effects: Why the Exact Drug Matters",
+    "description": "There is no single side-effect profile for all peptides.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptides-for-fat-loss",
+    "title": "Peptides and Fat Loss: What Hormone Studies Do Not Prove",
+    "description": "CJC-1295 and ipamorelin data are not evidence of safe or effective weight loss.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptides-for-sleep",
+    "title": "Peptides and Sleep: Separating Hormone Effects From Sleep Outcomes",
+    "description": "The cited CJC-1295 and ipamorelin studies do not establish better sleep.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptides-for-recovery",
+    "title": "Peptides for Recovery: What the Evidence Can Say",
+    "description": "Reliable human evidence does not establish that BPC-157, TB-500 or their combination heals sports injuries.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/how-to-identify-fake-peptides",
+    "title": "Research-Use Labels and Misleading Product Claims",
+    "description": "A research-only label is not proof that a product is safe, effective or approved for people.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptides/retatrutide",
+    "title": "Retatrutide: Phase 3 Evidence and FDA Status",
+    "description": "Retatrutide remains investigational. It is not FDA-approved, and FDA says it cannot be used in compounding under federal law.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptides-for-brain-health",
+    "title": "Selank, Semax and Brain Health: Limits of the Evidence",
+    "description": "Studies of anxiety or acute stroke do not establish cognitive enhancement in healthy adults.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptides/selank",
+    "title": "Selank: Limits of the Human Evidence",
+    "description": "The study previously described as human research actually used rats.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptides/semax",
+    "title": "Semax: Tell the Animal Studies From the Clinical Studies",
+    "description": "A recent paper in a mouse model of Alzheimer’s disease was not a human clinical trial or review.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptides/sermorelin",
+    "title": "Sermorelin: What Historical FDA Approval Means",
+    "description": "A historical approval does not establish that current compounded products are FDA-approved.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptides/tb-500",
+    "title": "TB-500 and Thymosin Beta-4: Why the Difference Matters",
+    "description": "Studies of full-length thymosin beta-4 do not establish the safety or effectiveness of the TB-500 fragment.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptide-research-safety",
+    "title": "Unapproved Peptides: What to Know About Safety",
+    "description": "A product labeled research use only is not a substitute for an approved medication.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptide-coa-explained",
+    "title": "What a Certificate of Analysis Can and Cannot Show",
+    "description": "A certificate records results for a tested sample. It does not establish that a product is safe for people.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/peptide-quality-testing",
+    "title": "What Peptide Quality Tests Actually Measure",
+    "description": "Purity, identity, amount and sterility are not interchangeable findings.",
+    "category": "Peptides"
+  },
+  {
+    "href": "/sleep/what-sleep-trackers-actually-measure",
+    "title": "What Sleep Trackers Actually Measure",
+    "description": "Most wrist- and ring-based trackers estimate sleep from movement and optical pulse signals. They are useful for trends, but are not the same as an overnight sleep study.",
+    "category": "Sleep",
+    "updated": "2026-12-21",
+    "updateNote": "Corrected study attributions and separated device validation findings from conclusions they do not support."
+  },
+  {
+    "href": "/sleep/why-sleep-matters-for-biohacking",
+    "title": "Why Sleep Matters for Alertness and Recovery",
+    "description": "Sleep affects performance, but the evidence is more specific than any one target or wearable score.",
+    "category": "Sleep"
+  }
+]

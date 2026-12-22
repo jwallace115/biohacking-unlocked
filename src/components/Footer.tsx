@@ -1,6 +1,7 @@
 import Link from "next/link";
 
 const navLinks = [
+  { href: "/articles", label: "Latest Articles" },
   { href: "/start-here", label: "Start Here" },
   { href: "/sleep", label: "Sleep" },
   { href: "/peptides", label: "Peptides" },
@@ -37,6 +38,7 @@ export default function Footer() {
               Research First. Hype Never. Your trusted starting point for
               evidence-based biohacking education.
             </p>
+            <a className="mt-3 inline-block text-sm underline hover:text-white" href="/feed.xml">Follow via RSS</a>
           </div>
 
           {/* Navigate */}
