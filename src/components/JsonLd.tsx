@@ -73,6 +73,7 @@ export function ArticleSchema({
   breadcrumbs = [],
   faqs,
   editorialAuthor = false,
+  omitUnknownPublicationDate = false,
 }: {
   headline: string;
   description: string;
@@ -82,6 +83,7 @@ export function ArticleSchema({
   breadcrumbs?: Crumb[];
   faqs?: Faq[];
   editorialAuthor?: boolean;
+  omitUnknownPublicationDate?: boolean;
 }) {
   const url = `${SITE_URL}${path}`;
   const graph: Json[] = [
@@ -92,7 +94,7 @@ export function ArticleSchema({
       description,
       url,
       mainEntityOfPage: url,
-      datePublished: datePublished ?? dateModified,
+      ...(!omitUnknownPublicationDate || datePublished ? { datePublished: datePublished ?? dateModified } : {}),
       dateModified,
       author: editorialAuthor
         ? { "@type": "Organization", "@id": ORG_ID, name: SITE_NAME, url: SITE_URL }

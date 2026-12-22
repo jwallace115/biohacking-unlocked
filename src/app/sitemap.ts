@@ -1,17 +1,17 @@
 import type { MetadataRoute } from "next";
 import { SITE_URL } from "@/lib/site";
 
-// Priority tiers. Every live route belongs to exactly one tier.
+// List canonical, indexable routes only. Some archival and safety pages remain accessible but noindexed.
 const tiers: { priority: number; routes: string[] }[] = [
   {
-    // Revenue + regulatory authority pages
+    // Regulatory information
     priority: 0.9,
-    routes: ["/best-peptide-sources", "/fda-peptide-status"],
+    routes: ["/fda-peptide-status"],
   },
   {
     // Hubs
     priority: 0.85,
-    routes: ["/peptides", "/sleep", "/reviews", "/start-here"],
+    routes: ["/peptides", "/sleep", "/start-here"],
   },
   {
     // Individual compound + stack guides
@@ -46,17 +46,11 @@ const tiers: { priority: number; routes: string[] }[] = [
     // Education, safety, trust and reviews
     priority: 0.7,
     routes: [
-      "/peptides/what-are-peptides",
-      "/peptides/how-peptides-work",
-      "/peptides/peptide-safety",
-      "/peptides/how-to-store-peptides",
-      "/peptides/research-vs-pharma-peptides",
       "/peptide-coa-explained",
       "/how-to-identify-fake-peptides",
       "/peptide-side-effects",
       "/peptide-quality-testing",
       "/peptide-research-safety",
-      "/reviews/swiss-chems-review",
       "/sleep/why-sleep-matters-for-biohacking",
       "/sleep/what-sleep-trackers-actually-measure",
       "/sleep/which-sleep-metrics-matter",

@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/peptides" },
@@ -77,7 +76,7 @@ const compoundGuides = [
     name: "Ipamorelin",
     slug: "ipamorelin",
     category: "Growth Hormone",
-    summary: "Selective GH secretagogue with fewer side effects.",
+    summary: "Evidence from animal studies and limited human research.",
   },
   {
     name: "Melanotan 2",
@@ -103,7 +102,7 @@ const stackPages = [
   {
     title: "The Wolverine Stack: BPC-157 + TB-500",
     href: "/peptides/wolverine-stack",
-    desc: "The most famous recovery stack — two repair angles in one protocol.",
+    desc: "Limits of the evidence on the combination.",
   },
   {
     title: "The GH Stack: CJC-1295 + Ipamorelin",
@@ -219,7 +218,7 @@ export default function PeptidesPage() {
       {/* CTA */}
       <section className="mt-12 rounded-xl bg-navy p-8 text-center text-white">
         <h2 className="text-xl font-bold md:text-2xl">
-          Looking for Trusted Peptide Sources?
+          Understanding Vendor Claims
         </h2>
         <p className="mt-2 text-sm text-white/60">
           Every vendor we recommend has been vetted for COA compliance and
@@ -229,12 +228,12 @@ export default function PeptidesPage() {
           href="/best-peptide-sources"
           className="mt-6 inline-block rounded-lg bg-accent px-8 py-3 text-sm font-semibold text-white transition-colors hover:bg-accent-dark"
         >
-          Find Trusted Sources
+          Learn What Vendor Claims Can Establish
         </Link>
       </section>
 
       <div className="mt-8">
-        <AffiliateDisclosure />
+
       </div>
     </div>
   );

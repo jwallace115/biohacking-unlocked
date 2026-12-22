@@ -139,7 +139,7 @@ export default function AboutPage() {
       <section className="mt-12">
         <h2 className="text-2xl font-bold text-navy">How this site works</h2>
         <p className="mt-4 leading-relaxed text-navy/70">
-          Every peptide page on Biohacking Unlocked follows the same standard:
+          This is the standard we aim to follow:
         </p>
         <div className="mt-4 space-y-4">
           <div className="rounded-lg border border-gray-200 bg-gray-50 p-4">
@@ -173,17 +173,7 @@ export default function AboutPage() {
             </p>
           </div>
           <div className="rounded-lg border border-gray-200 bg-gray-50 p-4">
-            <p className="text-sm font-semibold text-navy">
-              Vendors are vetted independently.
-            </p>
-            <p className="mt-1 text-sm leading-relaxed text-navy/70">
-              The only vendors linked on this site are ones I&apos;ve verified
-              against a COA standard: third-party testing, batch-specific
-              certificates, reputable labs. Affiliate commission doesn&apos;t
-              change the vetting standard. Vendors don&apos;t get listed because
-              they have an affiliate program. They get listed because they passed
-              the quality checks.
-            </p>
+            <p className="mt-4 text-navy/70">Peptide vendor recommendations and purchase links are paused during editorial review.</p>
           </div>
         </div>
       </section>

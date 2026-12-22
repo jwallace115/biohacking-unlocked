@@ -31,9 +31,9 @@ const publishedArticles = [
     desc: "When the watch you already own is enough, and when a ring might make sense.",
   },
   {
-    title: "Why Sleep Is the Foundation of Every Biohack That Actually Works",
+    title: "Why Sleep Matters for Alertness and Recovery",
     href: "/sleep/why-sleep-matters-for-biohacking",
-    desc: "Sleep is not a wellness habit. It is the substrate every biohacking protocol runs on. Here is what the research actually shows.",
+    desc: "The findings on alertness, recovery and shift work, and the limits of the evidence.",
   },
   {
     title: "What Sleep Trackers Actually Measure",

@@ -1,17 +1,16 @@
 import Link from "next/link";
-import FooterSignup from "@/components/FooterSignup";
 
 const navLinks = [
   { href: "/start-here", label: "Start Here" },
   { href: "/sleep", label: "Sleep" },
   { href: "/peptides", label: "Peptides" },
-  { href: "/best-peptide-sources", label: "Best Peptide Sources" },
+  { href: "/best-peptide-sources", label: "Vendor Claims" },
   { href: "/about", label: "About" },
 ];
 
 const resourceLinks = [
-  { href: "/peptide-coa-explained", label: "COA Explained" },
-  { href: "/how-to-identify-fake-peptides", label: "Spot Fake Peptides" },
+  { href: "/peptide-coa-explained", label: "Lab Reports Explained" },
+  { href: "/how-to-identify-fake-peptides", label: "Research-Use Labels" },
   { href: "/peptide-side-effects", label: "Side Effects" },
   { href: "/peptide-quality-testing", label: "Quality Testing" },
   { href: "/peptide-research-safety", label: "Research Safety" },
@@ -28,7 +27,6 @@ export default function Footer() {
   return (
     <footer className="bg-navy text-white/70 mt-auto">
       <div className="mx-auto max-w-6xl px-4 py-12">
-        <FooterSignup />
         <div className="grid gap-8 md:grid-cols-4">
           {/* Brand */}
           <div>
@@ -96,10 +94,7 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
-            <p className="mt-4 text-xs leading-relaxed">
-              This site contains affiliate links. We may earn a commission when
-              you purchase through our links at no extra cost to you.
-            </p>
+            <p className="mt-4 text-xs leading-relaxed">Peptide vendor recommendations are paused during editorial review.</p>
           </div>
         </div>
 

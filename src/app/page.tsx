@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import GuideLink from "@/components/GuideLink";
-import EmailSignup from "@/components/EmailSignup";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/" },
@@ -30,7 +29,7 @@ const categories = [
   },
   {
     title: "Sleep",
-    body: "Sleep is where recovery, hormones, HRV, and every other biohacking variable either works or doesn\u2019t. We start with the research \u2014 then get to the tools.",
+    body: "Sleep is a useful starting point. Learn what sleep devices measure and which trends deserve your attention.",
     href: "/sleep",
     active: true,
   },
@@ -58,8 +57,8 @@ const curatedGuides = [
     href: "/sleep/what-sleep-trackers-actually-measure",
   },
   {
-    title: "FDA Peptide Status: What the July 2026 Vote Actually Changed",
-    desc: "An FDA advisory committee recommended six peptides for compounding \u2014 over its own scientists' objections. What that does, and what it does not.",
+    title: "FDA Peptide Status: What Has Changed",
+    desc: "What the advisory committee discussed and what the December FDA proposal does and does not change.",
     href: "/fda-peptide-status",
   },
   {
@@ -73,13 +72,13 @@ const curatedGuides = [
     href: "/peptides/wolverine-stack",
   },
   {
-    title: "How to Verify a Peptide COA",
-    desc: "A COA is not decoration. It is the receipt \u2014 if you know how to read it.",
+    title: "What a Certificate of Analysis Can and Cannot Show",
+    desc: "What a lab report can tell you about a tested sample, and what it cannot establish.",
     href: "/peptide-coa-explained",
   },
   {
-    title: "How to Identify Fake Peptides",
-    desc: "The vendor question matters as much as the peptide question.",
+    title: "Research-Use Labels and Misleading Claims",
+    desc: "Why a research-use label is not proof of approval, safety or effectiveness.",
     href: "/how-to-identify-fake-peptides",
   },
 ];
@@ -149,11 +148,9 @@ export default function HomePage() {
                 How this site works
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-navy/60">
-                Every guide on Biohacking Unlocked follows the same standard:
-                facts are cited, evidence is labeled, and uncertainty is stated
-                clearly. Animal research is labeled as animal research. Community
-                protocols are documented as community protocols. My
-                interpretation is labeled as my read.
+                We link to studies and official sources where available and
+                distinguish their findings from open questions. Animal
+                studies and human outcomes are described separately.
               </p>
               <Link
                 href="/editorial-policy"
@@ -167,18 +164,15 @@ export default function HomePage() {
                 How we make money
               </h3>
               <p className="mt-3 text-sm leading-relaxed text-navy/60">
-                Biohacking Unlocked is ad-free. Always. The content is free. The
-                only way this site makes money is if you click a vendor or
-                product link and make a purchase — and only from vendors and
-                products that passed our vetting standard. Commission rates
-                don&apos;t change what gets recommended. If something isn&apos;t
-                worth your money, we won&apos;t link to it.
+                The site is free to read. Previous research-peptide
+                vendor recommendations and affiliate links are paused
+                during editorial review.
               </p>
               <Link
                 href="/editorial-policy"
                 className="mt-4 inline-block text-sm font-medium text-accent-dark hover:underline"
               >
-                Full Affiliate Disclosure &rarr;
+                Editorial and affiliate policy &rarr;
               </Link>
             </div>
             <div>
@@ -252,8 +246,6 @@ export default function HomePage() {
           </div>
         </div>
       </section>
-
-      <EmailSignup variant="panel" source="homepage" />
 
       {/* Bottom CTA */}
       <section className="bg-navy py-16 text-center text-white md:py-20">

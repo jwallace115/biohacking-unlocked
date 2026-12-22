@@ -6,7 +6,7 @@ export const AUTHOR = {
   name: "Scott Williams",
   jobTitle: "Firefighter / Paramedic",
   description:
-    "Firefighter and paramedic in Florida with 25+ years of experience. Researches peptides and biohacking tools and publishes what the evidence actually shows.",
+    "Firefighter and paramedic in Florida with 25+ years of experience. Writes about health research, sleep and wearable tools.",
   url: `${SITE_URL}/about`,
 };
 

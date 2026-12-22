@@ -80,7 +80,7 @@ export default function RootLayout({
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
-            gtag('config', 'G-QQG5WRHDKP');
+            gtag('config', 'G-QQG5WRHDKP', { allow_google_signals: false, allow_ad_personalization_signals: false });
           `}
         </Script>
       </body>

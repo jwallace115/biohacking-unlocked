@@ -5,7 +5,7 @@ import { useState } from "react";
 
 const topLinks = [
   { href: "/start-here", label: "Start Here" },
-  { href: "/best-peptide-sources", label: "Best Sources" },
+  { href: "/best-peptide-sources", label: "Vendor Claims" },
   { href: "/about", label: "About" },
 ];
 
@@ -131,7 +131,7 @@ export default function Navbar() {
             href="/best-peptide-sources"
             className="text-sm font-medium text-white/80 hover:text-white transition-colors"
           >
-            Best Sources
+            Vendor Claims
           </Link>
           <Link
             href="/about"

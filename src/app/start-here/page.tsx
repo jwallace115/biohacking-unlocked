@@ -145,9 +145,9 @@ export default function StartHerePage() {
             The Biohacking Unlocked standard
           </h2>
           <p className="mt-4 leading-relaxed text-navy/70">
-            Facts are cited. Evidence is labeled. Uncertainty is not hidden.
-            Affiliate links do not decide what gets recommended. The site is
-            free to read and ad-free by design.
+            Our guides link to studies and official sources where available and
+            distinguish findings from open questions. Peptide vendor recommendations
+            are paused during editorial review.
           </p>
           <div className="mt-6 flex flex-wrap gap-4">
             <Link
