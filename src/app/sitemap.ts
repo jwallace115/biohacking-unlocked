@@ -56,6 +56,9 @@ const tiers: { priority: number; routes: string[] }[] = [
       "/sleep/which-sleep-metrics-matter",
       "/sleep/apple-watch-vs-oura",
       "/sleep/can-you-catch-up-on-sleep",
+      "/sleep/why-is-my-hrv-so-low",
+      "/sleep/tired-despite-high-sleep-score",
+      "/peptides/do-collagen-supplements-work",
     ],
   },
   {

@@ -21,6 +21,11 @@ export const metadata: Metadata = {
 
 const educationPages = [
   {
+    title: "Do Collagen Supplements Actually Work?",
+    href: "/peptides/do-collagen-supplements-work",
+    desc: "Human research on oral collagen, skin and joint outcomes.",
+  },
+  {
     title: "What Are Peptides?",
     href: "/peptides/what-are-peptides",
     desc: "Complete beginner's guide to peptides",

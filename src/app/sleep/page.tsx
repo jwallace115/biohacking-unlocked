@@ -21,6 +21,16 @@ export const metadata: Metadata = {
 
 const publishedArticles = [
   {
+    title: "Why Is My HRV So Low?",
+    href: "/sleep/why-is-my-hrv-so-low",
+    desc: "Why your own baseline matters, and why devices may disagree.",
+  },
+  {
+    title: "Why Am I Still Tired Despite a High Sleep Score?",
+    href: "/sleep/tired-despite-high-sleep-score",
+    desc: "What a high score counts, what it misses, and what to look for.",
+  },
+  {
     title: "Can You Catch Up on Sleep?",
     href: "/sleep/can-you-catch-up-on-sleep",
     desc: "What extra sleep can help with, and why it may not fully erase sleep debt.",
