@@ -52,7 +52,9 @@ export default function EmailSignup({
           ? "You're already on the list — check your inbox for the checklist."
           : "Check your inbox. The checklist is on its way."
       );
-      window.gtag?.("event", "newsletter_signup", { placement: source });
+      if (data.alreadySubscribed === false) {
+        window.gtag?.("event", "newsletter_signup", { placement: source });
+      }
     } catch {
       setState("error");
       setMessage("Network error. Try again in a moment.");

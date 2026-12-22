@@ -3,7 +3,7 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AuthorByline from "@/components/AuthorByline";
 import { ArticleSchema } from "@/components/JsonLd";
-import EmailSignup from "@/components/EmailSignup";
+import GuideLink from "@/components/GuideLink";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/sleep/what-sleep-trackers-actually-measure" },
@@ -485,26 +485,12 @@ export default function WhatSleepTrackersActuallyMeasurePage() {
         </p>
       </section>
 
-      {/* Next articles */}
-      <section className="mt-12">
-        <h2 className="text-xl font-bold text-navy">Related Reading</h2>
-        <div className="mt-4 flex flex-wrap gap-3">
-          <Link
-            href="/sleep/is-apple-watch-good-enough-for-sleep-tracking"
-            className="rounded-lg border border-gray-200 bg-white px-4 py-2 text-sm font-medium text-navy hover:border-accent hover:text-accent-dark transition-colors"
-          >
-            Is Apple Watch Good Enough for Sleep Tracking?
-          </Link>
-          <Link
-            href="/sleep/oura-ring-review"
-            className="rounded-lg border border-gray-200 bg-white px-4 py-2 text-sm font-medium text-navy hover:border-accent hover:text-accent-dark transition-colors"
-          >
-            Oura Ring Review
-          </Link>
-        </div>
+      <section className="mt-12 rounded-xl border border-gray-200 bg-gray-50 p-6">
+        <h2 className="text-xl font-bold text-navy">What to read next</h2>
+        <GuideLink from="/sleep/what-sleep-trackers-actually-measure" href="/sleep/which-sleep-metrics-matter" className="mt-3 inline-block font-semibold text-accent-dark underline">
+          Which sleep metrics are worth paying attention to?
+        </GuideLink>
       </section>
-
-      <EmailSignup variant="inline" source="article-sleep-what-sleep-trackers-actually-measure" />
 
       {/* Disclaimer */}
       <section className="mt-12 rounded-lg border border-gray-200 bg-gray-50 p-5">

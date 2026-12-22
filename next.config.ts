@@ -1,7 +1,20 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
-  /* config options here */
+  async redirects() {
+    return [
+      {
+        source: "/sleep/is-apple-watch-good-enough-for-sleep-tracking",
+        destination: "/sleep/apple-watch-vs-oura",
+        permanent: true,
+      },
+      {
+        source: "/sleep/oura-ring-review",
+        destination: "/sleep/apple-watch-vs-oura",
+        permanent: true,
+      },
+    ];
+  },
 };
 
 export default nextConfig;

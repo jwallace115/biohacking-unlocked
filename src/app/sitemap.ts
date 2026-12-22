@@ -1,6 +1,5 @@
 import type { MetadataRoute } from "next";
-
-const BASE_URL = "https://biohackingunlocked.com";
+import { SITE_URL } from "@/lib/site";
 
 // Priority tiers. Every live route belongs to exactly one tier.
 const tiers: { priority: number; routes: string[] }[] = [
@@ -60,6 +59,8 @@ const tiers: { priority: number; routes: string[] }[] = [
       "/reviews/swiss-chems-review",
       "/sleep/why-sleep-matters-for-biohacking",
       "/sleep/what-sleep-trackers-actually-measure",
+      "/sleep/which-sleep-metrics-matter",
+      "/sleep/apple-watch-vs-oura",
     ],
   },
   {
@@ -76,19 +77,15 @@ const tiers: { priority: number; routes: string[] }[] = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
-
   return [
     {
-      url: BASE_URL,
-      lastModified,
+      url: SITE_URL,
       changeFrequency: "weekly" as const,
       priority: 1.0,
     },
     ...tiers.flatMap((tier) =>
       tier.routes.map((route) => ({
-        url: `${BASE_URL}${route}`,
-        lastModified,
+        url: `${SITE_URL}${route}`,
         changeFrequency: "weekly" as const,
         priority: tier.priority,
       }))

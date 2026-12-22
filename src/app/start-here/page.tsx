@@ -22,16 +22,18 @@ export const metadata: Metadata = {
 
 const paths = [
   {
+    title: "I want to understand sleep and recovery",
+    body: "Learn what sleep trackers really measure, why sleep-stage scores can be misleading, and which trends deserve your attention.",
+    cta: "Explore Sleep Guides",
+    href: "/sleep",
+    active: true,
+  },
+  {
     title: "I\u2019m curious about peptides",
     body: "Start here if you want to understand what peptides are, why people talk about BPC-157, TB-500, GHK-Cu, CJC-1295, Ipamorelin, and what \u201cresearch use only\u201d actually means.",
     cta: "Explore Peptides",
     href: "/peptides",
     active: true,
-  },
-  {
-    title: "I want to understand sleep and recovery",
-    body: "Sleep is the boring biohack that everything else depends on. This section will cover sleep research, HRV, recovery tracking, Apple Watch, Oura Ring, Whoop, Garmin, and what sleep trackers can actually tell you.",
-    active: false,
   },
   {
     title: "I\u2019m interested in cold plunges, saunas, and contrast therapy",
@@ -60,7 +62,7 @@ export default function StartHerePage() {
         headline={"Start Here \u2014 Choose Your Research Path"}
         description={"New to biohacking? Start here. Choose from peptides, sleep, cold & heat therapy, red light therapy, and supplements \u2014 all explained in plain English."}
         path="/start-here"
-        dateModified="2026-08-01"
+        dateModified="2026-12-21"
         breadcrumbs={[{"name": "Start here.", "path": "/start-here"}]}
       />
           <h1 className="text-3xl font-bold tracking-tight md:text-5xl">
@@ -105,7 +107,7 @@ export default function StartHerePage() {
               }`}
             >
               {!path.active && (
-                <span className="absolute right-4 top-4 rounded-full bg-navy/5 px-2.5 py-0.5 text-[10px] font-medium text-navy/40">
+                <span className="mb-2 inline-block rounded-full bg-navy/5 px-2.5 py-0.5 text-[10px] font-medium text-navy/40">
                   Coming Soon
                 </span>
               )}
@@ -133,41 +135,6 @@ export default function StartHerePage() {
               )}
             </div>
           ))}
-        </div>
-      </section>
-
-      {/* Featured live section */}
-      <section className="bg-gray-50 py-16 md:py-20">
-        <div className="mx-auto max-w-3xl px-4">
-          <h2 className="text-2xl font-bold text-navy">
-            Available Now: Peptides
-          </h2>
-          <p className="mt-4 leading-relaxed text-navy/70">
-            The peptide section is the first full Biohacking Unlocked research
-            hub. It covers individual peptide guides, safety basics, vendor
-            quality, COAs, and the difference between animal research, human
-            evidence, and community use.
-          </p>
-          <div className="mt-6 flex flex-wrap gap-3">
-            <Link
-              href="/peptides"
-              className="rounded-lg bg-accent px-6 py-2.5 text-sm font-semibold text-white transition-colors hover:bg-accent-dark"
-            >
-              Explore Peptides
-            </Link>
-            <Link
-              href="/peptide-coa-explained"
-              className="rounded-lg border border-gray-300 bg-white px-6 py-2.5 text-sm font-semibold text-navy transition-colors hover:border-accent hover:text-accent-dark"
-            >
-              Read the COA Guide
-            </Link>
-            <Link
-              href="/peptides/peptide-safety"
-              className="rounded-lg border border-gray-300 bg-white px-6 py-2.5 text-sm font-semibold text-navy transition-colors hover:border-accent hover:text-accent-dark"
-            >
-              Peptide Safety
-            </Link>
-          </div>
         </div>
       </section>
 

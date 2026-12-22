@@ -1,4 +1,4 @@
-export const SITE_URL = "https://biohackingunlocked.com";
+export const SITE_URL = "https://www.biohackingunlocked.com";
 export const SITE_NAME = "Biohacking Unlocked";
 export const SITE_TAGLINE = "Research First. Hype Never.";
 

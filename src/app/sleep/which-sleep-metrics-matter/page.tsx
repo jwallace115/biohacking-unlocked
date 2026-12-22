@@ -1,0 +1,40 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import GuideLink from "@/components/GuideLink";
+
+const title = "Which Sleep Metrics Are Worth Paying Attention To?";
+const description = "Start with when you sleep and how long you sleep. Treat stages and scores as estimates, not grades.";
+const path = "/sleep/which-sleep-metrics-matter";
+
+export const metadata: Metadata = {
+  title, description, alternates: { canonical: path },
+  openGraph: { type: "article", title, description, url: path },
+};
+
+export default function Page() {
+  return (
+    <article className="mx-auto max-w-3xl px-4 py-12 text-navy md:py-20">
+      <nav aria-label="Breadcrumb"><Link href="/sleep" className="text-accent-dark underline">Sleep Guides</Link></nav>
+      <h1 className="mt-5 text-3xl font-bold md:text-5xl">{title}</h1>
+      <p className="mt-4 text-lg leading-relaxed">{description}</p>
+      <section className="mt-8"><h2 className="text-xl font-bold">{"Start with timing"}</h2><p className="mt-2 leading-relaxed text-navy/80">{"Look at bedtime and wake time across a week instead of trying to explain a single night. If you work shifts, compare like with like: work nights with work nights, and days off with days off."}</p></section>
+      <section className="mt-8"><h2 className="text-xl font-bold">{"Look at duration next"}</h2><p className="mt-2 leading-relaxed text-navy/80">{"Use total sleep time as a rough trend, not a stopwatch. A tracker can mistake quiet wakefulness for sleep. Compare the estimate with how the night felt and whether you know you were awake."}</p></section>
+      <section className="mt-8"><h2 className="text-xl font-bold">{"Put stages and scores in context"}</h2><p className="mt-2 leading-relaxed text-navy/80">{"Deep, light and REM minutes are model estimates. A study of seven devices found inconsistent sleep-stage performance and more difficulty with wake detection than sleep detection. It did not test today's Apple Watch or Oura models, so treat it as a lesson about measurement, not a product ranking."}</p></section>
+      <section className="mt-8"><h2 className="text-xl font-bold">{"What to do with the data"}</h2><p className="mt-2 leading-relaxed text-navy/80">{"Pick one question you can answer, such as whether your schedule is becoming more consistent. Compare a week of timing and duration against your own baseline. If a score is making you worry but is not helping you make a decision, you can ignore it."}</p></section>
+      <section className="mt-8">
+        <h2 className="text-xl font-bold">Sources</h2>
+        <ul className="mt-2 list-disc space-y-2 pl-5">
+        <li><a className="underline" href={"https://pubmed.ncbi.nlm.nih.gov/33378539/"}>{"Chinoy et al., Sleep (2021): comparison with polysomnography"}</a></li>
+        <li><a className="underline" href={"https://www.apple.com/health/pdf/Estimating_Sleep_Stages_from_Apple_Watch_Oct_2025.pdf"}>{"Apple: Estimating Sleep Stages from Apple Watch"}</a></li>
+        <li><a className="underline" href={"https://support.ouraring.com/hc/en-us/articles/11752397946003-Sleep-Stages"}>{"Oura: Sleep stages in the app"}</a></li>
+        </ul>
+      </section>
+      <aside className="mt-10 rounded-xl border border-gray-200 bg-gray-50 p-6">
+        <h2 className="text-xl font-bold">Read next</h2>
+        <GuideLink from={path} href="/sleep/apple-watch-vs-oura" className="mt-2 inline-block font-semibold text-accent-dark underline">{"Apple Watch vs. Oura for Sleep Tracking"}</GuideLink>
+        <p className="mt-3"><a href="/downloads/sleep-data-cheat-sheet.html" className="text-accent-dark underline">View or print the sleep-data cheat sheet</a></p>
+      </aside>
+      <p className="mt-6 text-sm text-navy/70">For general education. A wearable is not a substitute for clinical evaluation of a sleep problem.</p>
+    </article>
+  );
+}

@@ -3,7 +3,7 @@ import Link from "next/link";
 import AffiliateDisclosure from "@/components/AffiliateDisclosure";
 import AuthorByline from "@/components/AuthorByline";
 import { ArticleSchema } from "@/components/JsonLd";
-import EmailSignup from "@/components/EmailSignup";
+import GuideLink from "@/components/GuideLink";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/sleep/why-sleep-matters-for-biohacking" },
@@ -504,16 +504,14 @@ export default function WhySleepMattersPage() {
           helping or adding a new kind of stress.
         </p>
         <p className="mt-4 leading-relaxed text-navy/70">
-          <Link
+          <GuideLink from="/sleep/why-sleep-matters-for-biohacking"
             href="/sleep/what-sleep-trackers-actually-measure"
             className="font-medium text-accent-dark underline underline-offset-2 hover:text-accent"
           >
-            That is worth its own article.
-          </Link>
+            Read next: What Sleep Trackers Actually Measure
+          </GuideLink>
         </p>
       </section>
-
-      <EmailSignup variant="inline" source="article-sleep-why-sleep-matters-for-biohacking" />
 
       {/* Disclaimer */}
       <section className="mt-12 rounded-lg border border-gray-200 bg-gray-50 p-5">

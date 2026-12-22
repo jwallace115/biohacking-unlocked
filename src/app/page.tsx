@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import GuideLink from "@/components/GuideLink";
 import EmailSignup from "@/components/EmailSignup";
 
 export const metadata: Metadata = {
@@ -52,6 +53,11 @@ const categories = [
 
 const curatedGuides = [
   {
+    title: "What Sleep Trackers Actually Measure",
+    desc: "What your watch or ring can tell you, and which numbers it only estimates.",
+    href: "/sleep/what-sleep-trackers-actually-measure",
+  },
+  {
     title: "FDA Peptide Status: What the July 2026 Vote Actually Changed",
     desc: "An FDA advisory committee recommended six peptides for compounding \u2014 over its own scientists' objections. What that does, and what it does not.",
     href: "/fda-peptide-status",
@@ -83,63 +89,53 @@ export default function HomePage() {
     <>
       {/* Hero */}
       <section className="bg-navy text-white">
-        <div className="mx-auto max-w-3xl px-4 py-24 text-center md:py-32">
+        <div className="mx-auto max-w-3xl px-4 py-12 text-center md:py-24">
           <h1 className="text-3xl font-bold leading-tight tracking-tight md:text-5xl">
             Biohacking, no hype. Just the research.
           </h1>
           <p className="mx-auto mt-6 max-w-xl text-base leading-relaxed text-white/60 md:text-lg">
-            Peptides, sleep tools, recovery tech, red light therapy, and
-            supplements — explained in plain English before you spend money or
-            trust the hype.
+            Understand what your sleep tracker is telling you, then explore what the research actually says about biohacking.
           </p>
+          <div className="mt-6 flex flex-wrap justify-center gap-3">
+            <GuideLink from="/" href="/sleep/what-sleep-trackers-actually-measure" className="rounded-lg bg-accent-dark px-5 py-3 font-semibold text-white hover:underline">
+              Understand My Sleep Data
+            </GuideLink>
+            <Link href="/start-here" className="rounded-lg border border-white/50 px-5 py-3 font-semibold text-white hover:underline">
+              Explore the Research Library
+            </Link>
+          </div>
         </div>
       </section>
 
-      {/* Category intro */}
+      {/* Curated research guides */}
       <section className="py-16 md:py-20">
         <div className="mx-auto max-w-6xl px-4">
-          <p className="mx-auto max-w-2xl text-center text-base leading-relaxed text-navy/50">
-            Biohacking is the practice of using research, tools, and lifestyle
-            changes to optimize how your body and mind perform. We cover the
-            ones worth understanding.
+          <h2 className="text-2xl font-bold text-navy md:text-3xl">
+            Research Guides Worth Reading
+          </h2>
+          <p className="mt-3 text-navy/70">
+            Start with the guides that explain how we think, not just what to
+            buy.
           </p>
-          <p className="mt-8 text-center text-lg font-medium text-navy md:text-xl">
-            Start with the category you are curious about.
-          </p>
-
-          {/* Category cards */}
-          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-            {categories.map((cat) =>
-              cat.active ? (
-                <Link
-                  key={cat.title}
-                  href={cat.href!}
-                  className="group relative rounded-xl border border-accent/30 bg-white p-6 transition-shadow hover:shadow-lg"
-                >
-                  <h3 className="text-lg font-semibold text-navy transition-colors group-hover:text-accent-dark">
-                    {cat.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-navy/60">
-                    {cat.body}
-                  </p>
-                </Link>
-              ) : (
-                <div
-                  key={cat.title}
-                  className="relative rounded-xl border border-gray-200 bg-gray-50/50 p-6"
-                >
-                  <span className="absolute right-4 top-4 rounded-full bg-navy/5 px-2.5 py-0.5 text-[10px] font-medium text-navy/40">
-                    Coming Soon
-                  </span>
-                  <h3 className="text-lg font-semibold text-navy/70">
-                    {cat.title}
-                  </h3>
-                  <p className="mt-2 text-sm leading-relaxed text-navy/40">
-                    {cat.body}
-                  </p>
-                </div>
-              )
-            )}
+          <div className="mt-8 grid gap-6 sm:grid-cols-2">
+            {curatedGuides.map((guide) => (
+              <GuideLink
+                from="/"
+                key={guide.href}
+                href={guide.href}
+                className="group rounded-xl border border-gray-200 bg-white p-6 transition-shadow hover:shadow-lg"
+              >
+                <h3 className="font-semibold text-navy group-hover:text-accent-dark transition-colors">
+                  {guide.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-navy/60">
+                  {guide.desc}
+                </p>
+                <span className="mt-3 inline-block text-sm font-medium text-accent-dark">
+                  Read guide &rarr;
+                </span>
+              </GuideLink>
+            ))}
           </div>
         </div>
       </section>
@@ -208,34 +204,51 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Curated research guides */}
-      <section className="py-16 md:py-20">
+      {/* Category intro */}
+      <section className="border-t border-gray-200 py-12 md:py-16">
         <div className="mx-auto max-w-6xl px-4">
-          <h2 className="text-2xl font-bold text-navy md:text-3xl">
-            Research Guides Worth Reading
-          </h2>
-          <p className="mt-3 text-navy/70">
-            Start with the guides that explain how we think, not just what to
-            buy.
+          <p className="mx-auto max-w-2xl text-center text-base leading-relaxed text-navy/50">
+            Biohacking is the practice of using research, tools, and lifestyle
+            changes to optimize how your body and mind perform. We cover the
+            ones worth understanding.
           </p>
-          <div className="mt-8 grid gap-6 sm:grid-cols-2">
-            {curatedGuides.map((guide) => (
-              <Link
-                key={guide.href}
-                href={guide.href}
-                className="group rounded-xl border border-gray-200 bg-white p-6 transition-shadow hover:shadow-lg"
-              >
-                <h3 className="font-semibold text-navy group-hover:text-accent-dark transition-colors">
-                  {guide.title}
-                </h3>
-                <p className="mt-2 text-sm leading-relaxed text-navy/60">
-                  {guide.desc}
-                </p>
-                <span className="mt-3 inline-block text-sm font-medium text-accent-dark">
-                  Read guide &rarr;
-                </span>
-              </Link>
-            ))}
+          <p className="mt-8 text-center text-lg font-medium text-navy md:text-xl">
+            Explore all topics
+          </p>
+
+          {/* Category cards */}
+          <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {categories.map((cat) =>
+              cat.active ? (
+                <Link
+                  key={cat.title}
+                  href={cat.href!}
+                  className="group relative rounded-xl border border-accent/30 bg-white p-6 transition-shadow hover:shadow-lg"
+                >
+                  <h3 className="text-lg font-semibold text-navy transition-colors group-hover:text-accent-dark">
+                    {cat.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-navy/60">
+                    {cat.body}
+                  </p>
+                </Link>
+              ) : (
+                <div
+                  key={cat.title}
+                  className="rounded-xl border border-gray-200 bg-gray-50 p-6"
+                >
+                  <span className="mb-2 inline-block rounded-full bg-navy/5 px-2.5 py-0.5 text-[10px] font-medium text-navy/40">
+                    Coming Soon
+                  </span>
+                  <h3 className="text-lg font-semibold text-navy/70">
+                    {cat.title}
+                  </h3>
+                  <p className="mt-2 text-sm leading-relaxed text-navy/40">
+                    {cat.body}
+                  </p>
+                </div>
+              )
+            )}
           </div>
         </div>
       </section>

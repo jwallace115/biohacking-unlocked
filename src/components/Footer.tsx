@@ -1,8 +1,9 @@
 import Link from "next/link";
-import EmailSignup from "@/components/EmailSignup";
+import FooterSignup from "@/components/FooterSignup";
 
 const navLinks = [
   { href: "/start-here", label: "Start Here" },
+  { href: "/sleep", label: "Sleep" },
   { href: "/peptides", label: "Peptides" },
   { href: "/best-peptide-sources", label: "Best Peptide Sources" },
   { href: "/about", label: "About" },
@@ -27,11 +28,7 @@ export default function Footer() {
   return (
     <footer className="bg-navy text-white/70 mt-auto">
       <div className="mx-auto max-w-6xl px-4 py-12">
-        <div className="mb-10 border-b border-white/10 pb-10">
-          <div className="max-w-xl">
-            <EmailSignup variant="footer" source="footer" />
-          </div>
-        </div>
+        <FooterSignup />
         <div className="grid gap-8 md:grid-cols-4">
           {/* Brand */}
           <div>
