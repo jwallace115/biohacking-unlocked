@@ -59,7 +59,8 @@ const guide: ResearchGuideData = {
         "That is where the research gets thinner. Separate studies of BPC-157 and other experimental peptides cannot establish how a blend performs in people.",
         "An [October 2026 systematic review by Poolton and colleagues](https://pubmed.ncbi.nlm.nih.gov/42885452/) found three small human BPC-157 studies, totaling 30 participants, in its search through June 1, 2026. The reviewers rated the certainty of the evidence very low. This is a count of eligible studies, not everyone who has used BPC-157.",
         "A [2021 retrospective knee-pain report](https://pubmed.ncbi.nlm.nih.gov/34324435/) included only four people in a combination subgroup of 16 and described thymosin beta-4, not confirmed TB-500 fragment. There was no randomized comparison. That is not reliable evidence that the combination outperforms BPC-157 alone. Research on topical copper peptides likewise does not establish effects or safety for injected products.",
-        "Read the separate evidence reviews for [BPC-157](/peptides/bpc-157), [TB-500 and thymosin beta-4](/peptides/tb-500) and [the commonly discussed combination](/peptides/wolverine-stack)."
+        "Read the separate evidence reviews for [BPC-157](/peptides/bpc-157), [TB-500 and thymosin beta-4](/peptides/tb-500) and [the commonly discussed combination](/peptides/wolverine-stack).",
+        "A [2026 direct animal comparison](https://pubmed.ncbi.nlm.nih.gov/42542926/) of 32 male rats with repaired Achilles tendon injuries found no consistent advantage for the combination over either agent alone. That is a useful test of the additive-effects idea, but an exploratory rat study with a single follow-up is not an answer about people. A [larger clinical-note study](https://pubmed.ncbi.nlm.nih.gov/43122278/) of documented BPC-157 use did not establish treatment effectiveness or safety either, because outcomes were mostly self-reported, response data were often missing, and concurrent care was common."
       ]
     },
     {
@@ -110,6 +111,14 @@ const guide: ResearchGuideData = {
     {
       "label": "FDA unapproved GLP-1 drug concerns",
       "href": "https://www.fda.gov/drugs/drug-alerts-and-statements/fdas-concerns-unapproved-glp-1-drugs-used-weight-loss?os=vb"
+    },
+    {
+      "label": "Rat Achilles tendon comparison (2026)",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/42542926/"
+    },
+    {
+      "label": "Documented BPC-157 use study (2026)",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/43122278/"
     }
   ],
   "related": [
@@ -132,7 +141,7 @@ const guide: ResearchGuideData = {
 export const metadata: Metadata = {
   title: guide.title, description: guide.description,
   alternates: { canonical: guide.path },
-  openGraph: { type: "article", title: guide.title, description: guide.description, url: guide.path, publishedTime: guide.published, images: [{ url: "/images/editorial/research.png", width: 1200, height: 675 }] },
+  openGraph: { type: "article", title: guide.title, description: guide.description, url: guide.path, publishedTime: guide.published, modifiedTime: "2026-12-29", images: [{ url: "/images/editorial/research.png", width: 1200, height: 675 }] },
   twitter: { card: "summary_large_image", title: guide.title, description: guide.description, images: ["/images/editorial/research.png"] },
 };
 

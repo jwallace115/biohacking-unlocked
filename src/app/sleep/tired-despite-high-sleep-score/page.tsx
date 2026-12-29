@@ -21,7 +21,8 @@ const guide: ResearchGuideData = {
       "heading": "A high score answers a narrower question than you think",
       "paragraphs": [
         "A sleep score looks like a grade for the whole night. Underneath, it is a weighted summary of things the device estimates. [Apple, for example](https://support.apple.com/en-gb/108906), gives up to 50 points for duration, 30 for bedtime consistency and 20 for interruptions. One part of the night can score well even when another part did not.",
-        "Different apps can grade the same night differently. Before deciding one is right, open the score breakdown. Did it reward consistency? Did it register the stretch when you remember being awake? Those details tell you more than comparing a 92 in one app with an 81 in another."
+        "Different apps can grade the same night differently. Before deciding one is right, open the score breakdown. Did it reward consistency? Did it register the stretch when you remember being awake? Those details tell you more than comparing a 92 in one app with an 81 in another.",
+        "A [2026 review of five observational studies](https://pubmed.ncbi.nlm.nih.gov/41946254/) involving 2,006 participants found limited concordance between device metrics and validated patient-reported sleep quality. A tracker can provide useful context, but the number does not invalidate how you feel. The observational studies do not show what causes a particular person's fatigue."
       ]
     },
     {
@@ -80,6 +81,10 @@ const guide: ResearchGuideData = {
     {
       "label": "NHLBI: sleep apnea symptoms",
       "href": "https://www.nhlbi.nih.gov/health/sleep-apnea/symptoms"
+    },
+    {
+      "label": "2026 wearable and patient-reported sleep quality review",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/41946254/"
     }
   ],
   "related": [
@@ -98,7 +103,7 @@ const guide: ResearchGuideData = {
 export const metadata: Metadata = {
   title: guide.title, description: guide.description,
   alternates: { canonical: guide.path },
-  openGraph: { type: "article", title: guide.title, description: guide.description, url: guide.path, publishedTime: guide.published, images: [{ url: "/images/editorial/sleep-score.png", width: 1200, height: 675 }] },
+  openGraph: { type: "article", title: guide.title, description: guide.description, url: guide.path, publishedTime: guide.published, modifiedTime: "2026-12-29", images: [{ url: "/images/editorial/sleep-score.png", width: 1200, height: 675 }] },
   twitter: { card: "summary_large_image", title: guide.title, description: guide.description, images: ["/images/editorial/sleep-score.png"] },
 };
 

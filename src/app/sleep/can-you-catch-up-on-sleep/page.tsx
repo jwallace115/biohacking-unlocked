@@ -3,7 +3,7 @@ import Link from "next/link";
 import Image from "next/image";
 import GuideLink from "@/components/GuideLink";
 import { ArticleSchema } from "@/components/JsonLd";
-import { SITE_NAME } from "@/lib/site";
+import ArticleDates from "@/components/ArticleDates";
 
 const title = "Can You Catch Up on Sleep?";
 const description = "Extra sleep can help you recover after short nights, but it may not fully restore attention or reverse the metabolic effects of repeated short nights. Here is what human studies show.";
@@ -19,7 +19,7 @@ const studies = [
 
 export const metadata: Metadata = {
   title, description, alternates: { canonical: path },
-  openGraph: { type: "article", title, description, url: path, publishedTime: published, images: [{ url: "/images/editorial/sleep-recovery.png", width: 1200, height: 675 }] },
+  openGraph: { type: "article", title, description, url: path, publishedTime: published, modifiedTime: "2026-12-29", images: [{ url: "/images/editorial/sleep-recovery.png", width: 1200, height: 675 }] },
   twitter: { card: "summary_large_image", title, description, images: ["/images/editorial/sleep-recovery.png"] },
 };
 
@@ -27,7 +27,7 @@ export default function Page() {
   return (
     <article className="mx-auto max-w-3xl px-4 py-12 text-navy md:py-20">
       <ArticleSchema headline={title} description={description} path={path}
-        datePublished={published} dateModified={published} editorialAuthor
+        datePublished={published} dateModified="2026-12-29" editorialAuthor
         breadcrumbs={[{ name: "Sleep Guides", path: "/sleep" }, { name: title, path }]} />
       <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-sm">
         <Link href="/" className="text-accent-dark underline">Home</Link>
@@ -37,7 +37,7 @@ export default function Page() {
         <span aria-current="page">{title}</span>
       </nav>
       <h1 className="mt-5 text-3xl font-bold md:text-5xl">{title}</h1>
-      <p className="mt-2 text-sm text-navy/70">By <Link href="/editorial-policy" className="underline">{SITE_NAME}</Link>{" · "}<time dateTime={published}>December 22, 2026</time></p>
+      <ArticleDates path={path} published={published} />
       <figure className="mt-5 overflow-hidden rounded-xl"><Image src="/images/editorial/sleep-recovery.png" width={1200} height={675} alt="" sizes="(min-width: 768px) 736px, 95vw" className="h-auto w-full" /></figure>
       <div className="mt-5 space-y-4 text-lg leading-relaxed">
         <p>After a few nights of getting less sleep than you planned, you finally have a chance to sleep longer. Maybe it is the weekend, or you have a rare morning without an alarm. It feels like a couple of good nights should get you back to normal.</p>
@@ -88,9 +88,12 @@ export default function Page() {
         <p>Our read of the research: catch-up sleep is not pointless. It can help with recovery. But the evidence gives us a better reason to prioritize enough sleep during the week than to rely on the weekend to undo a recurring shortfall.</p>
         <p>It is possible to feel better before every measured aspect of recovery has returned to baseline. And that is a distinction worth remembering the next time you look at your sleep score.</p>
       </section>
+      <section className="mt-8 space-y-3 leading-relaxed text-navy/80"><h2 className="text-xl font-bold text-navy">{"What further recovery studies add"}</h2><p>{"Another controlled laboratory study included 48 young adults across two weeks of stable or variable short sleep with weekend recovery opportunities. Researchers found exploratory changes in glucose responses, but no statistically significant interaction between group and day for glucose or insulin outcomes. A 2026 scoping review of 31 heterogeneous studies found that total recovery sleep was important for cognitive performance, alongside recent sleep history. Neither establishes a universal recovery duration."}</p></section>
       <section className="mt-8">
         <h2 className="text-xl font-bold">Sources</h2>
         <ul className="mt-2 list-disc space-y-2 pl-5">
+          <li><a className="text-accent-dark underline" href={"https://pubmed.ncbi.nlm.nih.gov/41165770/"}>{"Recurrent sleep restriction and glucose study"}</a></li>
+          <li><a className="text-accent-dark underline" href={"https://pubmed.ncbi.nlm.nih.gov/43072127/"}>{"2026 cognitive recovery scoping review"}</a></li>
           {studies.map((study) => <li key={study.url}><a className="text-accent-dark underline" href={study.url}>{study.name} — original research</a></li>)}
         </ul>
       </section>

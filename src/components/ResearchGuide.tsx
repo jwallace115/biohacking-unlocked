@@ -3,7 +3,7 @@ import Image from "next/image";
 import { articleImage } from "@/lib/article-images";
 import GuideLink from "@/components/GuideLink";
 import { ArticleSchema } from "@/components/JsonLd";
-import { SITE_NAME } from "@/lib/site";
+import ArticleDates, { lastSubstantiveRevision } from "@/components/ArticleDates";
 
 export type ResearchGuideData = {
   title: string;
@@ -36,7 +36,7 @@ export default function ResearchGuide({ guide }: { guide: ResearchGuideData }) {
   return (
     <article className="mx-auto max-w-3xl px-4 py-12 text-navy md:py-20">
       <ArticleSchema headline={guide.title} description={guide.description} path={guide.path}
-        datePublished={guide.published} dateModified={guide.published} editorialAuthor
+        datePublished={guide.published} dateModified={lastSubstantiveRevision(guide.path, guide.published)} editorialAuthor
         breadcrumbs={[guide.hub, { name: guide.title, path: guide.path }]} />
       <nav aria-label="Breadcrumb" className="flex flex-wrap items-center gap-2 text-sm">
         <Link href="/" className="text-accent-dark underline">Home</Link><span aria-hidden="true">/</span>
@@ -44,7 +44,7 @@ export default function ResearchGuide({ guide }: { guide: ResearchGuideData }) {
         <span aria-current="page">{guide.title}</span>
       </nav>
       <h1 className="mt-5 text-3xl font-bold md:text-5xl">{guide.title}</h1>
-      <p className="mt-2 text-sm text-navy/70">By <Link href="/editorial-policy" className="underline">{SITE_NAME}</Link>{" · "}<time dateTime={guide.published}>{guide.publishedLabel}</time></p>
+      <ArticleDates path={guide.path} published={guide.published} />
       <figure className="mt-5 overflow-hidden rounded-xl"><Image src={articleImage(guide.path)} width={1200} height={675} alt="" sizes="(min-width: 768px) 736px, 95vw" className="h-auto w-full" /></figure>
       <div className="mt-5 space-y-4 text-lg leading-relaxed">
         {guide.intro.map((p,i)=><p key={i}><InlineReferences text={p}/></p>)}

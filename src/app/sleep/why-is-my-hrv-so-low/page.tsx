@@ -35,7 +35,8 @@ const guide: ResearchGuideData = {
     {
       "heading": "What researchers found against an ECG",
       "paragraphs": [
-        "The distinction becomes clearer when you compare wearables with a reference instrument."
+        "The distinction becomes clearer when you compare wearables with a reference instrument.",
+        "A [2026 methodological guideline](https://pubmed.ncbi.nlm.nih.gov/42495990/) cautions against treating HRV as a specific measure of sympathetic activity or a simple balance score. Recording length, respiration, posture and signal source affect interpretation. A [2026 systematic review](https://pubmed.ncbi.nlm.nih.gov/42655500/) included 43 studies, with 10 contributing quantitative comparisons of optical pulse variability versus ECG HRV; most were controlled/resting conditions. Its results cannot establish interchangeability during movement, sleep or everyday use."
       ],
       "evidence": [
         {
@@ -94,6 +95,14 @@ const guide: ResearchGuideData = {
     {
       "label": "MedlinePlus: Heart palpitations",
       "href": "https://medlineplus.gov/ency/article/003081.htm"
+    },
+    {
+      "label": "2026 HRV methodology guidelines",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/42495990/"
+    },
+    {
+      "label": "Optical pulse variability versus ECG review",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/42655500/"
     }
   ],
   "related": [
@@ -112,7 +121,7 @@ const guide: ResearchGuideData = {
 export const metadata: Metadata = {
   title: guide.title, description: guide.description,
   alternates: { canonical: guide.path },
-  openGraph: { type: "article", title: guide.title, description: guide.description, url: guide.path, publishedTime: guide.published, images: [{ url: "/images/editorial/heart-rate-variability.png", width: 1200, height: 675 }] },
+  openGraph: { type: "article", title: guide.title, description: guide.description, url: guide.path, publishedTime: guide.published, modifiedTime: "2026-12-29", images: [{ url: "/images/editorial/heart-rate-variability.png", width: 1200, height: 675 }] },
   twitter: { card: "summary_large_image", title: guide.title, description: guide.description, images: ["/images/editorial/heart-rate-variability.png"] },
 };
 

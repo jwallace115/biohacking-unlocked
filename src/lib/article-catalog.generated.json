@@ -5,6 +5,8 @@
     "description": "Question of the Week: What a large combination-drug trial can teach us about evidence, and why popular peptide stacks remain uncertain.",
     "category": "Peptides",
     "published": "2026-12-29",
+    "updated": "2026-12-29",
+    "updateNote": "Added directly comparative animal findings and human observational limitations.",
     "image": "/images/editorial/research.png"
   },
   {
@@ -13,6 +15,8 @@
     "description": "Extra sleep can help you recover after short nights, but it may not fully restore attention or reverse the metabolic effects of repeated short nights. Here is what human studies show.",
     "category": "Sleep",
     "published": "2026-12-22",
+    "updated": "2026-12-29",
+    "updateNote": "Added new sleep restriction/recovery trial and scoping review with limitations.",
     "image": "/images/editorial/sleep-recovery.png"
   },
   {
@@ -21,6 +25,8 @@
     "description": "A low HRV reading is not automatically a problem. Learn what heart rate variability means, how wearables measure it, and why your own baseline matters.",
     "category": "Sleep",
     "published": "2026-12-22",
+    "updated": "2026-12-29",
+    "updateNote": "Added current HRV measurement guidance and evidence on optical versus ECG agreement.",
     "image": "/images/editorial/heart-rate-variability.png"
   },
   {
@@ -29,6 +35,8 @@
     "description": "A high sleep score cannot guarantee you feel rested. Learn why trackers and your experience disagree, from missed awakenings to sleep debt.",
     "category": "Sleep",
     "published": "2026-12-22",
+    "updated": "2026-12-29",
+    "updateNote": "Added human evidence on device measurements versus reported sleep quality.",
     "image": "/images/editorial/sleep-score.png"
   },
   {
@@ -37,6 +45,8 @@
     "description": "Compare human studies of oral collagen supplements for skin hydration, elasticity, wrinkles and knee osteoarthritis, with research limitations explained.",
     "category": "Peptides",
     "published": "2026-12-22",
+    "updated": "2026-12-29",
+    "updateNote": "Added conflicting newer skin evidence while preserving separate knee symptom findings.",
     "image": "/images/editorial/collagen.png"
   },
   {
@@ -44,14 +54,18 @@
     "title": "Apple Watch vs. Oura for Sleep Tracking",
     "description": "If you already own an Apple Watch and wear it overnight comfortably, start there. Consider a ring if wearing a watch to bed or timing its charging keeps interrupting your tracking.",
     "category": "Sleep",
-    "published": "2026-12-21"
+    "published": "2026-12-21",
+    "updated": "2026-12-29",
+    "updateNote": "Added direct simultaneous home comparison of specific Apple Watch and Oura models."
   },
   {
     "href": "/sleep/which-sleep-metrics-matter",
     "title": "Which Sleep Metrics Are Worth Paying Attention To?",
     "description": "Start with when you sleep and how long you sleep. Treat stages and scores as estimates, not grades.",
     "category": "Sleep",
-    "published": "2026-12-21"
+    "published": "2026-12-21",
+    "updated": "2026-12-29",
+    "updateNote": "Added regularity and efficiency research and updated measurement evidence."
   },
   {
     "href": "/peptides/wolverine-stack",
@@ -59,7 +73,7 @@
     "description": "Reliable controlled human evidence for the combination was not identified.",
     "category": "Peptides",
     "updated": "2026-12-29",
-    "updateNote": "Distinguished small retrospective study and single-ingredient policy from evidence for this blend."
+    "updateNote": "Added a direct animal combination comparison with no clear added benefit."
   },
   {
     "href": "/peptides/bpc-157",
@@ -67,7 +81,7 @@
     "description": "The human evidence is too limited to establish benefit or safety.",
     "category": "Peptides",
     "updated": "2026-12-29",
-    "updateNote": "Added the October systematic review and limited HHS policy."
+    "updateNote": "Distinguished the clinical-note study from trials, and added ongoing research."
   },
   {
     "href": "/peptides/gh-stack",
@@ -85,7 +99,9 @@
     "href": "/peptides-for-skin",
     "title": "Copper Peptides and Skin: What Has Been Studied",
     "description": "Topical studies are limited and cannot establish injectable effects or safety.",
-    "category": "Peptides"
+    "category": "Peptides",
+    "updated": "2026-12-29",
+    "updateNote": "Added a limited systematic review of topical and preclinical GHK-Cu evidence."
   },
   {
     "href": "/fda-peptide-status",
@@ -101,7 +117,7 @@
     "description": "Small studies of topical copper peptides do not establish clinical benefit or safety for injectable products.",
     "category": "Peptides",
     "updated": "2026-12-29",
-    "updateNote": "Added February 2027 advisory review and distinguished the final HHS list."
+    "updateNote": "Added 2026 reviews and registered topical research, with formulation limitations."
   },
   {
     "href": "/peptides/ipamorelin",
@@ -113,43 +129,57 @@
     "href": "/peptides/melanotan-2",
     "title": "Melanotan II: Evidence, Identity and Safety",
     "description": "Melanotan II and bremelanotide (PT-141) are different drugs.",
-    "category": "Peptides"
+    "category": "Peptides",
+    "updated": "2026-12-29",
+    "updateNote": "Added a new safety case report and upcoming advisory review."
   },
   {
     "href": "/peptide-side-effects",
     "title": "Peptide Side Effects: Why the Exact Drug Matters",
     "description": "There is no single side-effect profile for all peptides.",
-    "category": "Peptides"
+    "category": "Peptides",
+    "updated": "2026-12-29",
+    "updateNote": "Added the FDA rare eye-risk warning without generalizing it to other compounds."
   },
   {
     "href": "/peptides-for-fat-loss",
     "title": "Peptides and Fat Loss: What Hormone Studies Do Not Prove",
     "description": "CJC-1295 and ipamorelin data are not evidence of safe or effective weight loss.",
-    "category": "Peptides"
+    "category": "Peptides",
+    "updated": "2026-12-29",
+    "updateNote": "Distinguished approved combination evidence from GH-axis and investigational compounds."
   },
   {
     "href": "/peptides-for-sleep",
     "title": "Peptides and Sleep: Separating Hormone Effects From Sleep Outcomes",
     "description": "The cited CJC-1295 and ipamorelin studies do not establish better sleep.",
-    "category": "Peptides"
+    "category": "Peptides",
+    "updated": "2026-12-29",
+    "updateNote": "Added disease-specific sleep-apnea trial evidence without conflating it with sleep quality."
   },
   {
     "href": "/peptides-for-recovery",
     "title": "Peptides for Recovery: What the Evidence Can Say",
     "description": "Reliable human evidence does not establish that BPC-157, TB-500 or their combination heals sports injuries.",
-    "category": "Peptides"
+    "category": "Peptides",
+    "updated": "2026-12-29",
+    "updateNote": "Updated animal combination and human observational evidence boundaries."
   },
   {
     "href": "/how-to-identify-fake-peptides",
     "title": "Research-Use Labels and Misleading Product Claims",
     "description": "A research-only label is not proof that a product is safe, effective or approved for people.",
-    "category": "Peptides"
+    "category": "Peptides",
+    "updated": "2026-12-29",
+    "updateNote": "Added a published example of label-content discrepancy without inferring prevalence."
   },
   {
     "href": "/peptides/retatrutide",
     "title": "Retatrutide: Phase 3 Evidence and FDA Status",
     "description": "Retatrutide remains investigational. It is not FDA-approved, and FDA says it cannot be used in compounding under federal law.",
-    "category": "Peptides"
+    "category": "Peptides",
+    "updated": "2026-12-29",
+    "updateNote": "Added phase 3 diabetes, pain and apnea outcomes, emerging unapproved-product safety evidence and trial status."
   },
   {
     "href": "/peptides-for-brain-health",
@@ -183,13 +213,15 @@
     "description": "Studies of full-length thymosin beta-4 do not establish the safety or effectiveness of the TB-500 fragment.",
     "category": "Peptides",
     "updated": "2026-12-29",
-    "updateNote": "Clarified new HHS policy and its limits."
+    "updateNote": "Added registered fragment research and a direct animal comparison."
   },
   {
     "href": "/peptide-research-safety",
     "title": "Unapproved Peptides: What to Know About Safety",
     "description": "A product labeled research use only is not a substitute for an approved medication.",
-    "category": "Peptides"
+    "category": "Peptides",
+    "updated": "2026-12-29",
+    "updateNote": "Added new toxicology evidence with uncertainty about identity and incidence."
   },
   {
     "href": "/peptide-coa-explained",
@@ -201,20 +233,24 @@
     "href": "/peptide-quality-testing",
     "title": "What Peptide Quality Tests Actually Measure",
     "description": "Purity, identity, amount and sterility are not interchangeable findings.",
-    "category": "Peptides"
+    "category": "Peptides",
+    "updated": "2026-12-29",
+    "updateNote": "Added a chemical-content example distinguishing identity from labeled amount."
   },
   {
     "href": "/sleep/what-sleep-trackers-actually-measure",
     "title": "What Sleep Trackers Actually Measure",
     "description": "Most wrist- and ring-based trackers estimate sleep from movement and optical pulse signals. They are useful for trends, but are not the same as an overnight sleep study.",
     "category": "Sleep",
-    "updated": "2026-12-21",
-    "updateNote": "Corrected study attributions and separated device validation findings from conclusions they do not support."
+    "updated": "2026-12-29",
+    "updateNote": "Added December 2026 validation findings and sleep-anxiety context."
   },
   {
     "href": "/sleep/why-sleep-matters-for-biohacking",
     "title": "Why Sleep Matters for Alertness and Recovery",
     "description": "Sleep affects performance, but the evidence is more specific than any one target or wearable score.",
-    "category": "Sleep"
+    "category": "Sleep",
+    "updated": "2026-12-29",
+    "updateNote": "Added two large observational studies and measurement limitations."
   }
 ]

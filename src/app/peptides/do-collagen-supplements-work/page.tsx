@@ -15,7 +15,7 @@ const guide: ResearchGuideData = {
     "Collagen is sold as a shortcut to smoother skin, happier knees and faster recovery. Those sound like promises about one thing, but they are three different questions.",
     "A study finding better skin hydration does not tell us whether collagen helps knee pain. And less knee pain does not mean cartilage grew back."
   ],
-  "answer": "Oral collagen may improve some measures of skin hydration and elasticity, and some trials suggest benefits for knee osteoarthritis symptoms. The evidence is less convincing for visible wrinkle reduction; symptom relief is not proof of joint repair.",
+  "answer": "Some studies report improved skin hydration and elasticity, but findings are inconsistent and confidence is limited by methodological and funding concerns. Some trials suggest knee osteoarthritis symptom benefits; less pain is not evidence of cartilage regrowth.",
   "sections": [
     {
       "heading": "What is actually in collagen powder?",
@@ -31,7 +31,9 @@ const guide: ResearchGuideData = {
         "A [2026 analysis of 35 randomized trials](https://pubmed.ncbi.nlm.nih.gov/43047141/) found better instrument-measured hydration and elasticity, along with reduced water loss through skin. The apparent wrinkle and roughness benefits were much less reliable and did not stand up to sensitivity tests accounting for influential studies and variation between trials.",
         "A device can measure how well skin holds moisture or springs back. Neither measurement on its own tells you whether the change would be noticeable in a mirror.",
         "There is also a question about who paid for the work. A [2025 review of 23 randomized trials](https://pubmed.ncbi.nlm.nih.gov/40324552/) found favorable pooled results, but trials without pharmaceutical-company funding did not show significant benefits for hydration, elasticity or wrinkles. Higher-quality studies in that analysis also did not detect significant benefits. That does not prove funded results wrong. It does make us less willing to take a headline at face value.",
-        "A [2026 placebo-controlled trial lasting 12 weeks](https://pubmed.ncbi.nlm.nih.gov/43047132/) shows why ingredients matter. Some elasticity and wrinkle measurements favored the test product, but hydration improved in both groups without an advantage over placebo. The test drink combined collagen with glutathione and vitamin E, so this experiment cannot isolate the effect of collagen."
+        "A [2026 placebo-controlled trial lasting 12 weeks](https://pubmed.ncbi.nlm.nih.gov/43047132/) shows why ingredients matter. Some elasticity and wrinkle measurements favored the test product, but hydration improved in both groups without an advantage over placebo. The test drink combined collagen with glutathione and vitamin E, so this experiment cannot isolate the effect of collagen.",
+        "A [2026 technical reassessment](https://pubmed.ncbi.nlm.nih.gov/43047302/) by Grimes and Mahto found reporting and methodological problems in two existing skin-collagen meta-analyses. Their own dose-accounting analysis did not detect a benefit. This reanalysis does not establish that all collagen products have no effect, but makes confidence in pooled claims lower; it did not assess joint outcomes.",
+        "A separate [December 22, 2026 network meta-analysis](https://pubmed.ncbi.nlm.nih.gov/43226024/) included 45 randomized studies and reported favorable hydration estimates for fish- and bovine-derived collagen and elasticity estimates for fish-derived collagen. Network comparisons can use indirect as well as direct evidence, involve different formulations and may reuse earlier trials. They do not establish that one animal source is superior or that measurable changes reverse visible skin aging."
       ]
     },
     {
@@ -85,6 +87,14 @@ const guide: ResearchGuideData = {
     {
       "label": "2026 umbrella review: skin and musculoskeletal outcomes",
       "href": "https://pubmed.ncbi.nlm.nih.gov/41809116/"
+    },
+    {
+      "label": "Grimes and Mahto (2026), technical reassessment",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/43047302/"
+    },
+    {
+      "label": "December 2026 network review by collagen source",
+      "href": "https://pubmed.ncbi.nlm.nih.gov/43226024/"
     }
   ],
   "related": [
@@ -103,7 +113,7 @@ const guide: ResearchGuideData = {
 export const metadata: Metadata = {
   title: guide.title, description: guide.description,
   alternates: { canonical: guide.path },
-  openGraph: { type: "article", title: guide.title, description: guide.description, url: guide.path, publishedTime: guide.published, images: [{ url: "/images/editorial/collagen.png", width: 1200, height: 675 }] },
+  openGraph: { type: "article", title: guide.title, description: guide.description, url: guide.path, publishedTime: guide.published, modifiedTime: "2026-12-29", images: [{ url: "/images/editorial/collagen.png", width: 1200, height: 675 }] },
   twitter: { card: "summary_large_image", title: guide.title, description: guide.description, images: ["/images/editorial/collagen.png"] },
 };
 

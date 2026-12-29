@@ -1,7 +1,7 @@
 import Link from "next/link";
 import GuideLink from "@/components/GuideLink";
 import { ArticleSchema } from "@/components/JsonLd";
-import { SITE_NAME } from "@/lib/site";
+import ArticleDates, { lastSubstantiveRevision } from "@/components/ArticleDates";
 
 type Lines = readonly (readonly [string, string])[];
 
@@ -17,7 +17,7 @@ export default function EvidenceArticle({
   return (
     <article className="mx-auto max-w-3xl px-4 py-12 text-navy md:py-20">
       <ArticleSchema headline={title} description={intro} path={path}
-        dateModified={reviewed} editorialAuthor omitUnknownPublicationDate
+        dateModified={lastSubstantiveRevision(path, reviewed)} editorialAuthor omitUnknownPublicationDate
         breadcrumbs={[{ name: hubTitle, path: hub }, { name: title, path }]} />
       <nav aria-label="Breadcrumb" className="flex flex-wrap gap-2 text-sm">
         <Link href="/" className="text-accent-dark underline">Home</Link>
@@ -27,10 +27,7 @@ export default function EvidenceArticle({
         <span aria-current="page">{title}</span>
       </nav>
       <h1 className="mt-5 text-3xl font-bold md:text-5xl">{title}</h1>
-      <p className="mt-2 text-sm text-navy/70">
-        <Link href="/editorial-policy" className="underline">{SITE_NAME}</Link>
-        {" · Reviewed "}<time dateTime={reviewed}>{new Date(reviewed + "T00:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</time>
-      </p>
+      <ArticleDates path={path} revised={reviewed} />
       <p className="mt-5 text-lg leading-relaxed">{intro}</p>
       <p className="mt-4 rounded-lg border border-gray-200 bg-gray-50 p-4 text-sm leading-relaxed">{correction}</p>
       {sections.map(([heading, body]) => (
