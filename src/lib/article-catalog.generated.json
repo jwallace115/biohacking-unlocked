@@ -1,5 +1,13 @@
 [
   {
+    "href": "/peptides/are-peptide-stacks-better",
+    "title": "Are Peptide Stacks Actually Better Than Taking One Peptide?",
+    "description": "Question of the Week: What a large combination-drug trial can teach us about evidence, and why popular peptide stacks remain uncertain.",
+    "category": "Peptides",
+    "published": "2026-12-29",
+    "image": "/images/editorial/research.png"
+  },
+  {
     "href": "/sleep/can-you-catch-up-on-sleep",
     "title": "Can You Catch Up on Sleep?",
     "description": "Extra sleep can help you recover after short nights, but it may not fully restore attention or reverse the metabolic effects of repeated short nights. Here is what human studies show.",
@@ -49,15 +57,17 @@
     "href": "/peptides/wolverine-stack",
     "title": "BPC-157 and TB-500: The Evidence on the Combination",
     "description": "Reliable controlled human evidence for the combination was not identified.",
-    "category": "Peptides"
+    "category": "Peptides",
+    "updated": "2026-12-29",
+    "updateNote": "Distinguished small retrospective study and single-ingredient policy from evidence for this blend."
   },
   {
     "href": "/peptides/bpc-157",
     "title": "BPC-157: What the Human Research Shows",
     "description": "The human evidence is too limited to establish benefit or safety.",
     "category": "Peptides",
-    "updated": "2026-12-21",
-    "updateNote": "Clarified why the two-person pilot cannot establish benefit or safety."
+    "updated": "2026-12-29",
+    "updateNote": "Added the October systematic review and limited HHS policy."
   },
   {
     "href": "/peptides/gh-stack",
@@ -82,14 +92,16 @@
     "title": "FDA Peptide Status: What Has Changed",
     "description": "Drug approval, compounding eligibility and advisory committee votes are three different things.",
     "category": "Peptides",
-    "updated": "2026-12-21",
-    "updateNote": "Added the December FDA proposal and clarified what a proposal can and cannot change."
+    "updated": "2026-12-29",
+    "updateNote": "Added final limited HHS enforcement policy and February 2027 advisory agenda."
   },
   {
     "href": "/peptides/ghk-cu",
     "title": "GHK-Cu: Topical Evidence and Its Limits",
     "description": "Small studies of topical copper peptides do not establish clinical benefit or safety for injectable products.",
-    "category": "Peptides"
+    "category": "Peptides",
+    "updated": "2026-12-29",
+    "updateNote": "Added February 2027 advisory review and distinguished the final HHS list."
   },
   {
     "href": "/peptides/ipamorelin",
@@ -155,7 +167,9 @@
     "href": "/peptides/semax",
     "title": "Semax: Tell the Animal Studies From the Clinical Studies",
     "description": "A recent paper in a mouse model of Alzheimer’s disease was not a human clinical trial or review.",
-    "category": "Peptides"
+    "category": "Peptides",
+    "updated": "2026-12-29",
+    "updateNote": "Clarified new HHS policy and its limits."
   },
   {
     "href": "/peptides/sermorelin",
@@ -167,7 +181,9 @@
     "href": "/peptides/tb-500",
     "title": "TB-500 and Thymosin Beta-4: Why the Difference Matters",
     "description": "Studies of full-length thymosin beta-4 do not establish the safety or effectiveness of the TB-500 fragment.",
-    "category": "Peptides"
+    "category": "Peptides",
+    "updated": "2026-12-29",
+    "updateNote": "Clarified new HHS policy and its limits."
   },
   {
     "href": "/peptide-research-safety",

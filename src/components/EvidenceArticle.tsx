@@ -4,13 +4,12 @@ import { ArticleSchema } from "@/components/JsonLd";
 import { SITE_NAME } from "@/lib/site";
 
 type Lines = readonly (readonly [string, string])[];
-const reviewed = "2026-12-21";
 
 export default function EvidenceArticle({
-  title, intro, path, sections, sources, nextPath, nextTitle, correction,
+  title, intro, path, sections, sources, nextPath, nextTitle, correction, reviewed = "2026-12-21",
 }: {
   title: string; intro: string; path: string; sections: Lines; sources: Lines;
-  nextPath: string; nextTitle: string; correction: string;
+  nextPath: string; nextTitle: string; correction: string; reviewed?: string;
 }) {
   const isSleep = path.startsWith("/sleep/");
   const hub = isSleep ? "/sleep" : "/peptides";
@@ -30,7 +29,7 @@ export default function EvidenceArticle({
       <h1 className="mt-5 text-3xl font-bold md:text-5xl">{title}</h1>
       <p className="mt-2 text-sm text-navy/70">
         <Link href="/editorial-policy" className="underline">{SITE_NAME}</Link>
-        {" · Reviewed "}<time dateTime={reviewed}>December 21, 2026</time>
+        {" · Reviewed "}<time dateTime={reviewed}>{new Date(reviewed + "T00:00:00Z").toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</time>
       </p>
       <p className="mt-5 text-lg leading-relaxed">{intro}</p>
       <p className="mt-4 rounded-lg border border-gray-200 bg-gray-50 p-4 text-sm leading-relaxed">{correction}</p>

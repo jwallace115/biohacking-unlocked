@@ -1,14 +1,30 @@
 {
   "/fda-peptide-status": {
-    "updated": "2026-12-21",
-    "note": "Added the December FDA proposal and clarified what a proposal can and cannot change."
+    "updated": "2026-12-29",
+    "note": "Added final limited HHS enforcement policy and February 2027 advisory agenda."
   },
   "/peptides/bpc-157": {
-    "updated": "2026-12-21",
-    "note": "Clarified why the two-person pilot cannot establish benefit or safety."
+    "updated": "2026-12-29",
+    "note": "Added the October systematic review and limited HHS policy."
   },
   "/sleep/what-sleep-trackers-actually-measure": {
     "updated": "2026-12-21",
     "note": "Corrected study attributions and separated device validation findings from conclusions they do not support."
+  },
+  "/peptides/tb-500": {
+    "updated": "2026-12-29",
+    "note": "Clarified new HHS policy and its limits."
+  },
+  "/peptides/semax": {
+    "updated": "2026-12-29",
+    "note": "Clarified new HHS policy and its limits."
+  },
+  "/peptides/wolverine-stack": {
+    "updated": "2026-12-29",
+    "note": "Distinguished small retrospective study and single-ingredient policy from evidence for this blend."
+  },
+  "/peptides/ghk-cu": {
+    "updated": "2026-12-29",
+    "note": "Added February 2027 advisory review and distinguished the final HHS list."
   }
 }

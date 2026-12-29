@@ -53,7 +53,7 @@ export default function ResearchGuide({ guide }: { guide: ResearchGuideData }) {
       {guide.sections.map((section)=><section key={section.heading} className="mt-8 space-y-4 leading-relaxed text-navy/80">
         <h2 className="text-xl font-bold text-navy">{section.heading}</h2>
         {section.paragraphs.map((p,i)=><p key={i}><InlineReferences text={p}/></p>)}
-        {section.evidence && <div className="grid gap-3 sm:grid-cols-2">{section.evidence.map((study)=><div key={study.href} className="rounded-xl border border-gray-200 bg-white p-4">
+        {section.evidence && <div className="grid gap-3 sm:grid-cols-2">{section.evidence.map((study)=><div key={study.label} className="rounded-xl border border-gray-200 bg-white p-4">
           <h3 className="font-semibold"><a className="text-accent-dark underline" href={study.href}>{study.label}</a></h3>
           <p className="mt-2 text-sm">{study.finding}</p>
           <p className="mt-2 text-sm text-navy/70"><strong>Keep in mind:</strong> {study.limit}</p>
