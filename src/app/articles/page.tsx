@@ -3,7 +3,7 @@ import { articles } from "@/lib/article-catalog";
 import ArticleArchive from "./ArticleArchive";
 
 const title = "Latest Articles & Research Archive";
-const description = "Browse research-first guides on sleep, wearables and peptides. Search by question or filter by topic.";
+const description = "Browse research-first guides on sleep, wearables, recovery and peptides. Search by question or filter by topic.";
 
 export const metadata: Metadata = {
   title, description,
